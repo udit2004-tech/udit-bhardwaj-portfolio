@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_description }}">
+  <link rel="canonical" href="{{ (site_url or request.url_root.rstrip('/')) + canonical_path }}">
+  <meta name="author" content="Udit Bhardwaj">
+  <meta name="robots" content="index, follow">
+  <!-- Open Graph (used when the link is shared on LinkedIn / WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_description }}">
+  <meta property="og:image" content="{{ url_for('static', filename='images/og-image.png', _external=True) }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page_title }}">
+  <meta name="twitter:description" content="{{ page_description }}">
+  <meta name="twitter:image" content="{{ url_for('static', filename='images/og-image.png', _external=True) }}">
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/favicon.png') }}">
+  <link rel="apple-touch-icon" href="{{ url_for('static', filename='images/apple-touch-icon.png') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <!-- Structured data helps search engines understand who this page is about -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Udit Bhardwaj",
+    "jobTitle": "BCA Student | Python & SQL Enthusiast | Web Development & Data Science",
+    "email": "mailto:ubtanu1234@gmail.com",
+    "address": {"@type": "PostalAddress", "addressLocality": "Bareilly", "addressRegion": "Uttar Pradesh", "addressCountry": "IN"},
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "Future University, Bareilly"},
+    "sameAs": [
+      "https://www.linkedin.com/in/udit-bhardwaj-91a560351/",
+      "https://github.com/udit2004-tech",
+      "https://www.youtube.com/@UditBhardwaj-yl4mi"
+    ],
+    "knowsAbout": ["Python", "SQL", "Data Analysis", "Database Management", "Web Development", "Data Science", "Flask", "Django", "SQLite", "REST APIs"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Udit Bhardwaj - Freelance Web Development",
+    "description": "Portfolio and business websites, Flask and Django web applications, CRM and admin dashboards, redesign, maintenance and database integration.",
+    "email": "mailto:ubtanu1234@gmail.com",
+    "areaServed": "IN",
+    "address": {"@type": "PostalAddress", "addressLocality": "Bareilly", "addressRegion": "Uttar Pradesh", "addressCountry": "IN"},
+    "founder": {"@type": "Person", "name": "Udit Bhardwaj"},
+    "sameAs": ["https://www.linkedin.com/in/udit-bhardwaj-91a560351/", "https://github.com/udit2004-tech"]
+  }
+  </script>
+  <script>
+    // Apply the saved theme before first paint so there is no flash.
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) { /* localStorage may be unavailable; dark stays default */ }
+    })();
+  </script>
+</head>
+<body{% if scroll_to %} data-scroll-to="{{ scroll_to }}"{% endif %}>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Udit Bhardwaj - home">
+        <span class="brand-mark" aria-hidden="true">U</span>
+        <span class="brand-text">Udit<em>Bhardwaj</em></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#inquiry">Project Inquiry</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-small nav-resume" href="{{ url_for('static', filename='resume/Udit-Bhardwaj-Resume.pdf') }}" download>Download Resume</a>
+        <a class="btn btn-primary btn-small" href="#inquiry">Hire Me</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ================= HOME ================= -->
+    <section class="hero container" id="home" aria-labelledby="hero-heading">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> <span id="availabilityText">{{ availability }}</span></p>
+        <h1 id="hero-heading">Hi, I&rsquo;m <span class="gradient-text">Udit Bhardwaj</span></h1>
+        <p class="hero-headline">Building Modern Digital Experiences Through Technology.</p>
+        <p class="hero-role">BCA Student | Python &amp; SQL Enthusiast | Web Development &amp; Data Science
+          <span class="typing-wrap" aria-hidden="true">— <span id="typingText">Full-Stack Developer</span><span class="cursor">|</span></span>
+        </p>
+        <p class="hero-lead">I am an aspiring IT developer passionate about web development, Python programming, software development and creating practical digital solutions. I enjoy transforming ideas into responsive, functional and user-friendly applications — complete, working software, not static demos, tested before delivery.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-primary btn-hire" href="#inquiry">Hire Me</a>
+          <a class="btn btn-ghost" href="{{ url_for('static', filename='resume/Udit-Bhardwaj-Resume.pdf') }}" download>Download Resume</a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+        <ul class="social-links" aria-label="Social profiles">
+          <li><a href="https://www.linkedin.com/in/udit-bhardwaj-91a560351/" target="_blank" rel="noopener noreferrer" aria-label="Udit Bhardwaj on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.31-.03-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg></a></li>
+          <li><a href="https://github.com/udit2004-tech" target="_blank" rel="noopener noreferrer" aria-label="Udit Bhardwaj on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.68 5.38-5.24 1.28.41.36.78 1.06.78 2.14v3.17c0 .31.2.66.8.55A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg></a></li>
+          <li><a href="https://www.youtube.com/@UditBhardwaj-yl4mi" target="_blank" rel="noopener noreferrer" aria-label="Udit Bhardwaj on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.12-2.14C19 4.55 12 4.55 12 4.55s-7 0-8.88.51A3 3 0 0 0 1 7.2 31.3 31.3 0 0 0 .5 12 31.3 31.3 0 0 0 1 16.8a3 3 0 0 0 2.12 2.14c1.88.51 8.88.51 8.88.51s7 0 8.88-.51A3 3 0 0 0 23 16.8 31.3 31.3 0 0 0 23.5 12 31.3 31.3 0 0 0 23 7.2ZM9.75 15.5v-7L15.5 12Z"/></svg></a></li>
+          <li><a href="mailto:ubtanu1234@gmail.com" aria-label="Email Udit Bhardwaj"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zm2 2 8 6 8-6v10H4z"/></svg></a></li>
+        </ul>
+      </div>
+      <div class="hero-card glass reveal tilt" aria-label="Profile summary">
+        <div class="orbit" aria-hidden="true"><span class="orbit-ring"></span><span class="orbit-dot d1"></span><span class="orbit-dot d2"></span><span class="orbit-dot d3"></span></div>
+        <!-- Profile photo: replace channel-logo.png below with static/images/profile.jpg when a photo is available (see README). -->
+        <img class="hero-logo" src="{{ url_for('static', filename='images/channel-logo.png') }}" alt="Udit Bhardwaj channel logo, a glowing blue and purple U" width="150" height="150">
+        <h2>Udit Bhardwaj</h2>
+        <p>Full-Stack Developer · Bareilly, Uttar Pradesh, India</p>
+        <ul class="hero-tags">
+          <li>Python</li><li>Flask</li><li>Django</li><li>JavaScript</li><li>SQLite</li>
+        </ul>
+        <a class="btn btn-primary btn-block" href="mailto:ubtanu1234@gmail.com">ubtanu1234@gmail.com</a>
+      </div>
+      <dl class="stats glass reveal" aria-label="Verified work counters">
+        <div><dt><span class="counter" data-target="2">0</span></dt><dd>Live websites</dd></div>
+        <div><dt><span class="counter" data-target="5">0</span></dt><dd>Software projects</dd></div>
+        <div><dt><span class="counter" data-target="3">0</span></dt><dd>Public GitHub repos</dd></div>
+        <div><dt><span class="counter" data-target="266">0</span></dt><dd>Automated tests across 3 flagship projects</dd></div>
+        <div><dt><span class="counter" data-target="9">0</span></dt><dd>Certifications on LinkedIn</dd></div>
+      </dl>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section container" id="about" aria-labelledby="about-heading">
+      <p class="section-kicker">About Me</p>
+      <h2 class="section-title" id="about-heading">A developer who ships <span class="gradient-text">working products</span></h2>
+      <div class="about-grid">
+        <article class="glass card reveal">
+          <h3>Who I am</h3>
+          <p>I am a BCA student (5th semester, 3rd year) at Future University, Bareilly — a Python and SQL enthusiast exploring web development, data science and database management. As an aspiring data analyst and all-round IT developer, I enjoy turning data into clear, useful insights, and I learn by building practical AI-assisted and full-stack products end to end: database, backend, interface, tests and deployment, published so anyone can open and use them.</p>
+          <p>I am committed to continuous learning through internships, certifications and hands-on projects, and I am open to data analysis roles as well as software development opportunities.</p>
+          <p>My flagship work includes NEXORA CRM, a multi-tenant enterprise CRM that is live today, and Dukh Harta, Sukh Karta, a Hindi + English platform that helps ordinary people solve real-world problems. Every visible button in my projects performs its actual job; I do not ship fake functionality.</p>
+        </article>
+        <article class="glass card reveal">
+          <h3>What I bring</h3>
+          <ul class="check-list">
+            <li>Complete delivery: design, backend, database, testing and free-tier deployment</li>
+            <li>Premium glassmorphism interfaces that stay fast and readable</li>
+            <li>Automated tests reported honestly — 266 across my three flagship projects</li>
+            <li>Clear communication in Hindi (native) and English (professional working)</li>
+            <li>Teaching mindset: I explain Python and IT topics on my YouTube channel</li>
+          </ul>
+        </article>
+        <article class="glass card reveal">
+          <h3>Quick facts</h3>
+          <ul class="fact-list">
+            <li><strong>Location</strong><span>Bareilly, Uttar Pradesh, India</span></li>
+            <li><strong>Education</strong><span>BCA, Future University Bareilly (5th semester)</span></li>
+            <li><strong>Focus</strong><span>Python, SQL, data analysis, Flask/Django web apps</span></li>
+            <li><strong>Email</strong><span><a href="mailto:ubtanu1234@gmail.com">ubtanu1234@gmail.com</a></span></li>
+            <li><strong>Open to</strong><span>Internships, data analysis &amp; entry-level IT roles, freelance projects</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+
+      <div class="about-grid about-extra">
+        <article class="glass card reveal">
+          <h3>Career objective</h3>
+          <p>To grow as a data analyst and full-stack developer who turns data into insights and ideas into complete, working software — through internships, entry-level IT roles and freelance projects delivered honestly.</p>
+          <h3>Technical interests</h3>
+          <p>Python and SQL, Flask/Django web apps, database management, data analysis and visualization, AI-assisted products, and teaching IT topics in simple language.</p>
+        </article>
+        <article class="glass card reveal">
+          <h3>My journey &amp; learning goals</h3>
+          <p>I started by learning how data and technology solve real-world problems, then began building complete products instead of only following tutorials: a live CRM, a public help platform and an AI food-surplus platform.</p>
+          <p>Current learning goals: deeper Java and C fundamentals, MySQL and Power BI, stronger data structures, and production deployment skills.</p>
+          <a class="btn btn-primary btn-small" href="{{ url_for('static', filename='resume/Udit-Bhardwaj-Resume.pdf') }}" download>Download Resume</a>
+        </article>
+        <article class="glass card reveal">
+          <h3>Education &amp; learning timeline</h3>
+          <ol class="timeline">
+            <li><span>2023</span><div><strong>Cogent E Services</strong><p>Full-time employee role begins (Oct 2023), Bareilly.</p></div></li>
+            <li><span>2024</span><div><strong>BCA begins</strong><p>Future University, Bareilly — Aug 2024 to Present.</p></div></li>
+            <li><span>2025</span><div><strong>UVACON</strong><p>Certification issued Mar 2025, Future University.</p></div></li>
+            <li><span>2026</span><div><strong>Certifications &amp; live projects</strong><p>IBM AI, CodeAlpha, Cognifyz, Sysslan and AxonCore credentials; NEXORA CRM and Dukh Harta, Sukh Karta published live.</p></div></li>
+          </ol>
+        </article>
+      </div>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section container" id="skills" aria-labelledby="skills-heading">
+      <p class="section-kicker">Technical Skills</p>
+      <h2 class="section-title" id="skills-heading">Tools I build <span class="gradient-text">with every week</span></h2>
+      <p class="section-lead">Honest status labels: <strong>Using in projects</strong> means it ships in my real work; <strong>Learning</strong> means I am actively studying it. No invented proficiency percentages.</p>
+      <div class="filters" role="group" aria-label="Filter skills by category">
+        <button type="button" class="filter-btn skill-filter-btn active" data-skill-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn skill-filter-btn" data-skill-filter="programming" aria-pressed="false">Programming</button>
+        <button type="button" class="filter-btn skill-filter-btn" data-skill-filter="frontend" aria-pressed="false">Frontend</button>
+        <button type="button" class="filter-btn skill-filter-btn" data-skill-filter="backend" aria-pressed="false">Backend</button>
+        <button type="button" class="filter-btn skill-filter-btn" data-skill-filter="database" aria-pressed="false">Database</button>
+        <button type="button" class="filter-btn skill-filter-btn" data-skill-filter="tools" aria-pressed="false">Tools</button>
+        <button type="button" class="filter-btn skill-filter-btn" data-skill-filter="other" aria-pressed="false">Other Technical Areas</button>
+      </div>
+      <div class="skills-grid" id="skillsGrid">
+        <article class="glass card skill-card reveal" data-skill-category="programming">
+          <h3>Programming</h3>
+          <ul class="skill-list">
+            <li><div><strong>Python</strong><span class="skill-status status-using">Using in projects</span></div><p>Backend, automation, data work and teaching.</p></li>
+            <li><div><strong>C</strong><span class="skill-status status-learning">Learning</span></div><p>Programming fundamentals and memory basics.</p></li>
+            <li><div><strong>Java</strong><span class="skill-status status-learning">Learning</span></div><p>OOP concepts for syllabus and interviews.</p></li>
+            <li><div><strong>Data Structures</strong><span class="skill-status status-using">Using in projects</span></div><p>Lists, dictionaries, stacks, queues and problem solving.</p></li>
+          </ul>
+        </article>
+        <article class="glass card skill-card reveal" data-skill-category="frontend">
+          <h3>Frontend</h3>
+          <ul class="skill-list">
+            <li><div><strong>HTML5</strong><span class="skill-status status-using">Using in projects</span></div><p>Semantic, accessible page structure.</p></li>
+            <li><div><strong>CSS3</strong><span class="skill-status status-using">Using in projects</span></div><p>Responsive layouts, glassmorphism, animations.</p></li>
+            <li><div><strong>JavaScript</strong><span class="skill-status status-using">Using in projects</span></div><p>Interactive UI, forms, filters and fetch APIs.</p></li>
+            <li><div><strong>Bootstrap 5</strong><span class="skill-status status-learning">Learning</span></div><p>Rapid responsive components when a project needs them.</p></li>
+          </ul>
+        </article>
+        <article class="glass card skill-card reveal" data-skill-category="backend">
+          <h3>Backend</h3>
+          <ul class="skill-list">
+            <li><div><strong>Python</strong><span class="skill-status status-using">Using in projects</span></div><p>Flask and Django application logic.</p></li>
+            <li><div><strong>Flask</strong><span class="skill-status status-using">Using in projects</span></div><p>This portfolio and Dukh Harta, Sukh Karta.</p></li>
+            <li><div><strong>Django</strong><span class="skill-status status-using">Using in projects</span></div><p>NEXORA CRM with multi-tenant RBAC.</p></li>
+            <li><div><strong>Django REST Framework</strong><span class="skill-status status-using">Using in projects</span></div><p>REST APIs for CRM resources.</p></li>
+            <li><div><strong>REST APIs</strong><span class="skill-status status-using">Using in projects</span></div><p>JSON endpoints with validation and auth.</p></li>
+            <li><div><strong>Node.js / Express</strong><span class="skill-status status-using">Using in projects</span></div><p>JavaScript backend prototypes and services.</p></li>
+          </ul>
+        </article>
+        <article class="glass card skill-card reveal" data-skill-category="database">
+          <h3>Database</h3>
+          <ul class="skill-list">
+            <li><div><strong>SQLite</strong><span class="skill-status status-using">Using in projects</span></div><p>Embedded storage for Flask/Django apps.</p></li>
+            <li><div><strong>MySQL</strong><span class="skill-status status-learning">Learning</span></div><p>Relational design, joins and indexing practice.</p></li>
+            <li><div><strong>PostgreSQL</strong><span class="skill-status status-using">Using in projects</span></div><p>Production-ready relational database option.</p></li>
+            <li><div><strong>SQL</strong><span class="skill-status status-using">Using in projects</span></div><p>Queries, aggregation, WHERE vs HAVING, reporting.</p></li>
+          </ul>
+        </article>
+        <article class="glass card skill-card reveal" data-skill-category="tools">
+          <h3>Tools</h3>
+          <ul class="skill-list">
+            <li><div><strong>VS Code</strong><span class="skill-status status-using">Using in projects</span></div><p>Daily editor for Python and web work.</p></li>
+            <li><div><strong>Git</strong><span class="skill-status status-using">Using in projects</span></div><p>Commits, branches and clear history.</p></li>
+            <li><div><strong>GitHub</strong><span class="skill-status status-using">Using in projects</span></div><p>3 public repositories published.</p></li>
+            <li><div><strong>Gunicorn</strong><span class="skill-status status-using">Using in projects</span></div><p>Production WSGI serving.</p></li>
+            <li><div><strong>PythonAnywhere</strong><span class="skill-status status-using">Using in projects</span></div><p>Two live websites hosted free.</p></li>
+            <li><div><strong>Render</strong><span class="skill-status status-using">Using in projects</span></div><p>Free-tier deployment experience.</p></li>
+          </ul>
+        </article>
+        <article class="glass card skill-card reveal" data-skill-category="other">
+          <h3>Other Technical Areas</h3>
+          <ul class="skill-list">
+            <li><div><strong>Data Analysis</strong><span class="skill-status status-using">Using in projects</span></div><p>Cleaning, grouping and explaining data.</p></li>
+            <li><div><strong>Excel</strong><span class="skill-status status-using">Using in projects</span></div><p>Reports, imports and CSV/Excel exports.</p></li>
+            <li><div><strong>Machine Learning fundamentals</strong><span class="skill-status status-using">Using in projects</span></div><p>RandomForest forecasting with MAE/RMSE/MAPE.</p></li>
+            <li><div><strong>Power BI</strong><span class="skill-status status-learning">Learning</span></div><p>Dashboards and visual reporting practice.</p></li>
+            <li><div><strong>Computer Networks</strong><span class="skill-status status-learning">Learning</span></div><p>OSI/TCP-IP, HTTP and how the web travels.</p></li>
+            <li><div><strong>Software Engineering</strong><span class="skill-status status-using">Using in projects</span></div><p>Testing, deployment and maintainable structure.</p></li>
+            <li><div><strong>Data Visualization</strong><span class="skill-status status-using">Using in projects</span></div><p>Chart.js dashboards and Python charts.</p></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section container" id="projects" aria-labelledby="projects-heading">
+      <p class="section-kicker">Projects</p>
+      <h2 class="section-title" id="projects-heading">Real projects, <span class="gradient-text">published and usable</span></h2>
+      <p class="section-lead">Search, filter by category or technology, and open a case study for the problem, solution and key features. Project visuals are original illustrations of each product, and every link opens the real live site, repository or profile.</p>
+      <div class="explorer-controls">
+        <label class="sr-only" for="projectSearch">Search projects</label>
+        <input type="search" id="projectSearch" placeholder="Search projects, e.g. CRM, Flask, scraping…" autocomplete="off">
+        <label class="sr-only" for="projectTech">Filter by technology</label>
+        <select id="projectTech">
+          <option value="all">All technologies</option>
+          <option value="python">Python</option>
+          <option value="flask">Flask</option>
+          <option value="django">Django</option>
+          <option value="sqlite">SQLite</option>
+          <option value="javascript">JavaScript</option>
+          <option value="data">Data / AI</option>
+        </select>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="filter-btn project-filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn project-filter-btn" data-filter="web-development" aria-pressed="false">Web Development</button>
+        <button type="button" class="filter-btn project-filter-btn" data-filter="python-projects" aria-pressed="false">Python Projects</button>
+        <button type="button" class="filter-btn project-filter-btn" data-filter="database-projects" aria-pressed="false">Database Projects</button>
+        <button type="button" class="filter-btn project-filter-btn" data-filter="ai-ml" aria-pressed="false">AI / ML</button>
+        <button type="button" class="filter-btn project-filter-btn" data-filter="academic-projects" aria-pressed="false">Academic Projects</button>
+        <button type="button" class="filter-btn project-filter-btn" data-filter="freelance-projects" aria-pressed="false">Freelance Projects</button>
+      </div>
+      <p class="filter-status" id="filterStatus" role="status" aria-live="polite">Showing all 6 projects</p>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- 1 NEXORA -->
+        <article class="glass project-card reveal tilt" data-categories="web-development database-projects" data-tech="django python sqlite javascript" data-search="nexora crm enterprise sales customers invoices ai agent whatsapp excel">
+          <img src="{{ url_for('static', filename='images/project-nexora-crm.png') }}" alt="Illustrated dashboard visual for NEXORA CRM with charts and panels" width="1200" height="675" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta"><span class="badge badge-live">● Live</span><span>94 tests passed</span></p>
+            <h3>NEXORA CRM</h3>
+            <p class="project-sub">Enterprise AI-Powered CRM</p>
+            <p>Multi-tenant CRM with role-based access for leads, customers, deals, invoices, tasks, tickets and HR — plus the Nexora AI agent, public signup, lead-capture forms, a customer portal, WhatsApp click-to-chat and Excel/CSV import.</p>
+            <ul class="chip-list small"><li>Django 5</li><li>DRF</li><li>SQLite</li><li>RBAC</li><li>WhiteNoise</li></ul>
+            <div class="project-case">
+              <p><strong>Problem:</strong> Small businesses juggle leads, customers and invoices across spreadsheets and chats, losing follow-ups.</p>
+              <p><strong>Solution:</strong> One multi-tenant CRM where each company sees only its own data, with role-based access and an AI agent for briefings and lead creation.</p>
+              <p><strong>Key features:</strong> Leads/customers/deals/invoices/tasks/tickets/HR, public signup, lead capture, customer portal, WhatsApp click-to-chat, Excel/CSV import, 94 tests.</p>
+              <p><strong>Status:</strong> Live and maintained with weekly features.</p>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-ghost btn-small project-details-btn">Case Study</button>
+              <button type="button" class="btn btn-ghost btn-small project-image-btn">View Image</button>
+
+              <a class="btn btn-primary btn-small" href="https://nexoracrm.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a class="btn btn-ghost btn-small" href="https://github.com/udit2004-tech/nexora-crm" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a class="btn btn-ghost btn-small" href="https://www.linkedin.com/feed/update/urn:li:activity:7540392522628657152/" target="_blank" rel="noopener noreferrer">LinkedIn Post</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 DUKH HARTA -->
+        <article class="glass project-card reveal tilt" data-categories="web-development database-projects academic-projects" data-tech="flask python sqlite javascript" data-search="dukh harta sukh karta samadhan help guides hindi scam checker">
+          <img src="{{ url_for('static', filename='images/project-dukh-harta.png') }}" alt="Illustrated help-centre cards visual for Dukh Harta, Sukh Karta" width="1200" height="675" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta"><span class="badge badge-live">● Live</span><span>56 tests passed</span></p>
+            <h3>Dukh Harta, Sukh Karta</h3>
+            <p class="project-sub">All-in-One Real World Problem Solutions</p>
+            <p>Hindi + English help platform with 10 help areas, 49 guides, 12 ready templates, a Scam Checker, loan EMI and budget calculators, a My Action Plan tracker, tap-to-call helplines and a help-centre map. Earlier listed on LinkedIn as Samadhan.</p>
+            <ul class="chip-list small"><li>Flask</li><li>Python</li><li>SQLite</li><li>Hindi + English</li></ul>
+            <div class="project-case">
+              <p><strong>Problem:</strong> Ordinary people face scams, paperwork and money problems without simple, trustworthy step-by-step help.</p>
+              <p><strong>Solution:</strong> A free Hindi + English platform with 49 guides, templates, calculators, a scam checker and personal action plans.</p>
+              <p><strong>Key features:</strong> 10 help areas, 12 templates, EMI/budget calculators, My Action Plan tracker, helplines, help-centre map, 56 tests.</p>
+              <p><strong>Status:</strong> Live and maintained with weekly features.</p>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-ghost btn-small project-details-btn">Case Study</button>
+              <button type="button" class="btn btn-ghost btn-small project-image-btn">View Image</button>
+
+              <a class="btn btn-primary btn-small" href="https://dukharta.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a class="btn btn-ghost btn-small" href="https://www.linkedin.com/in/udit-bhardwaj-91a560351/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 ANNAPURNA -->
+        <article class="glass project-card reveal tilt" data-categories="web-development ai-ml database-projects academic-projects" data-tech="flask python sqlite data javascript" data-search="annapurna ai food surplus forecasting randomforest ngo donors">
+          <img src="{{ url_for('static', filename='images/project-annapurna-ai.png') }}" alt="Illustrated forecasting chart visual for Annapurna AI" width="1200" height="675" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta"><span class="badge">Flagship</span><span>116 tests passed</span></p>
+            <h3>Annapurna AI</h3>
+            <p class="project-sub">Food-Surplus Redistribution Platform</p>
+            <p>Connects donors, NGOs, volunteers and sponsors with role-based dashboards, RandomForest surplus forecasting, smart matching, QR/OTP secure pickup, an English/Hindi chatbot and PDF/Excel/CSV reporting.</p>
+            <ul class="chip-list small"><li>Flask</li><li>SQLite</li><li>RandomForest</li><li>Chart.js</li><li>Leaflet</li></ul>
+            <div class="project-case">
+              <p><strong>Problem:</strong> Surplus food from events and donors often goes to waste while nearby people need it.</p>
+              <p><strong>Solution:</strong> Role-based platform matching donors, NGOs, volunteers and sponsors, with forecasting and secure QR/OTP pickup.</p>
+              <p><strong>Key features:</strong> RandomForest forecasting measured with MAE/RMSE/MAPE, smart matching, EN/HI chatbot, PDF/Excel/CSV reports, 116 tests.</p>
+              <p><strong>Status:</strong> Completed flagship project; demo available on request.</p>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-ghost btn-small project-details-btn">Case Study</button>
+              <button type="button" class="btn btn-ghost btn-small project-image-btn">View Image</button>
+
+              <a class="btn btn-primary btn-small" href="mailto:ubtanu1234@gmail.com?subject=Annapurna%20AI%20demo%20request">Ask for a Demo</a>
+              <a class="btn btn-ghost btn-small" href="https://www.linkedin.com/in/udit-bhardwaj-91a560351/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 SCRAPING -->
+        <article class="glass project-card reveal tilt" data-categories="python-projects academic-projects" data-tech="python data" data-search="codealpha web scraping python data collection">
+          <img src="{{ url_for('static', filename='images/project-codealpha-scraping.png') }}" alt="Illustrated code-window visual for the CodeAlpha Web Scraping Python project" width="1200" height="675" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta"><span class="badge">GitHub</span><span>Python project</span></p>
+            <h3>CodeAlpha Web Scraping</h3>
+            <p class="project-sub">Python Web Scraping Project</p>
+            <p>A Python web-scraping project published on GitHub. Open the repository to read the code and see how it collects and structures web data.</p>
+            <ul class="chip-list small"><li>Python</li><li>Web Scraping</li><li>GitHub</li></ul>
+            <div class="project-case">
+              <p><strong>Problem:</strong> Collecting structured data from websites by hand is slow and error-prone.</p>
+              <p><strong>Solution:</strong> A Python web-scraping project published on GitHub showing automated collection and structuring of web data.</p>
+              <p><strong>Key features:</strong> Python scraping code in a public repository you can read and run.</p>
+              <p><strong>Status:</strong> Completed and published on GitHub.</p>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-ghost btn-small project-details-btn">Case Study</button>
+              <button type="button" class="btn btn-ghost btn-small project-image-btn">View Image</button>
+
+              <a class="btn btn-primary btn-small" href="https://github.com/udit2004-tech/CodeAlpha_web-scraping" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 VISUALIZATION -->
+        <article class="glass project-card reveal tilt" data-categories="python-projects academic-projects" data-tech="python data" data-search="codealpha data visualization charts python">
+          <img src="{{ url_for('static', filename='images/project-codealpha-visualization.png') }}" alt="Illustrated chart visual for the CodeAlpha Data Visualization Python project" width="1200" height="675" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta"><span class="badge">GitHub</span><span>Python project</span></p>
+            <h3>CodeAlpha Data Visualization</h3>
+            <p class="project-sub">Python Data Visualization Project</p>
+            <p>A Python data-visualization project published on GitHub. Open the repository to read the code and see the charts it produces.</p>
+            <ul class="chip-list small"><li>Python</li><li>Data Visualization</li><li>GitHub</li></ul>
+            <div class="project-case">
+              <p><strong>Problem:</strong> Raw numbers are hard to understand without clear visuals.</p>
+              <p><strong>Solution:</strong> A Python data-visualization project published on GitHub that turns data into readable charts.</p>
+              <p><strong>Key features:</strong> Python charting code in a public repository you can read and run.</p>
+              <p><strong>Status:</strong> Completed and published on GitHub.</p>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-ghost btn-small project-details-btn">Case Study</button>
+              <button type="button" class="btn btn-ghost btn-small project-image-btn">View Image</button>
+
+              <a class="btn btn-primary btn-small" href="https://github.com/udit2004-tech/CodeAlpha_data_visualization" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 YOUTUBE -->
+        <article class="glass project-card reveal tilt" data-categories="academic-projects" data-tech="javascript data" data-search="youtube python course teaching lessons channel">
+          <img src="{{ url_for('static', filename='images/project-youtube.png') }}" alt="Illustrated video-player visual for the Udit Bhardwaj YouTube channel" width="1200" height="675" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta"><span class="badge">Teaching</span><span>Content, not a client project</span></p>
+            <h3>Udit Bhardwaj on YouTube</h3>
+            <p class="project-sub">Educational Channel — Python &amp; IT Lessons</p>
+            <p>Structured Python course and IT syllabus lessons for BCA/B.Tech/MCA students, explained in Hinglish with English captions, diagrams, custom thumbnails and practice questions.</p>
+            <ul class="chip-list small"><li>Python Course</li><li>IT Syllabus</li><li>Hinglish + English Captions</li></ul>
+            <div class="project-case">
+              <p><strong>Problem:</strong> BCA/B.Tech/MCA students often find syllabus topics explained too fast or only in difficult English.</p>
+              <p><strong>Solution:</strong> Structured lessons in Hinglish with English captions, diagrams, thumbnails and practice questions.</p>
+              <p><strong>Key features:</strong> Python course parts, IT syllabus topics, custom thumbnails, pinned practice questions.</p>
+              <p><strong>Status:</strong> Ongoing educational channel.</p>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-ghost btn-small project-details-btn">Case Study</button>
+              <button type="button" class="btn btn-ghost btn-small project-image-btn">View Image</button>
+
+              <a class="btn btn-primary btn-small" href="https://www.youtube.com/@UditBhardwaj-yl4mi" target="_blank" rel="noopener noreferrer">Watch Channel</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="glass card empty-state" id="projectEmpty" hidden>
+        <h3 id="projectEmptyTitle">No projects match</h3>
+        <p id="projectEmptyText">Try another search, category or technology.</p>
+        <a class="btn btn-primary btn-small" href="#inquiry">Start a project inquiry</a>
+      </div>
+    </section>
+
+    <!-- ================= TERMINAL ================= -->
+    <section class="section container" id="terminal" aria-labelledby="terminal-heading">
+      <p class="section-kicker">Interactive Terminal</p>
+      <h2 class="section-title" id="terminal-heading">Ask my portfolio <span class="gradient-text">like a developer</span></h2>
+      <p class="section-lead">A safe simulated terminal. It never runs operating-system commands; it only answers from this portfolio's real information.</p>
+      <div class="terminal glass" role="region" aria-label="Interactive portfolio terminal">
+        <div class="terminal-bar" aria-hidden="true"><span></span><span></span><span></span><strong>udit@portfolio: ~</strong></div>
+        <div class="terminal-output" id="terminalOutput" aria-live="polite" tabindex="0"></div>
+        <form class="terminal-form" id="terminalForm">
+          <label class="sr-only" for="terminalInput">Terminal command</label>
+          <span aria-hidden="true">$</span>
+          <input id="terminalInput" type="text" autocomplete="off" spellcheck="false" placeholder="Type help and press Enter">
+          <button class="btn btn-primary btn-small" type="submit">Run</button>
+        </form>
+        <div class="terminal-chips" aria-label="Example commands">
+          <button type="button" data-command="help">help</button>
+          <button type="button" data-command="about">about</button>
+          <button type="button" data-command="skills">skills</button>
+          <button type="button" data-command="projects">projects</button>
+          <button type="button" data-command="services">services</button>
+          <button type="button" data-command="contact">contact</button>
+          <button type="button" data-command="clear">clear</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section class="section container" id="education" aria-labelledby="education-heading">
+      <p class="section-kicker">Education</p>
+      <h2 class="section-title" id="education-heading">Currently studying, <span class="gradient-text">already building</span></h2>
+      <article class="glass card education-card reveal">
+        <div>
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p class="project-sub">Future University, Bareilly · Aug 2024 – Present · Currently in 5th semester (3rd year)</p>
+          <p>Focus areas: programming, web development, databases, data analysis and software delivery. Activities include data-related work and cricket, with the goal of becoming a good data analyst. Alongside coursework I build and publish complete products — live websites, a CRM and data projects — and teach what I learn on YouTube.</p>
+        </div>
+        <ul class="chip-list">
+          <li>Programming</li><li>Web Development</li><li>Databases</li><li>Software Delivery</li>
+        </ul>
+      </article>
+      <div class="about-grid" style="margin-top:1.2rem">
+        <article class="glass card reveal">
+          <h3>Experience</h3>
+          <ul class="fact-list">
+            <li><strong>Role</strong><span>Employee — Cogent E Services (Full-time)</span></li>
+            <li><strong>Period</strong><span>Oct 2023 – Nov 2024</span></li>
+            <li><strong>Location</strong><span>Bareilly, Uttar Pradesh, India</span></li>
+            <li><strong>Skills</strong><span>Employee Representation, Data Analysis</span></li>
+          </ul>
+        </article>
+        <article class="glass card reveal">
+          <h3>Certifications</h3>
+          <ul class="check-list">
+            <li><strong>AxonCore Technologies – Data Analyst Internship</strong> — Axonaspire Metrics · Issued Jun 2026</li>
+            <li><strong>Intern at Sysslan IT Solutions</strong> — Sysslan IT Solutions · Issued May 2026 · Credential ID SYS-2025-INT-11473</li>
+            <li><strong>Data Analysis Intern at Cognifyz IT Solutions Pvt. Ltd.</strong> — Cognifyz Internship Program · Issued May 2026 · Credential ID CTI/A1/C355380</li>
+            <li><strong>ClinchEdge Global Services</strong> — ClinchEdge Global Services · Credential ID CG-0904-46</li>
+            <li><strong>CODE ALPHA</strong> — CodeAlpha · Issued May 2026 · Credential ID CA/DF1/70338</li>
+            <li><strong>IBM Certified Getting Started with AI</strong> — IBM · Issued Jan 2026</li>
+            <li><strong>AI Innovative University</strong> — Future University Bareilly · Issued Mar 2026</li>
+            <li><strong>ICMRI</strong> — Future University · Issued Mar 2026</li>
+            <li><strong>UVACON</strong> — Future University · Issued Mar 2025</li>
+          </ul>
+          <p class="muted small">Verify these on my <a href="https://www.linkedin.com/in/udit-bhardwaj-91a560351/details/certifications/" target="_blank" rel="noopener noreferrer">LinkedIn certifications page</a>.</p>
+        </article>
+        <article class="glass card reveal">
+          <h3>Career Goal</h3>
+          <p>To grow as a data analyst and full-stack developer who turns data into insights and ideas into complete, working software — through continuous learning, internships and certifications.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section container" id="services" aria-labelledby="services-heading">
+      <p class="section-kicker">Services</p>
+      <h2 class="section-title" id="services-heading">Freelance services for <span class="gradient-text">real businesses</span></h2>
+      <p class="section-lead">Available for internships and freelance projects. Use the price estimator below for an indicative range, then send a project inquiry for an honest custom quote.</p>
+      <div class="services-grid">
+        <article class="glass card service-card reveal"><h3>Personal Portfolio Development</h3><p>A premium portfolio like this one for students and professionals.</p><p><strong>Deliverables:</strong> Responsive pages, project showcase, resume download, contact/inquiry forms, SEO basics.</p><p><strong>Technologies:</strong> HTML, CSS, JavaScript, Flask</p><button type="button" class="btn btn-primary btn-small quote-btn" data-quote-type="Personal Portfolio Website">Request a Quote</button></article>
+        <article class="glass card service-card reveal"><h3>Business Website Development</h3><p>A complete website for a shop, clinic, institute or local business.</p><p><strong>Deliverables:</strong> Home/services/about/contact pages, maps and enquiry form, mobile-first design.</p><p><strong>Technologies:</strong> HTML, CSS, JavaScript, Flask</p><button type="button" class="btn btn-primary btn-small quote-btn" data-quote-type="Business Website">Request a Quote</button></article>
+        <article class="glass card service-card reveal"><h3>Landing Page Development</h3><p>One focused page to promote a product, course or offer.</p><p><strong>Deliverables:</strong> Hero, benefits, proof sections, lead form and fast loading.</p><p><strong>Technologies:</strong> HTML, CSS, JavaScript</p><button type="button" class="btn btn-primary btn-small quote-btn" data-quote-type="Landing Page">Request a Quote</button></article>
+        <article class="glass card service-card reveal"><h3>Company Websites</h3><p>Multi-page company presence with services, team and careers sections.</p><p><strong>Deliverables:</strong> Structured pages, enquiry routing, SEO metadata and analytics setup guidance.</p><p><strong>Technologies:</strong> HTML, CSS, JavaScript, Flask</p><button type="button" class="btn btn-primary btn-small quote-btn" data-quote-type="Company Website">Request a Quote</button></article>
+        <article class="glass card service-card reveal"><h3>Responsive Website Design</h3><p>Designs that work beautifully on phones, tablets and desktops.</p><p><strong>Deliverables:</strong> Mobile menu, flexible grids, touch-friendly controls, accessibility checks.</p><p><strong>Technologies:</strong> CSS Grid, Flexbox, JavaScript</p><button type="button" class="btn btn-primary btn-small quote-btn" data-quote-type="Responsive Website Design">Request a Quote</button></article>
+        <article class="glass card service-card reveal"><h3>Basic Web Application Development</h3><p>Login, dashboards and database-backed tools for real workflows.</p><p><strong>Deliverables:</strong> Auth, roles, CRUD screens, reports and SQLite/MySQL storage.</p><p><strong>Technologies:</strong> Python, Flask/Django, SQLite/MySQL</p><button type="button" class="btn btn-primary btn-small quote-btn" data-quote-type="Web Application">Request a Quote</button></article>
+        <article class="glass card service-card reveal"><h3>Website Redesign</h3><p>Modernise an old or slow website without losing its content.</p><p><strong>Deliverables:</strong> New UI, faster pages, fixed forms and updated SEO basics.</p><p><strong>Technologies:</strong> HTML, CSS, JavaScript, Flask</p><button type="button" class="btn btn-primary btn-small quote-btn" data-quote-type="Website Redesign">Request a Quote</button></article>
+        <article class="glass card service-card reveal"><h3>Website Maintenance</h3><p>Ongoing fixes, content updates and small new features.</p><p><strong>Deliverables:</strong> Bug fixing, backups guidance, feature updates and deployment help.</p><p><strong>Technologies:</strong> Git, GitHub, PythonAnywhere/Render</p><button type="button" class="btn btn-primary btn-small quote-btn" data-quote-type="Website Maintenance">Request a Quote</button></article>
+        <article class="glass card service-card reveal"><h3>Basic Database Integration</h3><p>Connect forms and dashboards to a real database safely.</p><p><strong>Deliverables:</strong> Parameterized queries, admin views, CSV/Excel export where needed.</p><p><strong>Technologies:</strong> SQLite, MySQL, PostgreSQL, SQL</p><button type="button" class="btn btn-primary btn-small quote-btn" data-quote-type="Database Integration">Request a Quote</button></article>
+      </div>
+    </section>
+
+
+    <!-- ================= PRICE ESTIMATOR ================= -->
+    <section class="section container" id="estimator" aria-labelledby="estimator-heading">
+      <p class="section-kicker">Price Estimator</p>
+      <h2 class="section-title" id="estimator-heading">Indicative project <span class="gradient-text">price estimate</span></h2>
+      <p class="section-lead">Choose your requirements to see an indicative INR range. This is an estimate, not a binding quotation. No payment is taken here, and the final quote is confirmed only after discussion. Delivery time is agreed personally, never promised automatically.</p>
+      <div class="estimator-grid">
+        <form class="glass card contact-form estimator-form" id="estimatorForm">
+          <label for="estType">Website type</label>
+          <select id="estType" name="type">
+            <option value="landing">Landing page</option>
+            <option value="portfolio" selected>Personal portfolio</option>
+            <option value="business">Business website</option>
+            <option value="company">Company website</option>
+            <option value="webapp">Web application / dashboard</option>
+            <option value="redesign">Website redesign</option>
+          </select>
+          <label for="estPages">Number of pages: <output id="estPagesOut" for="estPages">5</output></label>
+          <input type="range" id="estPages" name="pages" min="1" max="30" value="5">
+          <label for="estDesign">Design complexity</label>
+          <select id="estDesign" name="design">
+            <option value="simple">Simple clean design</option>
+            <option value="premium" selected>Premium custom design</option>
+            <option value="advanced">Advanced animations / interactive</option>
+          </select>
+          <fieldset class="check-fieldset">
+            <legend>Additional features</legend>
+            <label><input type="checkbox" name="feature" value="contactForm"> Contact / inquiry form</label>
+            <label><input type="checkbox" name="feature" value="blog"> Blog</label>
+            <label><input type="checkbox" name="feature" value="admin"> Admin dashboard</label>
+            <label><input type="checkbox" name="feature" value="payments"> Payment gateway integration</label>
+            <label><input type="checkbox" name="feature" value="seo"> SEO setup</label>
+            <label><input type="checkbox" name="feature" value="multilingual"> Hindi + English</label>
+          </fieldset>
+          <label for="estBackend">Backend requirement</label>
+          <select id="estBackend" name="backend">
+            <option value="none">No backend (static pages)</option>
+            <option value="flask" selected>Flask backend</option>
+            <option value="django">Django backend</option>
+          </select>
+          <label for="estDatabase">Database requirement</label>
+          <select id="estDatabase" name="database">
+            <option value="none">No database</option>
+            <option value="sqlite" selected>SQLite</option>
+            <option value="mysql">MySQL / PostgreSQL</option>
+          </select>
+          <label for="estDelivery">Delivery preference</label>
+          <select id="estDelivery" name="delivery">
+            <option value="standard" selected>Standard pace</option>
+            <option value="priority">Priority (discuss first)</option>
+          </select>
+        </form>
+        <article class="glass card estimator-result reveal" aria-live="polite">
+          <h3>Your indicative estimate</h3>
+          <p class="estimate-range" id="estimateRange">₹—</p>
+          <p><strong>Estimated complexity:</strong> <span id="estimateComplexity">—</span></p>
+          <h4>Selected requirements</h4>
+          <ul class="check-list" id="estimateSummary"></ul>
+          <p class="muted small">Estimate only, not a binding quotation. Final price depends on exact scope, content readiness and revisions, confirmed after discussion.</p>
+          <button type="button" class="btn btn-primary btn-block" id="requestCustomQuote">Request a Custom Quote</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PROJECT INQUIRY ================= -->
+    <section class="section container" id="inquiry" aria-labelledby="inquiry-heading">
+      <p class="section-kicker">Project Inquiry</p>
+      <h2 class="section-title" id="inquiry-heading">Tell me about <span class="gradient-text">your project</span></h2>
+      <p class="section-lead">Share your requirement and you will receive a unique reference number. I reply by email with honest options and next steps.</p>
+      <form class="glass card contact-form inquiry-form reveal" id="inquiryForm" method="post" action="{{ url_for('project_inquiry') }}" novalidate>
+        {% if inquiry_success %}<p class="form-alert success" role="status">{{ inquiry_success }}</p>{% endif %}
+        {% if inquiry_error %}<p class="form-alert error" role="alert">{{ inquiry_error }}</p>{% endif %}
+        <p class="form-alert" id="inquiryStatus" role="status" aria-live="polite" hidden></p>
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <div class="honeypot" aria-hidden="true"><label for="inquiry-website">Website</label><input type="text" id="inquiry-website" name="website" tabindex="-1" autocomplete="off"></div>
+        <div class="form-grid">
+          <div><label for="inq-name">Your name *</label><input type="text" id="inq-name" name="name" maxlength="80" autocomplete="name" required></div>
+          <div><label for="inq-email">Your email *</label><input type="email" id="inq-email" name="email" maxlength="120" autocomplete="email" required></div>
+          <div><label for="inq-business">Business name (optional)</label><input type="text" id="inq-business" name="business" maxlength="120" autocomplete="organization"></div>
+          <div><label for="inq-type">Project type *</label>
+            <select id="inq-type" name="project_type" required>
+              <option value="">Choose project type</option>
+              <option>Personal Portfolio Website</option><option>Business Website</option><option>Landing Page</option>
+              <option>Company Website</option><option>Responsive Website Design</option><option>Web Application</option>
+              <option>Website Redesign</option><option>Website Maintenance</option><option>Database Integration</option>
+              <option>CRM / Admin Dashboard</option><option>Python Automation / Data</option><option>Other</option>
+            </select></div>
+          <div><label for="inq-budget">Expected budget range</label>
+            <select id="inq-budget" name="budget">
+              <option value="">Choose budget range</option>
+              <option>Under ₹5,000</option><option>₹5,000 – ₹10,000</option><option>₹10,000 – ₹25,000</option>
+              <option>₹25,000 – ₹50,000</option><option>Above ₹50,000</option><option>Not sure yet</option>
+            </select></div>
+          <div><label for="inq-deadline">Preferred deadline</label><input type="text" id="inq-deadline" name="deadline" maxlength="100" placeholder="e.g. within 3 weeks"></div>
+        </div>
+        <label for="inq-description">Project description *</label>
+        <textarea id="inq-description" name="description" rows="6" minlength="20" maxlength="5000" required placeholder="What should the website do? Who will use it? Any pages or features you already know you need?"></textarea>
+        <label for="inq-features">Required features</label>
+        <input type="text" id="inq-features" name="features" maxlength="1000" placeholder="e.g. contact form, blog, admin login, Hindi + English">
+        <label for="inq-reference">Reference website URL (optional)</label>
+        <input type="url" id="inq-reference" name="reference_url" maxlength="500" placeholder="https://example.com">
+        <button class="btn btn-primary btn-block" type="submit" id="inquiryButton">Send Project Inquiry</button>
+        <p class="muted small">Stored securely on this site with a unique reference number. No payment is taken and no delivery date is promised automatically.</p>
+      </form>
+    </section>
+
+    <!-- ================= WORKFLOW ================= -->
+    <section class="section container" id="workflow" aria-labelledby="workflow-heading">
+      <p class="section-kicker">Project Workflow</p>
+      <h2 class="section-title" id="workflow-heading">How we will <span class="gradient-text">work together</span></h2>
+      <ol class="workflow-timeline">
+        <li><span>1</span><div><h3>Initial discussion</h3><p>We talk about your goal, audience and budget honestly.</p></div></li>
+        <li><span>2</span><div><h3>Requirement collection</h3><p>Pages, features, content and reference websites are listed.</p></div></li>
+        <li><span>3</span><div><h3>Project planning</h3><p>Scope, price and milestones are agreed before work starts.</p></div></li>
+        <li><span>4</span><div><h3>Design and prototype</h3><p>You see the look and structure before full development.</p></div></li>
+        <li><span>5</span><div><h3>Development</h3><p>Frontend, backend and database are built step by step.</p></div></li>
+        <li><span>6</span><div><h3>Testing</h3><p>Forms, links, mobile layout and edge cases are checked.</p></div></li>
+        <li><span>7</span><div><h3>Client review</h3><p>You review the working site and request agreed changes.</p></div></li>
+        <li><span>8</span><div><h3>Final delivery</h3><p>Deployment, handover notes and source code as agreed.</p></div></li>
+        <li><span>9</span><div><h3>Maintenance and support</h3><p>Fixes and small improvements after launch, by agreement.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section container" id="experience" aria-labelledby="experience-heading">
+      <p class="section-kicker">Experience &amp; Education</p>
+      <h2 class="section-title" id="experience-heading">Real milestones, <span class="gradient-text">honestly shown</span></h2>
+      <div class="about-grid">
+        <article class="glass card reveal">
+          <h3>Professional experience</h3>
+          <ul class="fact-list">
+            <li><strong>Role</strong><span>Employee — Cogent E Services (Full-time)</span></li>
+            <li><strong>Period</strong><span>Oct 2023 – Nov 2024</span></li>
+            <li><strong>Location</strong><span>Bareilly, Uttar Pradesh, India</span></li>
+            <li><strong>Skills</strong><span>Employee Representation, Data Analysis</span></li>
+          </ul>
+          <p class="muted">No duties are invented beyond what LinkedIn shows.</p>
+        </article>
+        <article class="glass card reveal">
+          <h3>Education</h3>
+          <p><strong>Bachelor of Computer Applications (BCA)</strong><br>Future University, Bareilly · Aug 2024 – Present · 5th semester (3rd year)</p>
+          <p class="muted">Focus: programming, web development, databases, data analysis and software delivery. Activities include data-related work and cricket.</p>
+          <h3>Academic projects</h3>
+          <p class="muted">Annapurna AI, Dukh Harta Sukh Karta, CodeAlpha Python projects and structured YouTube lessons.</p>
+        </article>
+        <article class="glass card reveal">
+          <h3>Internships &amp; certifications (9)</h3>
+          <ul class="check-list">
+            <li>AxonCore Technologies – Data Analyst Internship (Jun 2026)</li>
+            <li>Intern at Sysslan IT Solutions (May 2026)</li>
+            <li>Data Analysis Intern, Cognifyz (May 2026)</li>
+            <li>ClinchEdge Global Services</li>
+            <li>CODE ALPHA (May 2026)</li>
+            <li>IBM Certified Getting Started with AI (Jan 2026)</li>
+            <li>AI Innovative University &amp; ICMRI (Mar 2026)</li>
+            <li>UVACON (Mar 2025)</li>
+          </ul>
+          <p class="muted small">Full details with credential IDs are in the Education section above and on LinkedIn.</p>
+        </article>
+      </div>
+      <ol class="timeline wide-timeline">
+        <li><span>2023</span><div><strong>Work begins</strong><p>Cogent E Services, Bareilly.</p></div></li>
+        <li><span>2024</span><div><strong>BCA at Future University</strong><p>Degree journey begins, Aug 2024.</p></div></li>
+        <li><span>2025</span><div><strong>UVACON</strong><p>First listed certification, Mar 2025.</p></div></li>
+        <li><span>2026</span><div><strong>Internships, certifications &amp; live products</strong><p>Data/AI credentials plus NEXORA CRM and Dukh Harta, Sukh Karta live.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- ================= RESUME ================= -->
+    <section class="section container" id="resume" aria-labelledby="resume-heading">
+      <p class="section-kicker">Resume</p>
+      <h2 class="section-title" id="resume-heading">One page, <span class="gradient-text">ready to share</span></h2>
+      <div class="glass card resume-card reveal">
+        <div>
+          <h3>Udit Bhardwaj — Resume (PDF)</h3>
+          <p>Skills, flagship projects with live links, education and contact details in a clean one-page PDF for internships and freelance enquiries.</p>
+        </div>
+        <div class="resume-actions">
+          <a class="btn btn-primary" href="{{ url_for('static', filename='resume/Udit-Bhardwaj-Resume.pdf') }}" download>Download Resume PDF</a>
+          <a class="btn btn-ghost" href="{{ url_for('static', filename='resume/Udit-Bhardwaj-Resume.pdf') }}" target="_blank" rel="noopener noreferrer">Open in Browser</a>
+        </div>
+      </div>
+      <div class="resume-preview glass reveal">
+        <iframe src="{{ url_for('static', filename='resume/Udit-Bhardwaj-Resume.pdf') }}" title="Online preview of Udit Bhardwaj resume PDF" loading="lazy"></iframe>
+        <p class="muted small">If the preview does not load in your browser, use <a href="{{ url_for('static', filename='resume/Udit-Bhardwaj-Resume.pdf') }}" target="_blank" rel="noopener noreferrer">Open in Browser</a> or download the PDF.</p>
+      </div>
+      <div class="about-grid resume-summary">
+        <article class="glass card reveal"><h3>Education</h3><p>BCA, Future University Bareilly, Aug 2024 – Present, 5th semester.</p></article>
+        <article class="glass card reveal"><h3>Technical skills</h3><p>Python, SQL, JavaScript, HTML/CSS, Flask, Django, DRF, SQLite, REST APIs, Git/GitHub, data analysis.</p></article>
+        <article class="glass card reveal"><h3>Projects</h3><p>NEXORA CRM (live), Dukh Harta Sukh Karta (live), Annapurna AI, CodeAlpha Python projects, YouTube teaching channel.</p></article>
+        <article class="glass card reveal"><h3>Certifications</h3><p>9 LinkedIn-listed credentials including AxonCore, Sysslan, Cognifyz, CodeAlpha and IBM AI.</p></article>
+        <article class="glass card reveal"><h3>Experience</h3><p>Employee, Cogent E Services, Oct 2023 – Nov 2024, Bareilly.</p></article>
+        <article class="glass card reveal"><h3>Contact</h3><p><a href="mailto:ubtanu1234@gmail.com">ubtanu1234@gmail.com</a><br>Bareilly, Uttar Pradesh, India</p></article>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="section container" id="testimonials" aria-labelledby="testimonials-heading">
+      <p class="section-kicker">Testimonials</p>
+      <h2 class="section-title" id="testimonials-heading">Client feedback, <span class="gradient-text">without fake reviews</span></h2>
+      <article class="glass card testimonial-empty reveal">
+        <h3>Client feedback coming soon</h3>
+        <p>I do not publish invented testimonials. Genuine client feedback will appear here with the client's name, project type and permission.</p>
+        <p>Want to be my first featured client? <a href="#inquiry">Start a project inquiry</a> and let's build something worth reviewing.</p>
+      </article>
+    </section>
+
+    <!-- ================= BLOG ================= -->
+    <section class="section container" id="blog" aria-labelledby="blog-heading">
+      <p class="section-kicker">Technical Blog</p>
+      <h2 class="section-title" id="blog-heading">Articles for <span class="gradient-text">students &amp; builders</span></h2>
+      <div class="explorer-controls">
+        <label class="sr-only" for="homeBlogSearch">Search articles</label>
+        <input type="search" id="homeBlogSearch" placeholder="Search articles…" autocomplete="off">
+        <label class="sr-only" for="homeBlogCategory">Filter articles by category</label>
+        <select id="homeBlogCategory">
+          <option value="all">All categories</option>
+          {% for category in articles|map(attribute='category')|unique|list %}<option value="{{ category }}">{{ category }}</option>{% endfor %}
+        </select>
+      </div>
+      <p class="filter-status" id="homeBlogStatus" role="status" aria-live="polite">Showing all {{ articles|length }} articles</p>
+      <div class="blog-grid" id="homeBlogGrid">
+        {% for article in articles %}
+        <article class="glass card blog-card reveal" data-category="{{ article.category }}" data-search="{{ (article.title ~ ' ' ~ article.category ~ ' ' ~ article.excerpt)|lower }}">
+          <p class="project-meta"><span class="badge">{{ article.category }}</span><span>{{ article.reading_time }} min read</span></p>
+          <h3><a href="{{ url_for('blog_article', slug=article.slug) }}">{{ article.title }}</a></h3>
+          <p class="muted">{{ article.excerpt }}</p>
+          <a class="btn btn-ghost btn-small" href="{{ url_for('blog_article', slug=article.slug) }}">Read article →</a>
+        </article>
+        {% endfor %}
+      </div>
+      <p class="glass card empty-state" id="homeBlogEmpty" hidden>No articles match your search.</p>
+      <p><a class="btn btn-ghost" href="{{ url_for('blog_page') }}">Open full blog page</a></p>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section container" id="contact" aria-labelledby="contact-heading">
+      <p class="section-kicker">Contact</p>
+      <h2 class="section-title" id="contact-heading">Let&rsquo;s build <span class="gradient-text">something useful</span></h2>
+      <div class="contact-grid">
+        <article class="glass card reveal">
+          <h3>Contact details</h3>
+          <ul class="fact-list">
+            <li><strong>Email</strong><span><a href="mailto:ubtanu1234@gmail.com">ubtanu1234@gmail.com</a></span></li>
+            <li><strong>Location</strong><span>Bareilly, Uttar Pradesh, India</span></li>
+            <li><strong>LinkedIn</strong><span><a href="https://www.linkedin.com/in/udit-bhardwaj-91a560351/" target="_blank" rel="noopener noreferrer">linkedin.com/in/udit-bhardwaj-91a560351</a></span></li>
+            <li><strong>GitHub</strong><span><a href="https://github.com/udit2004-tech" target="_blank" rel="noopener noreferrer">github.com/udit2004-tech</a></span></li>
+            <li><strong>YouTube</strong><span><a href="https://www.youtube.com/@UditBhardwaj-yl4mi" target="_blank" rel="noopener noreferrer">youtube.com/@UditBhardwaj-yl4mi</a></span></li>
+          </ul>
+          <p class="muted">For internships, freelance work or collaboration, the form or a direct email both reach me. Email is my public contact channel; I do not publish a phone or WhatsApp number on this website.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-small" href="#inquiry">Project Inquiry</a>
+            <a class="btn btn-ghost btn-small" href="mailto:ubtanu1234@gmail.com?subject=Consultation%20request">Request Consultation</a>
+          </div>
+        </article>
+
+        <form class="glass card contact-form reveal" id="contactForm" method="post" action="{{ url_for('contact') }}" novalidate>
+          <h3>Send a message</h3>
+          {% if form_success %}<p class="form-alert success" role="status">{{ form_success }}</p>{% endif %}
+          {% if form_error %}<p class="form-alert error" role="alert">{{ form_error }}</p>{% endif %}
+          <p class="form-alert" id="formStatus" role="status" aria-live="polite" hidden></p>
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <!-- Honeypot: hidden from people, tempting for spam bots -->
+          <div class="honeypot" aria-hidden="true">
+            <label for="website">Website</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" maxlength="80" autocomplete="name" required placeholder="e.g. Priya Sharma">
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" maxlength="120" autocomplete="email" required placeholder="you@example.com">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" maxlength="120" required placeholder="Internship / freelance project / collaboration">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" minlength="10" maxlength="3000" required placeholder="Tell me what you need, your timeline, and any links that help."></textarea>
+          <button class="btn btn-primary btn-block" type="submit" id="sendButton">Send Message</button>
+          <p class="muted small">Your message is stored securely on this site so I can reply by email. No spam, ever.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#home" aria-label="Back to top"><span class="brand-mark" aria-hidden="true">U</span><span class="brand-text">Udit<em>Bhardwaj</em></span></a>
+        <p>BCA student and full-stack developer building complete working software with Python, Flask and Django.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Connect</h3>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/udit-bhardwaj-91a560351/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/udit2004-tech" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.youtube.com/@UditBhardwaj-yl4mi" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="mailto:ubtanu1234@gmail.com">ubtanu1234@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Udit Bhardwaj · Bareilly, Uttar Pradesh, India · Built with Flask, HTML, CSS &amp; JavaScript</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal glass" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close case study">×</button>
+      <img id="modalImage" src="" alt="" width="1200" height="675">
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+      <div class="project-actions" id="modalActions"></div>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="lightbox" hidden>
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Project image viewer">
+      <button class="modal-close" id="lightboxClose" type="button" aria-label="Close image viewer">×</button>
+      <img id="lightboxImage" src="" alt="">
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <div class="assistant" id="assistant">
+    <button class="assistant-toggle" id="assistantToggle" type="button" aria-expanded="false" aria-controls="assistantPanel" aria-label="Open portfolio assistant">💬</button>
+    <section class="assistant-panel glass" id="assistantPanel" aria-label="Portfolio assistant" hidden>
+      <header>
+        <div><strong>Portfolio Assistant</strong><p>Answers from this site's information. Not a human and not an external AI service.</p></div>
+        <button class="modal-close" id="assistantClose" type="button" aria-label="Close portfolio assistant">×</button>
+      </header>
+      <div class="assistant-messages" id="assistantMessages" aria-live="polite"></div>
+      <div class="assistant-chips" aria-label="Quick questions">
+        <button type="button" data-question="What are your skills?">Skills</button>
+        <button type="button" data-question="Show your projects">Projects</button>
+        <button type="button" data-question="What services do you offer?">Services</button>
+        <button type="button" data-question="What is your price?">Pricing</button>
+        <button type="button" data-question="Are you available?">Availability</button>
+        <button type="button" data-question="How can I contact you?">Contact</button>
+        <button type="button" data-question="Can I download your resume?">Resume</button>
+      </div>
+      <form class="assistant-form" id="assistantForm">
+        <label class="sr-only" for="assistantInput">Ask the portfolio assistant</label>
+        <input id="assistantInput" type="text" autocomplete="off" placeholder="Ask about skills, projects, services…">
+        <button class="btn btn-primary btn-small" type="submit">Ask</button>
+      </form>
+    </section>
+  </div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+  <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</body>
+</html>

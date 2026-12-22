@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block og_type %}article{% endblock %}
+{% block head_extra %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ article.title|tojson }},"description":{{ article.excerpt|tojson }},"datePublished":{{ article.date|string|tojson }},"author":{"@type":"Person","name":"Udit Bhardwaj","email":"mailto:ubtanu1234@gmail.com"},"mainEntityOfPage":{{ article_url|tojson }}}
+</script>
+{% endblock %}
+{% block content %}
+<article class="section article-page" aria-labelledby="article-heading">
+  <p class="section-kicker">{{ article.category }}</p>
+  <h1 class="section-title" id="article-heading">{{ article.title }}</h1>
+  <p class="muted">By Udit Bhardwaj · {{ article.date }} · {{ article.reading_time }} min read{% if article.tags %} · {{ article.tags|join(' · ') }}{% endif %}</p>
+  <div class="glass card article-body">
+    {% for block in blocks %}
+      {% if block.type == 'code' %}<pre><code>{{ block.text }}</code></pre>
+      {% else %}<p>{{ block.text }}</p>{% endif %}
+    {% endfor %}
+  </div>
+  <div class="share-row" aria-label="Share this article">
+    <strong>Share:</strong>
+    <a class="btn btn-ghost btn-small" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/sharing/share-offsite/?url={{ article_url|urlencode }}">LinkedIn</a>
+    <a class="btn btn-ghost btn-small" target="_blank" rel="noopener noreferrer" href="https://twitter.com/intent/tweet?text={{ article.title|urlencode }}&amp;url={{ article_url|urlencode }}">X</a>
+    <a class="btn btn-ghost btn-small" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text={{ (article.title ~ ' ' ~ article_url)|urlencode }}">WhatsApp</a>
+  </div>
+  <h2 class="section-title related-title">Related articles</h2>
+  <div class="blog-grid">
+    {% for item in related %}
+    <article class="glass card blog-card">
+      <p class="project-meta"><span class="badge">{{ item.category }}</span><span>{{ item.reading_time }} min read</span></p>
+      <h3><a href="{{ url_for('blog_article', slug=item.slug) }}">{{ item.title }}</a></h3>
+      <p class="muted">{{ item.excerpt }}</p>
+      <a class="btn btn-ghost btn-small" href="{{ url_for('blog_article', slug=item.slug) }}">Read article →</a>
+    </article>
+    {% endfor %}
+  </div>
+  <p><a href="{{ url_for('blog_page') }}">← All articles</a></p>
+</article>
+{% endblock %}

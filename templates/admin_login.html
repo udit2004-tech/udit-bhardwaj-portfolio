@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section admin-page" aria-labelledby="admin-login-heading">
+  <p class="section-kicker">Owner Only</p>
+  <h1 class="section-title" id="admin-login-heading">Admin <span class="gradient-text">login</span></h1>
+  {% if not admin_enabled %}
+  <article class="glass card">
+    <h2>Admin dashboard is not set up yet</h2>
+    <p class="muted">There is no default username or password. To enable the dashboard, set these environment variables on your host (never commit them to GitHub):</p>
+    <pre><code>ADMIN_USERNAME=your-username
+ADMIN_PASSWORD_HASH=&lt;generated hash&gt;</code></pre>
+    <p class="muted">Generate the hash locally with:</p>
+    <pre><code>python -c "from werkzeug.security import generate_password_hash; print(generate_password_hash('your-strong-password'))"</code></pre>
+    <p class="muted">Then restart the app and return to this page. Full steps are in README.md.</p>
+  </article>
+  {% else %}
+  <form class="glass card contact-form admin-form" method="post" action="{{ url_for('admin_login_submit') }}">
+    {% if error %}<p class="form-alert error" role="alert">{{ error }}</p>{% endif %}
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label for="admin-username">Username</label>
+    <input type="text" id="admin-username" name="username" autocomplete="username" required>
+    <label for="admin-password">Password</label>
+    <input type="password" id="admin-password" name="password" autocomplete="current-password" required>
+    <button class="btn btn-primary btn-block" type="submit">Log in</button>
+  </form>
+  {% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section admin-page" aria-labelledby="admin-heading">
+  <p class="section-kicker">Owner Dashboard</p>
+  <h1 class="section-title" id="admin-heading">Welcome back, <span class="gradient-text">Udit</span></h1>
+  <p><a class="btn btn-ghost btn-small" href="{{ url_for('admin_logout') }}">Log out</a>
+     <a class="btn btn-ghost btn-small" href="{{ url_for('index') }}">View site</a></p>
+
+  <dl class="stats glass" aria-label="Dashboard counters">
+    <div><dt>{{ counts.messages }}</dt><dd>Contact messages</dd></div>
+    <div><dt>{{ counts.inquiries }}</dt><dd>Project inquiries</dd></div>
+    <div><dt>{{ counts.new_inquiries }}</dt><dd>New inquiries</dd></div>
+    <div><dt>{{ counts.articles }}</dt><dd>Blog articles</dd></div>
+  </dl>
+
+  <article class="glass card admin-block">
+    <h2>Availability status (shown in hero)</h2>
+    <form class="contact-form inline-form" method="post" action="{{ url_for('admin_availability') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <label for="availability">Availability text</label>
+      <input type="text" id="availability" name="availability" maxlength="160" value="{{ availability }}" required>
+      <button class="btn btn-primary" type="submit">Update availability</button>
+    </form>
+  </article>
+
+  <article class="glass card admin-block">
+    <h2>Project inquiries</h2>
+    {% if inquiries %}
+    <div class="table-wrap"><table class="admin-table">
+      <thead><tr><th>Reference</th><th>Client</th><th>Project</th><th>Budget</th><th>Status</th><th>Update</th></tr></thead>
+      <tbody>
+      {% for item in inquiries %}
+        <tr>
+          <td><strong>{{ item.reference }}</strong><br><span class="muted small">{{ item.created_at }}</span></td>
+          <td>{{ item.name }}<br><a href="mailto:{{ item.email }}">{{ item.email }}</a>{% if item.business %}<br>{{ item.business }}{% endif %}</td>
+          <td><strong>{{ item.project_type }}</strong><br>{{ item.description }}{% if item.features %}<br><span class="muted">Features: {{ item.features }}</span>{% endif %}{% if item.deadline %}<br><span class="muted">Deadline: {{ item.deadline }}</span>{% endif %}{% if item.reference_url %}<br><a href="{{ item.reference_url }}" target="_blank" rel="noopener noreferrer">Reference site</a>{% endif %}</td>
+          <td>{{ item.budget or '—' }}</td>
+          <td><span class="badge">{{ item.status }}</span></td>
+          <td>
+            <form method="post" action="{{ url_for('admin_inquiry_status') }}" class="status-form">
+              <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+              <input type="hidden" name="reference" value="{{ item.reference }}">
+              <label class="sr-only" for="status-{{ item.reference }}">Status for {{ item.reference }}</label>
+              <select id="status-{{ item.reference }}" name="status">
+                {% for option in ['New','Contacted','Closed'] %}
+                <option value="{{ option }}"{% if item.status == option %} selected{% endif %}>{{ option }}</option>
+                {% endfor %}
+              </select>
+              <button class="btn btn-ghost btn-small" type="submit">Save</button>
+            </form>
+          </td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table></div>
+    {% else %}<p class="muted">No project inquiries yet.</p>{% endif %}
+  </article>
+
+  <article class="glass card admin-block">
+    <h2>Contact messages</h2>
+    {% if messages %}
+    <div class="table-wrap"><table class="admin-table">
+      <thead><tr><th>From</th><th>Subject</th><th>Message</th><th>Received</th></tr></thead>
+      <tbody>
+      {% for item in messages %}
+        <tr><td>{{ item.name }}<br><a href="mailto:{{ item.email }}">{{ item.email }}</a></td>
+        <td>{{ item.subject }}</td><td>{{ item.message }}</td><td>{{ item.created_at }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table></div>
+    {% else %}<p class="muted">No contact messages yet.</p>{% endif %}
+  </article>
+
+  <article class="glass card admin-block">
+    <h2>Add a blog article</h2>
+    <form class="contact-form" method="post" action="{{ url_for('admin_add_blog') }}">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <label for="blog-title">Title</label>
+      <input type="text" id="blog-title" name="title" maxlength="200" required>
+      <label for="blog-category">Category</label>
+      <select id="blog-category" name="category">
+        {% for category in ['Python Programming','Web Development','HTML and CSS','JavaScript','Flask','Database Management','Git and GitHub','AI and Machine Learning','Computer Science Tutorials'] %}
+        <option value="{{ category }}">{{ category }}</option>
+        {% endfor %}
+      </select>
+      <label for="blog-tags">Tags (comma separated)</label>
+      <input type="text" id="blog-tags" name="tags" maxlength="200" placeholder="Python, Flask">
+      <label for="blog-body">Article body (blank line = new paragraph; start a block with CODE: for code)</label>
+      <textarea id="blog-body" name="body" rows="10" minlength="50" required></textarea>
+      <button class="btn btn-primary" type="submit">Publish article</button>
+    </form>
+    {% if posts %}
+    <h3>Articles you added</h3>
+    <ul class="check-list">
+      {% for post in posts %}<li><a href="{{ url_for('blog_article', slug=post.slug) }}">{{ post.title }}</a> · {{ post.category }} · {{ post.created_at }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    <p class="muted small">Project and service content is edited in templates/index.html (see README) so design stays consistent; availability, inquiries and blog articles are managed here.</p>
+  </article>
+</section>
+{% endblock %}

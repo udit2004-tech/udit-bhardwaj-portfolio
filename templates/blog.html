@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section" aria-labelledby="blog-heading">
+  <p class="section-kicker">Technical Blog</p>
+  <h1 class="section-title" id="blog-heading">Learning in public, <span class="gradient-text">one article at a time</span></h1>
+  <p class="section-lead">Original articles on Python, Flask, SQL, Git and building real projects as a BCA student. Search or filter by category.</p>
+  <div class="explorer-controls">
+    <label class="sr-only" for="blogSearch">Search articles</label>
+    <input type="search" id="blogSearch" placeholder="Search articles…" autocomplete="off">
+    <label class="sr-only" for="blogCategory">Filter by category</label>
+    <select id="blogCategory">
+      <option value="all">All categories</option>
+      {% for category in articles|map(attribute='category')|unique|list %}
+      <option value="{{ category }}">{{ category }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <p class="filter-status" id="blogStatus" role="status" aria-live="polite">Showing all {{ articles|length }} articles</p>
+  <div class="blog-grid" id="blogGrid">
+    {% for article in articles %}
+    <article class="glass card blog-card reveal" data-category="{{ article.category }}" data-search="{{ (article.title ~ ' ' ~ article.category ~ ' ' ~ article.excerpt ~ ' ' ~ (article.tags|join(' ')))|lower }}">
+      <p class="project-meta"><span class="badge">{{ article.category }}</span><span>{{ article.reading_time }} min read</span></p>
+      <h2><a href="{{ url_for('blog_article', slug=article.slug) }}">{{ article.title }}</a></h2>
+      <p class="muted">{{ article.excerpt }}</p>
+      <p class="muted small">{{ article.date }}{% if article.tags %} · {{ article.tags|join(' · ') }}{% endif %}</p>
+      <a class="btn btn-ghost btn-small" href="{{ url_for('blog_article', slug=article.slug) }}">Read article →</a>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="glass card empty-state" id="blogEmpty" hidden>No articles match your search. Try another keyword or category.</p>
+</section>
+{% endblock %}

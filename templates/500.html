@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Something Went Wrong | Udit Bhardwaj</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/favicon.png') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script>(function(){try{var t=localStorage.getItem("portfolio-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+</head>
+<body>
+  <main class="container" style="padding:5rem 0;text-align:center">
+    <p class="section-kicker">Error 500</p>
+    <h1>Something <span class="gradient-text">went wrong</span></h1>
+    <p class="hero-lead" style="margin-inline:auto">Sorry about that. Please try again in a moment, or email me at
+      <a href="mailto:ubtanu1234@gmail.com">ubtanu1234@gmail.com</a>.</p>
+    <div class="hero-actions" style="justify-content:center">
+      <a class="btn btn-primary" href="{{ url_for('index') }}">Back to Home</a>
+      <a class="btn btn-ghost" href="{{ url_for('index') }}#contact">Contact Me</a>
+    </div>
+  </main>
+</body>
+</html>
