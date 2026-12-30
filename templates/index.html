@@ -311,14 +311,14 @@
         <button type="button" class="filter-btn project-filter-btn" data-filter="academic-projects" aria-pressed="false">Academic Projects</button>
         <button type="button" class="filter-btn project-filter-btn" data-filter="freelance-projects" aria-pressed="false">Freelance Projects</button>
       </div>
-      <p class="filter-status" id="filterStatus" role="status" aria-live="polite">Showing all 6 projects</p>
+      <p class="filter-status" id="filterStatus" role="status" aria-live="polite">Showing all 7 projects</p>
 
       <div class="projects-grid" id="projectsGrid">
         <!-- 1 NEXORA -->
         <article class="glass project-card reveal tilt" data-categories="web-development database-projects" data-tech="django python sqlite javascript" data-search="nexora crm enterprise sales customers invoices ai agent whatsapp excel">
           <img src="{{ url_for('static', filename='images/project-nexora-crm.png') }}" alt="Illustrated dashboard visual for NEXORA CRM with charts and panels" width="1200" height="675" loading="lazy">
           <div class="project-body">
-            <p class="project-meta"><span class="badge badge-live">● Live</span><span>94 tests passed</span></p>
+            <p class="project-meta"><span class="badge badge-live">● Live</span><span>103 tests passed</span></p>
             <h3>NEXORA CRM</h3>
             <p class="project-sub">Enterprise AI-Powered CRM</p>
             <p>Multi-tenant CRM with role-based access for leads, customers, deals, invoices, tasks, tickets and HR — plus the Nexora AI agent, public signup, lead-capture forms, a customer portal, WhatsApp click-to-chat and Excel/CSV import.</p>
@@ -326,7 +326,7 @@
             <div class="project-case">
               <p><strong>Problem:</strong> Small businesses juggle leads, customers and invoices across spreadsheets and chats, losing follow-ups.</p>
               <p><strong>Solution:</strong> One multi-tenant CRM where each company sees only its own data, with role-based access and an AI agent for briefings and lead creation.</p>
-              <p><strong>Key features:</strong> Leads/customers/deals/invoices/tasks/tickets/HR, public signup, lead capture, customer portal, WhatsApp click-to-chat, Excel/CSV import, 94 tests.</p>
+              <p><strong>Key features:</strong> Leads/customers/deals/invoices/tasks/tickets/HR, public signup, lead capture, customer portal, WhatsApp click-to-chat, Excel/CSV import, invoice share links, 103 tests.</p>
               <p><strong>Status:</strong> Live and maintained with weekly features.</p>
             </div>
             <div class="project-actions">
@@ -334,6 +334,7 @@
               <button type="button" class="btn btn-ghost btn-small project-image-btn">View Image</button>
 
               <a class="btn btn-primary btn-small" href="https://nexoracrm.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a class="btn btn-ghost btn-small" href="https://nexora-crm-ruddy.vercel.app/" target="_blank" rel="noopener noreferrer">Vercel Demo</a>
               <a class="btn btn-ghost btn-small" href="https://github.com/udit2004-tech/nexora-crm" target="_blank" rel="noopener noreferrer">GitHub</a>
               <a class="btn btn-ghost btn-small" href="https://www.linkedin.com/feed/update/urn:li:activity:7540392522628657152/" target="_blank" rel="noopener noreferrer">LinkedIn Post</a>
             </div>
@@ -344,15 +345,15 @@
         <article class="glass project-card reveal tilt" data-categories="web-development database-projects academic-projects" data-tech="flask python sqlite javascript" data-search="dukh harta sukh karta samadhan help guides hindi scam checker">
           <img src="{{ url_for('static', filename='images/project-dukh-harta.png') }}" alt="Illustrated help-centre cards visual for Dukh Harta, Sukh Karta" width="1200" height="675" loading="lazy">
           <div class="project-body">
-            <p class="project-meta"><span class="badge badge-live">● Live</span><span>56 tests passed</span></p>
+            <p class="project-meta"><span class="badge badge-live">● Live</span><span>60 tests passed</span></p>
             <h3>Dukh Harta, Sukh Karta</h3>
             <p class="project-sub">All-in-One Real World Problem Solutions</p>
-            <p>Hindi + English help platform with 10 help areas, 49 guides, 12 ready templates, a Scam Checker, loan EMI and budget calculators, a My Action Plan tracker, tap-to-call helplines and a help-centre map. Earlier listed on LinkedIn as Samadhan.</p>
+            <p>Hindi + English help platform with 10 help areas, 49 guides, 12 ready templates, a Scam Checker, loan EMI and budget calculators, a My Action Plan tracker, Guide Suniye read-aloud, tap-to-call helplines and a help-centre map. Earlier listed on LinkedIn as Samadhan.</p>
             <ul class="chip-list small"><li>Flask</li><li>Python</li><li>SQLite</li><li>Hindi + English</li></ul>
             <div class="project-case">
               <p><strong>Problem:</strong> Ordinary people face scams, paperwork and money problems without simple, trustworthy step-by-step help.</p>
               <p><strong>Solution:</strong> A free Hindi + English platform with 49 guides, templates, calculators, a scam checker and personal action plans.</p>
-              <p><strong>Key features:</strong> 10 help areas, 12 templates, EMI/budget calculators, My Action Plan tracker, helplines, help-centre map, 56 tests.</p>
+              <p><strong>Key features:</strong> 10 help areas, 12 templates, EMI/budget calculators, My Action Plan tracker, Guide Suniye read-aloud, helplines, help-centre map, 60 tests.</p>
               <p><strong>Status:</strong> Live and maintained with weekly features.</p>
             </div>
             <div class="project-actions">
@@ -360,7 +361,8 @@
               <button type="button" class="btn btn-ghost btn-small project-image-btn">View Image</button>
 
               <a class="btn btn-primary btn-small" href="https://dukharta.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
-              <a class="btn btn-ghost btn-small" href="https://www.linkedin.com/in/udit-bhardwaj-91a560351/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="btn btn-ghost btn-small" href="https://dukh-harta-sukh-karta.vercel.app/" target="_blank" rel="noopener noreferrer">Vercel Demo</a>
+              <a class="btn btn-ghost btn-small" href="https://github.com/udit2004-tech/dukh-harta-sukh-karta" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
           </div>
         </article>
@@ -369,28 +371,54 @@
         <article class="glass project-card reveal tilt" data-categories="web-development ai-ml database-projects academic-projects" data-tech="flask python sqlite data javascript" data-search="annapurna ai food surplus forecasting randomforest ngo donors">
           <img src="{{ url_for('static', filename='images/project-annapurna-ai.png') }}" alt="Illustrated forecasting chart visual for Annapurna AI" width="1200" height="675" loading="lazy">
           <div class="project-body">
-            <p class="project-meta"><span class="badge">Flagship</span><span>116 tests passed</span></p>
-            <h3>Annapurna AI</h3>
-            <p class="project-sub">Food-Surplus Redistribution Platform</p>
-            <p>Connects donors, NGOs, volunteers and sponsors with role-based dashboards, RandomForest surplus forecasting, smart matching, QR/OTP secure pickup, an English/Hindi chatbot and PDF/Excel/CSV reporting.</p>
+            <p class="project-meta"><span class="badge badge-live">● Live</span><span>166 tests passed</span></p>
+            <h3>Annapurna AI Pro v4</h3>
+            <p class="project-sub">Smart Food Ecosystem — Save Food. Share Hope.</p>
+            <p>Connects surplus-food donors with NGOs through a food safety checklist and smart matching, with rescue-before-expiry alerts, community fridges, emergency food help, a Hindi/English voice assistant, PWA support and a REST API.</p>
             <ul class="chip-list small"><li>Flask</li><li>SQLite</li><li>RandomForest</li><li>Chart.js</li><li>Leaflet</li></ul>
             <div class="project-case">
               <p><strong>Problem:</strong> Surplus food from events and donors often goes to waste while nearby people need it.</p>
               <p><strong>Solution:</strong> Role-based platform matching donors, NGOs, volunteers and sponsors, with forecasting and secure QR/OTP pickup.</p>
-              <p><strong>Key features:</strong> RandomForest forecasting measured with MAE/RMSE/MAPE, smart matching, EN/HI chatbot, PDF/Excel/CSV reports, 116 tests.</p>
-              <p><strong>Status:</strong> Completed flagship project; demo available on request.</p>
+              <p><strong>Key features:</strong> Safety checklist, smart matching, rescue alerts, community fridges, voice assistant, spoilage risk, route optimization, REST API, 166 tests.</p>
+              <p><strong>Status:</strong> Live on Vercel and published on GitHub and LinkedIn.</p>
             </div>
             <div class="project-actions">
               <button type="button" class="btn btn-ghost btn-small project-details-btn">Case Study</button>
               <button type="button" class="btn btn-ghost btn-small project-image-btn">View Image</button>
 
-              <a class="btn btn-primary btn-small" href="mailto:ubtanu1234@gmail.com?subject=Annapurna%20AI%20demo%20request">Ask for a Demo</a>
-              <a class="btn btn-ghost btn-small" href="https://www.linkedin.com/in/udit-bhardwaj-91a560351/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="btn btn-primary btn-small" href="https://annapurna-ai-gamma.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a class="btn btn-ghost btn-small" href="https://github.com/udit2004-tech/annapurna-ai" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a class="btn btn-ghost btn-small" href="https://www.linkedin.com/feed/update/urn:li:activity:7544029960232128512/" target="_blank" rel="noopener noreferrer">LinkedIn Post</a>
             </div>
           </div>
         </article>
 
-        <!-- 4 SCRAPING -->
+        <!-- 4 PORTFOLIO -->
+        <article class="glass project-card reveal tilt" data-categories="web-development database-projects" data-tech="flask python sqlite javascript" data-search="portfolio website udit bhardwaj blog price estimator inquiry admin">
+          <img src="{{ url_for('static', filename='images/og-image.png') }}" alt="Udit Bhardwaj portfolio website preview" width="1200" height="675" loading="lazy">
+          <div class="project-body">
+            <p class="project-meta"><span class="badge badge-live">● Live</span><span>This website</span></p>
+            <h3>Portfolio Website</h3>
+            <p class="project-sub">Personal Portfolio — Flask</p>
+            <p>My personal portfolio website, built with Python and Flask. It shows my projects and skills, and has a blog, a price estimator, a contact inquiry form and an admin dashboard.</p>
+            <ul class="chip-list small"><li>Flask</li><li>Python</li><li>SQLite</li><li>SEO</li></ul>
+            <div class="project-case">
+              <p><strong>Problem:</strong> Recruiters and clients need one place to see my live work, skills and contact details.</p>
+              <p><strong>Solution:</strong> A fast portfolio with live project demos, GitHub and LinkedIn links, blog articles and an inquiry form.</p>
+              <p><strong>Key features:</strong> Project case studies with live demos, blog, price estimator, inquiry system, admin dashboard.</p>
+              <p><strong>Status:</strong> Live on PythonAnywhere and Vercel, code on GitHub.</p>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-ghost btn-small project-details-btn">Case Study</button>
+              <button type="button" class="btn btn-ghost btn-small project-image-btn">View Image</button>
+              <a class="btn btn-primary btn-small" href="https://uditbhardwaj.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a class="btn btn-ghost btn-small" href="https://udit-bhardwaj-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">Vercel Demo</a>
+              <a class="btn btn-ghost btn-small" href="https://github.com/udit2004-tech/udit-bhardwaj-portfolio" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 SCRAPING -->
         <article class="glass project-card reveal tilt" data-categories="python-projects academic-projects" data-tech="python data" data-search="codealpha web scraping python data collection">
           <img src="{{ url_for('static', filename='images/project-codealpha-scraping.png') }}" alt="Illustrated code-window visual for the CodeAlpha Web Scraping Python project" width="1200" height="675" loading="lazy">
           <div class="project-body">
