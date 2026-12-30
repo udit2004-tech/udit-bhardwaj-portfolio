@@ -16,7 +16,9 @@ class Config:
 
     # SQLite file path (default database). Ignored when DATABASE_URL is MySQL.
     DATABASE_PATH = os.environ.get(
-        "DATABASE_PATH", str(BASE_DIR / "database" / "portfolio.db")
+        "DATABASE_PATH",
+        "/tmp/portfolio.db" if os.environ.get("VERCEL")
+        else str(BASE_DIR / "database" / "portfolio.db"),
     )
 
     # Optional: mysql://user:password@host:3306/dbname  (uses PyMySQL).
