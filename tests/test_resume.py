@@ -1,1 +1,71 @@
-IiIiUmVzdW1lIFBERiBtdXN0IHN0YXkgY3VycmVudCwgQVRTLXJlYWRhYmxlIGFuZCBwaG9uZS1mcmVlIChvd25lciBkZWNpc2lvbikuIiIiCmltcG9ydCByZQppbXBvcnQgc2h1dGlsCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCB1bml0dGVzdApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpQREYgPSBST09UIC8gInN0YXRpYyIgLyAicmVzdW1lIiAvICJVZGl0LUJoYXJkd2FqLVJlc3VtZS5wZGYiCgoKQHVuaXR0ZXN0LnNraXBVbmxlc3Moc2h1dGlsLndoaWNoKCJwZGZ0b3RleHQiKSwgInBkZnRvdGV4dCBub3QgYXZhaWxhYmxlIikKY2xhc3MgUmVzdW1lUGRmVGVzdHModW5pdHRlc3QuVGVzdENhc2UpOgogICAgQGNsYXNzbWV0aG9kCiAgICBkZWYgc2V0VXBDbGFzcyhjbHMpOgogICAgICAgIGNscy50ZXh0ID0gc3VicHJvY2Vzcy5jaGVja19vdXRwdXQoCiAgICAgICAgICAgIFsicGRmdG90ZXh0Iiwgc3RyKFBERiksICItIl0sIHRleHQ9VHJ1ZSkKICAgICAgICBjbHMuaW5mbyA9IHN1YnByb2Nlc3MuY2hlY2tfb3V0cHV0KFsicGRmaW5mbyIsIHN0cihQREYpXSwgdGV4dD1UcnVlKQoKICAgIGRlZiB0ZXN0X25vX3Bob25lX251bWJlcihzZWxmKToKICAgICAgICBzZWxmLmFzc2VydElzTm9uZShyZS5zZWFyY2gociIoPzpcKzkxWyAtXT8pP1s2LTldXGR7OX0iLCBzZWxmLnRleHQpKQogICAgICAgIHNlbGYuYXNzZXJ0Tm90SW4oInBob25lIiwgc2VsZi50ZXh0Lmxvd2VyKCkpCiAgICAgICAgc2VsZi5hc3NlcnROb3RJbigibW9iaWxlIiwgc2VsZi50ZXh0Lmxvd2VyKCkpCgogICAgZGVmIHRlc3RfY29udGFjdF9lbWFpbF9hbmRfbGlua2VkaW4oc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRJbigidWJ0YW51MTIzNEBnbWFpbC5jb20iLCBzZWxmLnRleHQpCiAgICAgICAgc2VsZi5hc3NlcnRJbigibGlua2VkaW4uY29tL2luL3VkaXQtYmhhcmR3YWotOTFhNTYwMzUxIiwgc2VsZi50ZXh0KQoKICAgIGRlZiB0ZXN0X3ZlcmlmaWVkX2NvdW50c19hbmRfc3RhdHVzKHNlbGYpOgogICAgICAgIGZvciB0b2tlbiBpbiAoIjM5MyIsICIxMjYiLCAiNzAiLCAiMTk3IiwgIkxpdmUgRGVtbyIsCiAgICAgICAgICAgICAgICAgICAgICAiMzggZ3VpZGVzIiwgIjE0IHJvbGVzIiwgIkJhcmVpbGx5Iik6CiAgICAgICAgICAgIHNlbGYuYXNzZXJ0SW4odG9rZW4sIHNlbGYudGV4dCkKCiAgICBkZWYgdGVzdF9ub19leGNsdWRlZF9vcl9zdGFsZV9jb250ZW50KHNlbGYpOgogICAgICAgIGZvciB0b2tlbiBpbiAoIkxvY2FsIFdvcmtlciIsICJTQU1BUlRIIiwgIlNhbWFkaGFuIiwgIjExNiB0ZXN0cyIpOgogICAgICAgICAgICBzZWxmLmFzc2VydE5vdEluKHRva2VuLCBzZWxmLnRleHQpCgogICAgZGVmIHRlc3RfcGFnZV9jb3VudF9vbmVfdG9fdHdvKHNlbGYpOgogICAgICAgIHBhZ2VzID0gaW50KHJlLnNlYXJjaChyIlBhZ2VzOlxzKyhcZCspIiwgc2VsZi5pbmZvKS5ncm91cCgxKSkKICAgICAgICBzZWxmLmFzc2VydEluKHBhZ2VzLCAoMSwgMikpCgogICAgZGVmIHRlc3RfY29udGFjdF9vbmx5X2VtYWlsX2xpbmtlZGluX2xpbmtzX3NlcGFyYXRlKHNlbGYpOgogICAgICAgIGxvdyA9IHNlbGYudGV4dC5sb3dlcigpCiAgICAgICAgY29udGFjdCA9IGxvdy5zcGxpdCgiY29udGFjdCIsIDEpWzFdLnNwbGl0KCJwcm9mZXNzaW9uYWwgbGlua3MiLCAxKVswXQogICAgICAgIHNlbGYuYXNzZXJ0SW4oInVidGFudTEyMzRAZ21haWwuY29tIiwgY29udGFjdCkKICAgICAgICBzZWxmLmFzc2VydEluKCJsaW5rZWRpbi5jb20vaW4vdWRpdC1iaGFyZHdhai05MWE1NjAzNTEiLCBjb250YWN0KQogICAgICAgIHNlbGYuYXNzZXJ0Tm90SW4oImdpdGh1Yi5jb20vdWRpdDIwMDQtdGVjaCIsIGNvbnRhY3QpCiAgICAgICAgc2VsZi5hc3NlcnROb3RJbigidWRpdGJoYXJkd2FqLnB5dGhvbmFueXdoZXJlLmNvbSIsIGNvbnRhY3QpCiAgICAgICAgbGlua3MgPSBsb3cuc3BsaXQoInByb2Zlc3Npb25hbCBsaW5rcyIsIDEpWzFdLnNwbGl0KCJwcm9mZXNzaW9uYWwgc3VtbWFyeSIsIDEpWzBdCiAgICAgICAgc2VsZi5hc3NlcnRJbigiZ2l0aHViLmNvbS91ZGl0MjAwNC10ZWNoIiwgbGlua3MpCiAgICAgICAgc2VsZi5hc3NlcnRJbigidWRpdGJoYXJkd2FqLnB5dGhvbmFueXdoZXJlLmNvbSIsIGxpbmtzKQoKICAgIGRlZiB0ZXN0X2N1cnJlbnRseV9sZWFybmluZ19za2lsbHNfc2VwYXJhdGUoc2VsZik6CiAgICAgICAgbG93ID0gc2VsZi50ZXh0Lmxvd2VyKCkKICAgICAgICBwcmFjdGljYWwgPSBsb3cuc3BsaXQoInRlY2huaWNhbCBza2lsbHMiLCAxKVsxXS5zcGxpdCgiY3VycmVudGx5IGxlYXJuaW5nIiwgMSlbMF0KICAgICAgICBmb3IgdG9rZW4gaW4gKCJib290c3RyYXAiLCAicG9zdGdyZXNxbCIsICJwb3dlciBiaSIpOgogICAgICAgICAgICBzZWxmLmFzc2VydE5vdEluKHRva2VuLCBwcmFjdGljYWwpCiAgICAgICAgbGVhcm5pbmcgPSBsb3cuc3BsaXQoImN1cnJlbnRseSBsZWFybmluZyIsIDEpWzFdLnNwbGl0KCJwcm9qZWN0cyIsIDEpWzBdCiAgICAgICAgZm9yIHRva2VuIGluICgiYywiLCAiamF2YSIsICJib290c3RyYXAiLCAicG9zdGdyZXNxbCIsICJwb3dlciBiaSIpOgogICAgICAgICAgICBzZWxmLmFzc2VydEluKHRva2VuLCBsZWFybmluZykKCiAgICBkZWYgdGVzdF95b3V0dWJlX3dvcmRpbmdfdmVyaWZpZWRfbm9fdW5zdXBwb3J0ZWRfY2xhaW1zKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0SW4oIm9yaWdpbmFsIEhpbmRpL0hpbmdsaXNoIHByb2dyYW1taW5nIGxlc3NvbnMiLCBzZWxmLnRleHQpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiUHl0aG9uIGNvdXJzZSBQYXJ0cyAxLTciLCBzZWxmLnRleHQpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiRW5nbGlzaCBjYXB0aW9ucyIsIHNlbGYudGV4dCkKICAgICAgICBmb3IgdG9rZW4gaW4gKCJzdWJzY3JpYmVycyIsICJtb25ldGl6IiwgImd1YXJhbnRlZWQgZXhhbSIsICJ2aWV3cyIpOgogICAgICAgICAgICBzZWxmLmFzc2VydE5vdEluKHRva2VuLCBzZWxmLnRleHQubG93ZXIoKSkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgdW5pdHRlc3QubWFpbigpCg==
+"""Resume PDF must stay current, ATS-readable and phone-free (owner decision)."""
+import re
+import shutil
+import subprocess
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PDF = ROOT / "static" / "resume" / "Udit-Bhardwaj-Resume.pdf"
+
+
+@unittest.skipUnless(shutil.which("pdftotext"), "pdftotext not available")
+class ResumePdfTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.text = subprocess.check_output(
+            ["pdftotext", str(PDF), "-"], text=True)
+        cls.info = subprocess.check_output(["pdfinfo", str(PDF)], text=True)
+
+    def test_no_phone_number(self):
+        self.assertIsNone(re.search(r"(?:\+91[ -]?)?[6-9]\d{9}", self.text))
+        self.assertNotIn("phone", self.text.lower())
+        self.assertNotIn("mobile", self.text.lower())
+
+    def test_contact_email_and_linkedin(self):
+        self.assertIn("ubtanu1234@gmail.com", self.text)
+        self.assertIn("linkedin.com/in/udit-bhardwaj-91a560351", self.text)
+
+    def test_verified_counts_and_status(self):
+        for token in ("393", "126", "70", "197", "Live Demo",
+                      "38 guides", "14 roles", "Bareilly"):
+            self.assertIn(token, self.text)
+
+    def test_no_excluded_or_stale_content(self):
+        for token in ("Local Worker", "SAMARTH", "Samadhan", "116 tests"):
+            self.assertNotIn(token, self.text)
+
+    def test_page_count_one_to_two(self):
+        pages = int(re.search(r"Pages:\s+(\d+)", self.info).group(1))
+        self.assertIn(pages, (1, 2))
+
+    def test_contact_only_email_linkedin_links_separate(self):
+        low = self.text.lower()
+        contact = low.split("contact", 1)[1].split("professional links", 1)[0]
+        self.assertIn("ubtanu1234@gmail.com", contact)
+        self.assertIn("linkedin.com/in/udit-bhardwaj-91a560351", contact)
+        self.assertNotIn("github.com/udit2004-tech", contact)
+        self.assertNotIn("uditbhardwaj.pythonanywhere.com", contact)
+        links = low.split("professional links", 1)[1].split("professional summary", 1)[0]
+        self.assertIn("github.com/udit2004-tech", links)
+        self.assertIn("uditbhardwaj.pythonanywhere.com", links)
+
+    def test_currently_learning_skills_separate(self):
+        low = self.text.lower()
+        practical = low.split("technical skills", 1)[1].split("currently learning", 1)[0]
+        for token in ("bootstrap", "postgresql", "power bi"):
+            self.assertNotIn(token, practical)
+        learning = low.split("currently learning", 1)[1].split("projects", 1)[0]
+        for token in ("c,", "java", "bootstrap", "postgresql", "power bi"):
+            self.assertIn(token, learning)
+
+    def test_youtube_wording_verified_no_unsupported_claims(self):
+        self.assertIn("original Hindi/Hinglish programming lessons", self.text)
+        self.assertIn("Python course Parts 1-7", self.text)
+        self.assertIn("English captions", self.text)
+        for token in ("subscribers", "monetiz", "guaranteed exam", "views"):
+            self.assertNotIn(token, self.text.lower())
+
+
+if __name__ == "__main__":
+    unittest.main()
