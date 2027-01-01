@@ -23,7 +23,7 @@ Configuration is read from environment variables (see .env.example).
 Never commit a real SECRET_KEY, admin hash or SMTP password to GitHub.
 """
 
-import os
+import json, os
 import re
 import secrets
 import smtplib
@@ -47,6 +47,7 @@ from flask import (
 from werkzeug.security import check_password_hash
 
 from blog_data import ARTICLES
+from projects_data import POSITIONING, PROFILE, PROJECTS, SERVICES, derived_stats, project_by_slug
 from config import Config
 from db import Database
 
@@ -55,8 +56,11 @@ load_dotenv()
 app = Flask(__name__)
 app.config.from_object(Config)
 # Environment may be set after import in tests/hosts; re-read key values.
+# SECRET_KEY is deliberately excluded: config.resolve_secret_key() has
+# already validated it (fail closed in production, PF-03) and a raw
+# environment value must never bypass that check.
 for _key in (
-    "SECRET_KEY", "DATABASE_PATH", "DATABASE_URL", "SITE_URL",
+    "DATABASE_PATH", "DATABASE_URL", "SITE_URL",
     "ADMIN_USERNAME", "ADMIN_PASSWORD_HASH",
 ):
     if os.environ.get(_key):
@@ -71,10 +75,23 @@ RATE_LIMIT_MAX = 5
 RATE_LIMIT_WINDOW_SECONDS = 600
 _submissions = defaultdict(deque)
 
+# PF-04: separate admin-login limiter. At most 5 failed attempts per IP
+# per 10 minutes; a successful login clears the bucket. Kept apart from
+# the public-form limiter so neither can lock out the other.
+ADMIN_LOGIN_MAX_FAILURES = 5
+ADMIN_LOGIN_WINDOW_SECONDS = 600
+_admin_login_failures = defaultdict(deque)
+
 
 def get_database():
     return Database(app.config["DATABASE_PATH"], app.config.get("DATABASE_URL", ""))
 
+
+@app.context_processor
+def inject_registry():
+    return {"projects": PROJECTS, "services": SERVICES, "stats": derived_stats(),
+            "profile": PROFILE, "positioning": POSITIONING, "positioning_json": json.dumps(POSITIONING), "registry_json": json.dumps({"projects": PROJECTS, "services": SERVICES, "stats": derived_stats(), "profile": PROFILE, "positioning": POSITIONING}),
+            "is_ephemeral_demo": bool(os.environ.get("VERCEL"))}
 
 def init_db():
     get_database().init_schema()
@@ -145,6 +162,30 @@ def rate_limited(ip_address):
     return False
 
 
+def _prune_attempts(history, window_seconds):
+    now = time.time()
+    while history and history[0] <= now - window_seconds:
+        history.popleft()
+    return now
+
+
+def admin_login_rate_limited(ip_address):
+    """True when this IP already has too many recent failed logins."""
+    history = _admin_login_failures[ip_address]
+    _prune_attempts(history, ADMIN_LOGIN_WINDOW_SECONDS)
+    return len(history) >= ADMIN_LOGIN_MAX_FAILURES
+
+
+def record_admin_login_failure(ip_address):
+    history = _admin_login_failures[ip_address]
+    now = _prune_attempts(history, ADMIN_LOGIN_WINDOW_SECONDS)
+    history.append(now)
+
+
+def clear_admin_login_failures(ip_address):
+    _admin_login_failures.pop(ip_address, None)
+
+
 def wants_json():
     if request.is_json:
         return True
@@ -166,6 +207,10 @@ def security_headers(response):
         "frame-src 'self'; object-src 'self'; base-uri 'self'; "
         "form-action 'self'",
     )
+    if request.is_secure or app.config.get("SITE_URL", "").startswith("https://"):
+        response.headers.setdefault("Strict-Transport-Security", "max-age=31536000")
+    if request.path.startswith("/static/"):
+        response.headers["Cache-Control"] = "public, max-age=86400"
     return response
 
 
@@ -299,6 +344,8 @@ def reading_time(body):
 def normalise_article(article):
     item = dict(article)
     item["reading_time"] = reading_time(item.get("body", ""))
+    item.setdefault("updated", item.get("date", ""))
+    item.setdefault("author", "Udit Bhardwaj")
     if isinstance(item.get("tags"), str):
         item["tags"] = [t.strip() for t in item["tags"].split(",") if t.strip()]
     if not item.get("excerpt"):
@@ -350,13 +397,13 @@ def slugify(title):
 # --- Page rendering ----------------------------------------------------------
 PAGE_META = {
     "home": (
-        "Udit Bhardwaj | BCA Student, Python & SQL Enthusiast, Full-Stack Developer",
-        "Portfolio of Udit Bhardwaj, a BCA student and full-stack developer from Bareilly, Uttar Pradesh building live Flask and Django web apps, CRM software, dashboards and Python automation. Available for internships and freelance projects.",
+        "Udit Bhardwaj | Python Full-Stack Developer - Django, Flask, SQL",
+        "Portfolio of Udit Bhardwaj, Python Full-Stack Developer (Django and Flask, SQL, AI integration) and BCA student at Future University, Bareilly, building live CRM, help-platform and food-rescue software. Available for internships and freelance projects.",
         "/", None,
     ),
     "projects": (
         "Projects | Udit Bhardwaj - Live Websites, CRM and Python Projects",
-        "Real published projects by Udit Bhardwaj: NEXORA CRM, Dukh Harta Sukh Karta, Annapurna AI, CodeAlpha Python projects and an educational YouTube channel, with live and GitHub links.",
+        "Verified projects by Udit Bhardwaj: NEXORA CRM and Dukh Harta live, Annapurna live demo, portfolio, CodeAlpha Python projects and YouTube teaching, with case studies, live and GitHub links.",
         "/projects", "projects",
     ),
     "services": (
@@ -383,6 +430,7 @@ def render_home(page="home", **extra):
         "availability": availability_text(),
         "articles": all_articles(),
         "site_url": app.config.get("SITE_URL", ""),
+        "is_ephemeral_demo": bool(os.environ.get("VERCEL")),
     }
     context.update(extra)
     return render_template("index.html", **context)
@@ -393,19 +441,44 @@ def index():
     return render_home("home")
 
 
+def _section_context(page):
+    title, description, canonical_path, _ = PAGE_META[page]
+    return {"csrf_token": get_csrf_token(), "page_title": title,
+            "page_description": description, "canonical_path": canonical_path,
+            "availability": availability_text(),
+            "site_url": app.config.get("SITE_URL", ""),
+            "is_ephemeral_demo": bool(os.environ.get("VERCEL"))}
+
+
 @app.get("/projects")
 def projects_page():
-    return render_home("projects")
+    return render_template("projects_page.html", **_section_context("projects"))
+
+
+@app.get("/projects/<slug>")
+def project_case_study(slug):
+    project = project_by_slug(slug)
+    if project is None:
+        abort(404)
+    base = app.config.get("SITE_URL") or request.url_root.rstrip("/")
+    return render_template(
+        "case_study.html", project=project,
+        csrf_token=get_csrf_token(), availability=availability_text(),
+        site_url=app.config.get("SITE_URL", ""),
+        page_title=f"{project['name']} Case Study | Udit Bhardwaj",
+        page_description=project["summary"],
+        canonical_path=f"/projects/{slug}", project_url=f"{base}/projects/{slug}",
+        is_ephemeral_demo=bool(os.environ.get("VERCEL")))
 
 
 @app.get("/services")
 def services_page():
-    return render_home("services")
+    return render_template("services_page.html", **_section_context("services"))
 
 
 @app.get("/contact")
 def contact_page():
-    return render_home("contact")
+    return render_template("contact_page.html", **_section_context("contact"))
 
 
 @app.get("/blog")
@@ -593,16 +666,25 @@ def admin_login_submit():
             error="Your session expired. Please try again.",
             page_title="Admin Login | Udit Bhardwaj Portfolio",
         ), 400
+    ip_address = request.remote_addr or "unknown"
+    if admin_login_rate_limited(ip_address):
+        return render_template(
+            "admin_login.html", csrf_token=get_csrf_token(),
+            error="Too many failed login attempts. Please wait 10 minutes and try again.",
+            page_title="Admin Login | Udit Bhardwaj Portfolio",
+        ), 429
     supplied_user = (request.form.get("username") or "").strip()
     supplied_password = request.form.get("password") or ""
     if secrets.compare_digest(supplied_user, username) and check_password_hash(
         password_hash, supplied_password
     ):
+        clear_admin_login_failures(ip_address)
         session.clear()
         session["admin_logged_in"] = True
         session.permanent = True
         get_csrf_token()
         return redirect(url_for("admin_dashboard"))
+    record_admin_login_failure(ip_address)
     return render_template(
         "admin_login.html", csrf_token=get_csrf_token(), admin_enabled=True,
         error="Invalid username or password.",
@@ -610,8 +692,12 @@ def admin_login_submit():
     ), 401
 
 
-@app.get("/admin/logout")
+@app.post("/admin/logout")
 def admin_logout():
+    # PF-04: POST + CSRF only, so another site cannot log the owner out
+    # with a plain link/image (GET logout was CSRF-able).
+    if not csrf_is_valid(request.form.get("csrf_token")):
+        abort(400)
     session.clear()
     return redirect(url_for("admin_login"))
 
@@ -707,7 +793,7 @@ def health():
 @app.get("/sitemap.xml")
 def sitemap():
     base = app.config.get("SITE_URL") or request.url_root.rstrip("/")
-    urls = ["/", "/projects", "/services", "/blog", "/contact"]
+    urls = ["/", "/projects", "/services", "/blog", "/contact"] + [f"/projects/{p['slug']}" for p in PROJECTS]
     urls += [f"/blog/{a['slug']}" for a in all_articles()]
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',

@@ -26,7 +26,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Udit Bhardwaj",
-    "jobTitle": {{ positioning|tojson }},
+    "jobTitle": {{ positioning_json|safe }},
     "email": "mailto:ubtanu1234@gmail.com",
     "address": {"@type": "PostalAddress", "addressLocality": "Bareilly", "addressRegion": "Uttar Pradesh", "addressCountry": "IN"},
     "alumniOf": {"@type": "CollegeOrUniversity", "name": "Future University, Bareilly"},
@@ -794,7 +794,7 @@
     </section>
   </div>
   <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
-  <script type="application/json" id="registryData">{{ {"projects": projects, "services": services, "stats": stats, "profile": profile, "positioning": positioning}|tojson }}</script>
+  <script type="application/json" id="registryData">{{ registry_json|safe }}</script>
   <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
 </body>
 </html>
