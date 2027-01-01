@@ -1,1 +1,365 @@
-IiIiVGVzdHMgZm9yIHRoZSBwb3J0Zm9saW8gYXBwLiBSdW4gd2l0aDogIHB5dGhvbiAtbSB1bml0dGVzdCBkaXNjb3ZlciAtcyB0ZXN0cyAtdiIiIgoKaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgc3FsaXRlMwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQppbXBvcnQgdW5pdHRlc3QKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgojIFVzZSBhIHRlbXBvcmFyeSBkYXRhYmFzZSBzbyB0ZXN0cyBuZXZlciB0b3VjaCByZWFsIG1lc3NhZ2VzLgpfdG1wID0gdGVtcGZpbGUubWtkdGVtcCgpCm9zLmVudmlyb25bIkRBVEFCQVNFX1BBVEgiXSA9IHN0cihQYXRoKF90bXApIC8gInRlc3QuZGIiKQpvcy5lbnZpcm9uWyJTRUNSRVRfS0VZIl0gPSAidGVzdC1zZWNyZXQiCgpzeXMucGF0aC5pbnNlcnQoMCwgc3RyKFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQucGFyZW50KSkKaW1wb3J0IGFwcCBhcyBwb3J0Zm9saW8gICMgbm9xYTogRTQwMgoKCmNsYXNzIFBvcnRmb2xpb1Rlc3RDYXNlKHVuaXR0ZXN0LlRlc3RDYXNlKToKICAgIGRlZiBzZXRVcChzZWxmKToKICAgICAgICBwb3J0Zm9saW8uYXBwLmNvbmZpZ1siVEVTVElORyJdID0gVHJ1ZQogICAgICAgIHBvcnRmb2xpby5fc3VibWlzc2lvbnMuY2xlYXIoKQogICAgICAgIHNlbGYuY2xpZW50ID0gcG9ydGZvbGlvLmFwcC50ZXN0X2NsaWVudCgpCgogICAgZGVmIGNzcmZfdG9rZW4oc2VsZik6CiAgICAgICAgaHRtbCA9IHNlbGYuY2xpZW50LmdldCgiLyIpLmdldF9kYXRhKGFzX3RleHQ9VHJ1ZSkKICAgICAgICBtYXRjaCA9IHJlLnNlYXJjaChyJ25hbWU9ImNzcmZfdG9rZW4iIHZhbHVlPSIoW14iXSspIicsIGh0bWwpCiAgICAgICAgc2VsZi5hc3NlcnRJc05vdE5vbmUobWF0Y2gpCiAgICAgICAgcmV0dXJuIG1hdGNoLmdyb3VwKDEpCgogICAgZGVmIHZhbGlkX3BheWxvYWQoc2VsZiwgKipvdmVycmlkZXMpOgogICAgICAgIHBheWxvYWQgPSB7CiAgICAgICAgICAgICJuYW1lIjogIlRlc3QgVmlzaXRvciIsCiAgICAgICAgICAgICJlbWFpbCI6ICJ2aXNpdG9yQGV4YW1wbGUuY29tIiwKICAgICAgICAgICAgInN1YmplY3QiOiAiRnJlZWxhbmNlIHByb2plY3QiLAogICAgICAgICAgICAibWVzc2FnZSI6ICJIZWxsbyBVZGl0LCBJIHdvdWxkIGxpa2UgYSB3ZWJzaXRlIGZvciBteSBzaG9wLiIsCiAgICAgICAgICAgICJ3ZWJzaXRlIjogIiIsCiAgICAgICAgICAgICJjc3JmX3Rva2VuIjogc2VsZi5jc3JmX3Rva2VuKCksCiAgICAgICAgfQogICAgICAgIHBheWxvYWQudXBkYXRlKG92ZXJyaWRlcykKICAgICAgICByZXR1cm4gcGF5bG9hZAoKICAgIGRlZiBtZXNzYWdlX2NvdW50KHNlbGYpOgogICAgICAgIGNvbm5lY3Rpb24gPSBzcWxpdGUzLmNvbm5lY3Qob3MuZW52aXJvblsiREFUQUJBU0VfUEFUSCJdKQogICAgICAgIHRyeToKICAgICAgICAgICAgcmV0dXJuIGNvbm5lY3Rpb24uZXhlY3V0ZSgKICAgICAgICAgICAgICAgICJTRUxFQ1QgQ09VTlQoKikgRlJPTSBjb250YWN0X21lc3NhZ2VzIgogICAgICAgICAgICApLmZldGNob25lKClbMF0KICAgICAgICBmaW5hbGx5OgogICAgICAgICAgICBjb25uZWN0aW9uLmNsb3NlKCkKCiAgICBkZWYgdGVzdF9ob21lX3BhZ2Uoc2VsZik6CiAgICAgICAgcmVzcG9uc2UgPSBzZWxmLmNsaWVudC5nZXQoIi8iKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2Uuc3RhdHVzX2NvZGUsIDIwMCkKICAgICAgICBodG1sID0gcmVzcG9uc2UuZ2V0X2RhdGEoYXNfdGV4dD1UcnVlKQogICAgICAgIGZvciB0ZXh0IGluIFsKICAgICAgICAgICAgIlVkaXQgQmhhcmR3YWoiLAogICAgICAgICAgICAiTkVYT1JBIENSTSIsCiAgICAgICAgICAgICJEdWtoIEhhcnRhLCBTdWtoIEthcnRhIiwKICAgICAgICAgICAgIkFubmFwdXJuYSIsCiAgICAgICAgICAgICJDb2RlQWxwaGEgV2ViIFNjcmFwaW5nIiwKICAgICAgICAgICAgIkNvZGVBbHBoYSBEYXRhIFZpc3VhbGl6YXRpb24iLAogICAgICAgICAgICAidWJ0YW51MTIzNEBnbWFpbC5jb20iLAogICAgICAgICAgICAiaHR0cHM6Ly9uZXhvcmFjcm0ucHl0aG9uYW55d2hlcmUuY29tLyIsCiAgICAgICAgICAgICJodHRwczovL2R1a2hhcnRhLnB5dGhvbmFueXdoZXJlLmNvbS8iLAogICAgICAgICAgICAiaHR0cHM6Ly9naXRodWIuY29tL3VkaXQyMDA0LXRlY2giLAogICAgICAgICAgICAiQ29nZW50IEUgU2VydmljZXMiLAogICAgICAgICAgICAiQXhvbkNvcmUgVGVjaCIsCiAgICAgICAgICAgICJTeXNzbGFuIiwKICAgICAgICAgICAgIlB5dGhvbiBGdWxsLVN0YWNrIERldmVsb3BlciIsCiAgICAgICAgXToKICAgICAgICAgICAgc2VsZi5hc3NlcnRJbih0ZXh0LCBodG1sKQogICAgICAgICMgTm8gcGxhY2Vob2xkZXIgbGlua3MuCiAgICAgICAgc2VsZi5hc3NlcnROb3RJbignaHJlZj0iIyInLCBodG1sKQoKICAgIGRlZiB0ZXN0X2hlYWx0aChzZWxmKToKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LmdldCgiL2hlYWx0aCIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXNwb25zZS5zdGF0dXNfY29kZSwgMjAwKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2UuZ2V0X2pzb24oKVsic3RhdHVzIl0sICJvayIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXNwb25zZS5nZXRfanNvbigpWyJkYiJdLCAib2siKQoKICAgIGRlZiB0ZXN0X2NvbnRhY3RfdmFsaWRfanNvbl9pc19zdG9yZWQoc2VsZik6CiAgICAgICAgYmVmb3JlID0gc2VsZi5tZXNzYWdlX2NvdW50KCkKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LnBvc3QoIi9jb250YWN0IiwganNvbj1zZWxmLnZhbGlkX3BheWxvYWQoKSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlc3BvbnNlLnN0YXR1c19jb2RlLCAyMDApCiAgICAgICAgc2VsZi5hc3NlcnRUcnVlKHJlc3BvbnNlLmdldF9qc29uKClbIm9rIl0pCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZWxmLm1lc3NhZ2VfY291bnQoKSwgYmVmb3JlICsgMSkKCiAgICBkZWYgdGVzdF9jb250YWN0X3ZhbGlkX2Zvcm1fbm9fanMoc2VsZik6CiAgICAgICAgYmVmb3JlID0gc2VsZi5tZXNzYWdlX2NvdW50KCkKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LnBvc3QoIi9jb250YWN0IiwgZGF0YT1zZWxmLnZhbGlkX3BheWxvYWQoKSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlc3BvbnNlLnN0YXR1c19jb2RlLCAyMDApCiAgICAgICAgc2VsZi5hc3NlcnRJbigiVGhhbmsgeW91IiwgcmVzcG9uc2UuZ2V0X2RhdGEoYXNfdGV4dD1UcnVlKSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYubWVzc2FnZV9jb3VudCgpLCBiZWZvcmUgKyAxKQoKICAgIGRlZiB0ZXN0X2NvbnRhY3RfaW52YWxpZF9lbWFpbF9yZWplY3RlZChzZWxmKToKICAgICAgICBiZWZvcmUgPSBzZWxmLm1lc3NhZ2VfY291bnQoKQogICAgICAgIHJlc3BvbnNlID0gc2VsZi5jbGllbnQucG9zdCgKICAgICAgICAgICAgIi9jb250YWN0IiwganNvbj1zZWxmLnZhbGlkX3BheWxvYWQoZW1haWw9Im5vdC1hbi1lbWFpbCIpCiAgICAgICAgKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2Uuc3RhdHVzX2NvZGUsIDQwMCkKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKHJlc3BvbnNlLmdldF9qc29uKClbIm9rIl0pCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZWxmLm1lc3NhZ2VfY291bnQoKSwgYmVmb3JlKQoKICAgIGRlZiB0ZXN0X2NvbnRhY3Rfc2hvcnRfbWVzc2FnZV9yZWplY3RlZChzZWxmKToKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LnBvc3QoIi9jb250YWN0IiwganNvbj1zZWxmLnZhbGlkX3BheWxvYWQobWVzc2FnZT0iaGkiKSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlc3BvbnNlLnN0YXR1c19jb2RlLCA0MDApCgogICAgZGVmIHRlc3RfY29udGFjdF9taXNzaW5nX2NzcmZfcmVqZWN0ZWQoc2VsZik6CiAgICAgICAgcGF5bG9hZCA9IHNlbGYudmFsaWRfcGF5bG9hZCgpCiAgICAgICAgcGF5bG9hZFsiY3NyZl90b2tlbiJdID0gIndyb25nIgogICAgICAgIHJlc3BvbnNlID0gc2VsZi5jbGllbnQucG9zdCgiL2NvbnRhY3QiLCBqc29uPXBheWxvYWQpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXNwb25zZS5zdGF0dXNfY29kZSwgNDAwKQoKICAgIGRlZiB0ZXN0X2hvbmV5cG90X3NpbGVudGx5X2Ryb3BwZWQoc2VsZik6CiAgICAgICAgYmVmb3JlID0gc2VsZi5tZXNzYWdlX2NvdW50KCkKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LnBvc3QoCiAgICAgICAgICAgICIvY29udGFjdCIsCiAgICAgICAgICAgIGpzb249c2VsZi52YWxpZF9wYXlsb2FkKHdlYnNpdGU9Imh0dHBzOi8vc3BhbS5leGFtcGxlIiksCiAgICAgICAgKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2Uuc3RhdHVzX2NvZGUsIDIwMCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYubWVzc2FnZV9jb3VudCgpLCBiZWZvcmUpCgogICAgZGVmIHRlc3RfNDA0X3BhZ2Uoc2VsZik6CiAgICAgICAgcmVzcG9uc2UgPSBzZWxmLmNsaWVudC5nZXQoIi90aGlzLXBhZ2UtZG9lcy1ub3QtZXhpc3QiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2Uuc3RhdHVzX2NvZGUsIDQwNCkKICAgICAgICBzZWxmLmFzc2VydEluKCJub3QgZm91bmQiLCByZXNwb25zZS5nZXRfZGF0YShhc190ZXh0PVRydWUpLmxvd2VyKCkpCgogICAgZGVmIHRlc3Rfc2l0ZW1hcF9hbmRfcm9ib3RzKHNlbGYpOgogICAgICAgIHNpdGVtYXAgPSBzZWxmLmNsaWVudC5nZXQoIi9zaXRlbWFwLnhtbCIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzaXRlbWFwLnN0YXR1c19jb2RlLCAyMDApCiAgICAgICAgc2VsZi5hc3NlcnRJbigiPHVybHNldCIsIHNpdGVtYXAuZ2V0X2RhdGEoYXNfdGV4dD1UcnVlKSkKICAgICAgICByb2JvdHMgPSBzZWxmLmNsaWVudC5nZXQoIi9yb2JvdHMudHh0IikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJvYm90cy5zdGF0dXNfY29kZSwgMjAwKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIlNpdGVtYXA6Iiwgcm9ib3RzLmdldF9kYXRhKGFzX3RleHQ9VHJ1ZSkpCgogICAgZGVmIHRlc3RfcmVzdW1lX2Rvd25sb2FkKHNlbGYpOgogICAgICAgIHJlc3BvbnNlID0gc2VsZi5jbGllbnQuZ2V0KCIvc3RhdGljL3Jlc3VtZS9VZGl0LUJoYXJkd2FqLVJlc3VtZS5wZGYiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2Uuc3RhdHVzX2NvZGUsIDIwMCkKICAgICAgICBzZWxmLmFzc2VydFRydWUocmVzcG9uc2UuZ2V0X2RhdGEoKS5zdGFydHN3aXRoKGIiJVBERiIpKQogICAgICAgIHJlc3BvbnNlLmNsb3NlKCkKCiAgICBkZWYgdGVzdF9zdGF0aWNfYXNzZXRzX2V4aXN0KHNlbGYpOgogICAgICAgIGZvciBwYXRoIGluIFsKICAgICAgICAgICAgIi9zdGF0aWMvY3NzL3N0eWxlLmNzcyIsCiAgICAgICAgICAgICIvc3RhdGljL2pzL3NjcmlwdC5qcyIsCiAgICAgICAgICAgICIvc3RhdGljL2ltYWdlcy9mYXZpY29uLnBuZyIsCiAgICAgICAgICAgICIvc3RhdGljL2ltYWdlcy9vZy1pbWFnZS5wbmciLAogICAgICAgICAgICAiL3N0YXRpYy9pbWFnZXMvcHJvamVjdC1uZXhvcmEtY3JtLnBuZyIsCiAgICAgICAgXToKICAgICAgICAgICAgcmVzcG9uc2UgPSBzZWxmLmNsaWVudC5nZXQocGF0aCkKICAgICAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXNwb25zZS5zdGF0dXNfY29kZSwgMjAwLCBwYXRoKQogICAgICAgICAgICByZXNwb25zZS5jbG9zZSgpCgoKY2xhc3MgUG9ydGZvbGlvVjJUZXN0Q2FzZSh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICAiIiJWMjogcGFnZXMsIGJsb2csIGlucXVpcnkgc3lzdGVtLCBhZG1pbiwgc2VjdXJpdHkgaGVhZGVycy4iIiIKCiAgICBkZWYgc2V0VXAoc2VsZik6CiAgICAgICAgcG9ydGZvbGlvLmFwcC5jb25maWdbIlRFU1RJTkciXSA9IFRydWUKICAgICAgICBwb3J0Zm9saW8uX3N1Ym1pc3Npb25zLmNsZWFyKCkKICAgICAgICBzZWxmLmNsaWVudCA9IHBvcnRmb2xpby5hcHAudGVzdF9jbGllbnQoKQogICAgICAgIHNlbGYuX3NhdmVkX2FkbWluID0gKAogICAgICAgICAgICBwb3J0Zm9saW8uYXBwLmNvbmZpZy5nZXQoIkFETUlOX1VTRVJOQU1FIiwgIiIpLAogICAgICAgICAgICBwb3J0Zm9saW8uYXBwLmNvbmZpZy5nZXQoIkFETUlOX1BBU1NXT1JEX0hBU0giLCAiIiksCiAgICAgICAgKQoKICAgIGRlZiB0ZWFyRG93bihzZWxmKToKICAgICAgICBwb3J0Zm9saW8uYXBwLmNvbmZpZ1siQURNSU5fVVNFUk5BTUUiXSA9IHNlbGYuX3NhdmVkX2FkbWluWzBdCiAgICAgICAgcG9ydGZvbGlvLmFwcC5jb25maWdbIkFETUlOX1BBU1NXT1JEX0hBU0giXSA9IHNlbGYuX3NhdmVkX2FkbWluWzFdCgogICAgZGVmIGNzcmZfdG9rZW4oc2VsZiwgcGF0aD0iLyIpOgogICAgICAgIGh0bWwgPSBzZWxmLmNsaWVudC5nZXQocGF0aCkuZ2V0X2RhdGEoYXNfdGV4dD1UcnVlKQogICAgICAgIG1hdGNoID0gcmUuc2VhcmNoKHInbmFtZT0iY3NyZl90b2tlbiIgdmFsdWU9IihbXiJdKykiJywgaHRtbCkKICAgICAgICBzZWxmLmFzc2VydElzTm90Tm9uZShtYXRjaCwgcGF0aCkKICAgICAgICByZXR1cm4gbWF0Y2guZ3JvdXAoMSkKCiAgICBkZWYgZW5hYmxlX2FkbWluKHNlbGYpOgogICAgICAgIGZyb20gd2Vya3pldWcuc2VjdXJpdHkgaW1wb3J0IGdlbmVyYXRlX3Bhc3N3b3JkX2hhc2gKCiAgICAgICAgcG9ydGZvbGlvLmFwcC5jb25maWdbIkFETUlOX1VTRVJOQU1FIl0gPSAidWRpdC1hZG1pbiIKICAgICAgICBwb3J0Zm9saW8uYXBwLmNvbmZpZ1siQURNSU5fUEFTU1dPUkRfSEFTSCJdID0gZ2VuZXJhdGVfcGFzc3dvcmRfaGFzaCgidGVzdC1wYXNzLTEyMyIpCgogICAgZGVmIGxvZ2luX2FkbWluKHNlbGYpOgogICAgICAgIHNlbGYuZW5hYmxlX2FkbWluKCkKICAgICAgICB0b2tlbiA9IHNlbGYuY3NyZl90b2tlbigiL2FkbWluL2xvZ2luIikKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LnBvc3QoCiAgICAgICAgICAgICIvYWRtaW4vbG9naW4iLAogICAgICAgICAgICBkYXRhPXsidXNlcm5hbWUiOiAidWRpdC1hZG1pbiIsICJwYXNzd29yZCI6ICJ0ZXN0LXBhc3MtMTIzIiwgImNzcmZfdG9rZW4iOiB0b2tlbn0sCiAgICAgICAgKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2Uuc3RhdHVzX2NvZGUsIDMwMikKICAgICAgICByZXR1cm4gcmVzcG9uc2UKCiAgICBkZWYgaW5xdWlyeV9wYXlsb2FkKHNlbGYsICoqb3ZlcnJpZGVzKToKICAgICAgICBwYXlsb2FkID0gewogICAgICAgICAgICAibmFtZSI6ICJQcml5YSBTaGFybWEiLAogICAgICAgICAgICAiZW1haWwiOiAicHJpeWFAZXhhbXBsZS5jb20iLAogICAgICAgICAgICAiYnVzaW5lc3MiOiAiU2hhcm1hIFN3ZWV0cyIsCiAgICAgICAgICAgICJwcm9qZWN0X3R5cGUiOiAiQnVzaW5lc3MgV2Vic2l0ZSIsCiAgICAgICAgICAgICJkZXNjcmlwdGlvbiI6ICJJIG5lZWQgYSB3ZWJzaXRlIGZvciBteSBzd2VldCBzaG9wIHdpdGggbWVudSwgcGhvdG9zIGFuZCBhbiBlbnF1aXJ5IGZvcm0uIiwKICAgICAgICAgICAgImJ1ZGdldCI6ICLigrkxMCwwMDAg4oCTIOKCuTI1LDAwMCIsCiAgICAgICAgICAgICJmZWF0dXJlcyI6ICJDb250YWN0IGZvcm0sIEhpbmRpICsgRW5nbGlzaCIsCiAgICAgICAgICAgICJkZWFkbGluZSI6ICJ3aXRoaW4gMyB3ZWVrcyIsCiAgICAgICAgICAgICJyZWZlcmVuY2VfdXJsIjogImh0dHBzOi8vZXhhbXBsZS5jb20iLAogICAgICAgICAgICAid2Vic2l0ZSI6ICIiLAogICAgICAgICAgICAiY3NyZl90b2tlbiI6IHNlbGYuY3NyZl90b2tlbigpLAogICAgICAgIH0KICAgICAgICBwYXlsb2FkLnVwZGF0ZShvdmVycmlkZXMpCiAgICAgICAgcmV0dXJuIHBheWxvYWQKCiAgICBkZWYgaW5xdWlyeV9jb3VudChzZWxmKToKICAgICAgICBjb25uZWN0aW9uID0gc3FsaXRlMy5jb25uZWN0KG9zLmVudmlyb25bIkRBVEFCQVNFX1BBVEgiXSkKICAgICAgICB0cnk6CiAgICAgICAgICAgIHJldHVybiBjb25uZWN0aW9uLmV4ZWN1dGUoIlNFTEVDVCBDT1VOVCgqKSBGUk9NIGlucXVpcmllcyIpLmZldGNob25lKClbMF0KICAgICAgICBmaW5hbGx5OgogICAgICAgICAgICBjb25uZWN0aW9uLmNsb3NlKCkKCiAgICBkZWYgdGVzdF9zZWN0aW9uX3BhZ2VzX2hhdmVfdW5pcXVlX3RpdGxlcyhzZWxmKToKICAgICAgICB0aXRsZXMgPSB7fQogICAgICAgIGZvciBwYXRoLCBuZWVkbGUgaW4gWwogICAgICAgICAgICAoIi9wcm9qZWN0cyIsICJQcm9qZWN0cyB8IiksCiAgICAgICAgICAgICgiL3NlcnZpY2VzIiwgIkZyZWVsYW5jZSBTZXJ2aWNlcyB8IiksCiAgICAgICAgICAgICgiL2Jsb2ciLCAiQmxvZyB8IiksCiAgICAgICAgICAgICgiL2NvbnRhY3QiLCAiQ29udGFjdCB8IiksCiAgICAgICAgXToKICAgICAgICAgICAgcmVzcG9uc2UgPSBzZWxmLmNsaWVudC5nZXQocGF0aCkKICAgICAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXNwb25zZS5zdGF0dXNfY29kZSwgMjAwLCBwYXRoKQogICAgICAgICAgICBodG1sID0gcmVzcG9uc2UuZ2V0X2RhdGEoYXNfdGV4dD1UcnVlKQogICAgICAgICAgICBzZWxmLmFzc2VydEluKG5lZWRsZSwgaHRtbCkKICAgICAgICAgICAgdGl0bGUgPSByZS5zZWFyY2gociI8dGl0bGU+KC4qPyk8L3RpdGxlPiIsIGh0bWwsIHJlLlMpLmdyb3VwKDEpCiAgICAgICAgICAgIHRpdGxlc1twYXRoXSA9IHRpdGxlCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChsZW4oc2V0KHRpdGxlcy52YWx1ZXMoKSkpLCBsZW4odGl0bGVzKSkKCiAgICBkZWYgdGVzdF9ibG9nX2FydGljbGVfYW5kX3Vua25vd25fc2x1ZyhzZWxmKToKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LmdldCgiL2Jsb2cvcHl0aG9uLXZhcmlhYmxlcy1pbnB1dC10cmFwIikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlc3BvbnNlLnN0YXR1c19jb2RlLCAyMDApCiAgICAgICAgaHRtbCA9IHJlc3BvbnNlLmdldF9kYXRhKGFzX3RleHQ9VHJ1ZSkKICAgICAgICBzZWxmLmFzc2VydEluKCJpbnB1dCgpIFRyYXAiLCBodG1sKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIlJlbGF0ZWQgYXJ0aWNsZXMiLCBodG1sKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIm1pbiByZWFkIiwgaHRtbCkKICAgICAgICBtaXNzaW5nID0gc2VsZi5jbGllbnQuZ2V0KCIvYmxvZy9uby1zdWNoLWFydGljbGUiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwobWlzc2luZy5zdGF0dXNfY29kZSwgNDA0KQoKICAgIGRlZiB0ZXN0X2hvbWVfaGFzX3YyX2ludGVyYWN0aXZlX21hcmt1cChzZWxmKToKICAgICAgICBodG1sID0gc2VsZi5jbGllbnQuZ2V0KCIvIikuZ2V0X2RhdGEoYXNfdGV4dD1UcnVlKQogICAgICAgIGZvciBtYXJrZXIgaW4gWwogICAgICAgICAgICAnaWQ9ImVzdGltYXRvckZvcm0iJywgJ2lkPSJpbnF1aXJ5Rm9ybSInLCAnaWQ9InRlcm1pbmFsRm9ybSInLAogICAgICAgICAgICAnaWQ9ImFzc2lzdGFudFBhbmVsIicsICdpZD0icHJvamVjdFNlYXJjaCInLCAnaWQ9InByb2plY3RUZWNoIicsCiAgICAgICAgICAgICdpZD0iaG9tZUJsb2dTZWFyY2giJywgIkJ1aWxkaW5nIFJlYWwtV29ybGQgU29mdHdhcmUgUHJvZHVjdHMiLAogICAgICAgICAgICAiQ2xpZW50IGZlZWRiYWNrIGNvbWluZyBzb29uIiwgIlBvcnRmb2xpbyBBc3Npc3RhbnQiLAogICAgICAgICAgICAiQmFyZWlsbHksIFV0dGFyIFByYWRlc2gsIEluZGlhIiwKICAgICAgICBdOgogICAgICAgICAgICBzZWxmLmFzc2VydEluKG1hcmtlciwgaHRtbCkKICAgICAgICBzZWxmLmFzc2VydE5vdEluKCJsb3ZhYmxlIiwgaHRtbC5sb3dlcigpKQoKICAgIGRlZiB0ZXN0X2lucXVpcnlfdmFsaWRfc3RvcmVkX3dpdGhfcmVmZXJlbmNlKHNlbGYpOgogICAgICAgIGJlZm9yZSA9IHNlbGYuaW5xdWlyeV9jb3VudCgpCiAgICAgICAgcmVzcG9uc2UgPSBzZWxmLmNsaWVudC5wb3N0KCIvcHJvamVjdC1pbnF1aXJ5IiwganNvbj1zZWxmLmlucXVpcnlfcGF5bG9hZCgpKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2Uuc3RhdHVzX2NvZGUsIDIwMCkKICAgICAgICBkYXRhID0gcmVzcG9uc2UuZ2V0X2pzb24oKQogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZShkYXRhWyJvayJdKQogICAgICAgIHNlbGYuYXNzZXJ0UmVnZXgoZGF0YVsicmVmZXJlbmNlIl0sIHIiXlVCLVxkezR9LVswLTlBLUZdezZ9JCIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZWxmLmlucXVpcnlfY291bnQoKSwgYmVmb3JlICsgMSkKCiAgICBkZWYgdGVzdF9pbnF1aXJ5X2ludmFsaWRfcmVqZWN0ZWQoc2VsZik6CiAgICAgICAgYmVmb3JlID0gc2VsZi5pbnF1aXJ5X2NvdW50KCkKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LnBvc3QoCiAgICAgICAgICAgICIvcHJvamVjdC1pbnF1aXJ5IiwganNvbj1zZWxmLmlucXVpcnlfcGF5bG9hZChlbWFpbD0iYmFkIiwgZGVzY3JpcHRpb249InNob3J0IikKICAgICAgICApCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXNwb25zZS5zdGF0dXNfY29kZSwgNDAwKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi5pbnF1aXJ5X2NvdW50KCksIGJlZm9yZSkKCiAgICBkZWYgdGVzdF9pbnF1aXJ5X2hvbmV5cG90X2Ryb3BwZWQoc2VsZik6CiAgICAgICAgYmVmb3JlID0gc2VsZi5pbnF1aXJ5X2NvdW50KCkKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LnBvc3QoCiAgICAgICAgICAgICIvcHJvamVjdC1pbnF1aXJ5IiwganNvbj1zZWxmLmlucXVpcnlfcGF5bG9hZCh3ZWJzaXRlPSJodHRwczovL3NwYW0uZXhhbXBsZSIpCiAgICAgICAgKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2Uuc3RhdHVzX2NvZGUsIDIwMCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYuaW5xdWlyeV9jb3VudCgpLCBiZWZvcmUpCgogICAgZGVmIHRlc3RfYWRtaW5fZGlzYWJsZWRfd2l0aG91dF9lbnYoc2VsZik6CiAgICAgICAgcG9ydGZvbGlvLmFwcC5jb25maWdbIkFETUlOX1VTRVJOQU1FIl0gPSAiIgogICAgICAgIHBvcnRmb2xpby5hcHAuY29uZmlnWyJBRE1JTl9QQVNTV09SRF9IQVNIIl0gPSAiIgogICAgICAgIHJlc3BvbnNlID0gc2VsZi5jbGllbnQuZ2V0KCIvYWRtaW4vbG9naW4iKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2Uuc3RhdHVzX2NvZGUsIDIwMCkKICAgICAgICBzZWxmLmFzc2VydEluKCJub3Qgc2V0IHVwIHlldCIsIHJlc3BvbnNlLmdldF9kYXRhKGFzX3RleHQ9VHJ1ZSkpCiAgICAgICAgZGFzaGJvYXJkID0gc2VsZi5jbGllbnQuZ2V0KCIvYWRtaW4iKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZGFzaGJvYXJkLnN0YXR1c19jb2RlLCAzMDIpICAjIHJlZGlyZWN0IHRvIGxvZ2luCgogICAgZGVmIHRlc3RfYWRtaW5fbG9naW5fd3JvbmdfYW5kX3JpZ2h0KHNlbGYpOgogICAgICAgIHNlbGYuZW5hYmxlX2FkbWluKCkKICAgICAgICB0b2tlbiA9IHNlbGYuY3NyZl90b2tlbigiL2FkbWluL2xvZ2luIikKICAgICAgICB3cm9uZyA9IHNlbGYuY2xpZW50LnBvc3QoCiAgICAgICAgICAgICIvYWRtaW4vbG9naW4iLAogICAgICAgICAgICBkYXRhPXsidXNlcm5hbWUiOiAidWRpdC1hZG1pbiIsICJwYXNzd29yZCI6ICJ3cm9uZyIsICJjc3JmX3Rva2VuIjogdG9rZW59LAogICAgICAgICkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHdyb25nLnN0YXR1c19jb2RlLCA0MDEpCiAgICAgICAgc2VsZi5sb2dpbl9hZG1pbigpCiAgICAgICAgZGFzaGJvYXJkID0gc2VsZi5jbGllbnQuZ2V0KCIvYWRtaW4iKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZGFzaGJvYXJkLnN0YXR1c19jb2RlLCAyMDApCiAgICAgICAgc2VsZi5hc3NlcnRJbigiT3duZXIgRGFzaGJvYXJkIiwgZGFzaGJvYXJkLmdldF9kYXRhKGFzX3RleHQ9VHJ1ZSkpCgogICAgZGVmIHRlc3RfYWRtaW5fcmVxdWlyZXNfYXV0aChzZWxmKToKICAgICAgICBzZWxmLmVuYWJsZV9hZG1pbigpCiAgICAgICAgcmVzcG9uc2UgPSBzZWxmLmNsaWVudC5nZXQoIi9hZG1pbiIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXNwb25zZS5zdGF0dXNfY29kZSwgMzAyKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIi9hZG1pbi9sb2dpbiIsIHJlc3BvbnNlLmhlYWRlcnNbIkxvY2F0aW9uIl0pCgogICAgZGVmIHRlc3RfYXZhaWxhYmlsaXR5X3RvZ2dsZV9yZWZsZWN0ZWRfaW5faGVybyhzZWxmKToKICAgICAgICBzZWxmLmxvZ2luX2FkbWluKCkKICAgICAgICB0b2tlbiA9IHNlbGYuY3NyZl90b2tlbigiL2FkbWluIikKICAgICAgICBzZWxmLmNsaWVudC5wb3N0KAogICAgICAgICAgICAiL2FkbWluL2F2YWlsYWJpbGl0eSIsCiAgICAgICAgICAgIGRhdGE9eyJhdmFpbGFiaWxpdHkiOiAiQm9va2luZyBmcmVlbGFuY2UgcHJvamVjdHMgZm9yIEphbnVhcnkiLCAiY3NyZl90b2tlbiI6IHRva2VufSwKICAgICAgICApCiAgICAgICAgaHRtbCA9IHNlbGYuY2xpZW50LmdldCgiLyIpLmdldF9kYXRhKGFzX3RleHQ9VHJ1ZSkKICAgICAgICBzZWxmLmFzc2VydEluKCJCb29raW5nIGZyZWVsYW5jZSBwcm9qZWN0cyBmb3IgSmFudWFyeSIsIGh0bWwpCiAgICAgICAgIyBSZXN0b3JlIHRoZSBkZWZhdWx0IGZvciBvdGhlciB0ZXN0cy4KICAgICAgICB0b2tlbiA9IHNlbGYuY3NyZl90b2tlbigiL2FkbWluIikKICAgICAgICBzZWxmLmNsaWVudC5wb3N0KAogICAgICAgICAgICAiL2FkbWluL2F2YWlsYWJpbGl0eSIsCiAgICAgICAgICAgIGRhdGE9ewogICAgICAgICAgICAgICAgImF2YWlsYWJpbGl0eSI6ICJBdmFpbGFibGUgZm9yIGludGVybnNoaXBzICYgZnJlZWxhbmNlIHByb2plY3RzIiwKICAgICAgICAgICAgICAgICJjc3JmX3Rva2VuIjogdG9rZW4sCiAgICAgICAgICAgIH0sCiAgICAgICAgKQoKICAgIGRlZiB0ZXN0X2FkbWluX2FkZF9ibG9nX3Bvc3RfYXBwZWFycyhzZWxmKToKICAgICAgICBzZWxmLmxvZ2luX2FkbWluKCkKICAgICAgICB0b2tlbiA9IHNlbGYuY3NyZl90b2tlbigiL2FkbWluIikKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LnBvc3QoCiAgICAgICAgICAgICIvYWRtaW4vYmxvZyIsCiAgICAgICAgICAgIGRhdGE9ewogICAgICAgICAgICAgICAgInRpdGxlIjogIk15IEFkbWluIFRlc3QgQXJ0aWNsZSIsCiAgICAgICAgICAgICAgICAiY2F0ZWdvcnkiOiAiRmxhc2siLAogICAgICAgICAgICAgICAgInRhZ3MiOiAiRmxhc2ssIFRlc3RpbmciLAogICAgICAgICAgICAgICAgImJvZHkiOiAiVGhpcyBhcnRpY2xlIHdhcyBhZGRlZCBmcm9tIHRoZSBhZG1pbiBkYXNoYm9hcmQgZHVyaW5nIHRlc3RzLiAiCiAgICAgICAgICAgICAgICAgICAgICAgICJJdCBwcm92ZXMgZGF0YWJhc2UgYmxvZyBwb3N0cyBtZXJnZSB3aXRoIGJ1aWx0LWluIGFydGljbGVzLiIsCiAgICAgICAgICAgICAgICAiY3NyZl90b2tlbiI6IHRva2VuLAogICAgICAgICAgICB9LAogICAgICAgICkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlc3BvbnNlLnN0YXR1c19jb2RlLCAzMDIpCiAgICAgICAgYXJ0aWNsZSA9IHNlbGYuY2xpZW50LmdldCgiL2Jsb2cvbXktYWRtaW4tdGVzdC1hcnRpY2xlIikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGFydGljbGUuc3RhdHVzX2NvZGUsIDIwMCkKICAgICAgICBzZWxmLmFzc2VydEluKCJNeSBBZG1pbiBUZXN0IEFydGljbGUiLCBhcnRpY2xlLmdldF9kYXRhKGFzX3RleHQ9VHJ1ZSkpCiAgICAgICAgbGlzdGluZyA9IHNlbGYuY2xpZW50LmdldCgiL2Jsb2ciKS5nZXRfZGF0YShhc190ZXh0PVRydWUpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiTXkgQWRtaW4gVGVzdCBBcnRpY2xlIiwgbGlzdGluZykKCiAgICBkZWYgdGVzdF9zZWN1cml0eV9oZWFkZXJzX3ByZXNlbnQoc2VsZik6CiAgICAgICAgcmVzcG9uc2UgPSBzZWxmLmNsaWVudC5nZXQoIi8iKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2UuaGVhZGVycy5nZXQoIlgtQ29udGVudC1UeXBlLU9wdGlvbnMiKSwgIm5vc25pZmYiKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2UuaGVhZGVycy5nZXQoIlgtRnJhbWUtT3B0aW9ucyIpLCAiU0FNRU9SSUdJTiIpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiQ29udGVudC1TZWN1cml0eS1Qb2xpY3kiLCByZXNwb25zZS5oZWFkZXJzKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIlJlZmVycmVyLVBvbGljeSIsIHJlc3BvbnNlLmhlYWRlcnMpCgogICAgZGVmIHRlc3Rfc2l0ZW1hcF9pbmNsdWRlc19ibG9nX2FydGljbGVzKHNlbGYpOgogICAgICAgIHNpdGVtYXAgPSBzZWxmLmNsaWVudC5nZXQoIi9zaXRlbWFwLnhtbCIpLmdldF9kYXRhKGFzX3RleHQ9VHJ1ZSkKICAgICAgICBzZWxmLmFzc2VydEluKCIvYmxvZy9weXRob24tdmFyaWFibGVzLWlucHV0LXRyYXAiLCBzaXRlbWFwKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIi9wcm9qZWN0cyIsIHNpdGVtYXApCiAgICAgICAgc2VsZi5hc3NlcnRJbigiL3NlcnZpY2VzIiwgc2l0ZW1hcCkKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgdW5pdHRlc3QubWFpbigpCg==
+"""Tests for the portfolio app. Run with:  python -m unittest discover -s tests -v"""
+
+import os
+import re
+import sqlite3
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+# Use a temporary database so tests never touch real messages.
+_tmp = tempfile.mkdtemp()
+os.environ["DATABASE_PATH"] = str(Path(_tmp) / "test.db")
+os.environ["SECRET_KEY"] = "test-secret"
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import app as portfolio  # noqa: E402
+
+
+class PortfolioTestCase(unittest.TestCase):
+    def setUp(self):
+        portfolio.app.config["TESTING"] = True
+        portfolio._submissions.clear()
+        self.client = portfolio.app.test_client()
+
+    def csrf_token(self):
+        html = self.client.get("/").get_data(as_text=True)
+        match = re.search(r'name="csrf_token" value="([^"]+)"', html)
+        self.assertIsNotNone(match)
+        return match.group(1)
+
+    def valid_payload(self, **overrides):
+        payload = {
+            "name": "Test Visitor",
+            "email": "visitor@example.com",
+            "subject": "Freelance project",
+            "message": "Hello Udit, I would like a website for my shop.",
+            "website": "",
+            "csrf_token": self.csrf_token(),
+        }
+        payload.update(overrides)
+        return payload
+
+    def message_count(self):
+        connection = sqlite3.connect(os.environ["DATABASE_PATH"])
+        try:
+            return connection.execute(
+                "SELECT COUNT(*) FROM contact_messages"
+            ).fetchone()[0]
+        finally:
+            connection.close()
+
+    def test_home_page(self):
+        response = self.client.get("/")
+        self.assertEqual(response.status_code, 200)
+        html = response.get_data(as_text=True)
+        for text in [
+            "Udit Bhardwaj",
+            "NEXORA CRM",
+            "Dukh Harta, Sukh Karta",
+            "Annapurna",
+            "CodeAlpha Web Scraping",
+            "CodeAlpha Data Visualization",
+            "ubtanu1234@gmail.com",
+            "https://nexoracrm.pythonanywhere.com/",
+            "https://dukharta.pythonanywhere.com/",
+            "https://github.com/udit2004-tech",
+            "Cogent E Services",
+            "AxonCore Tech",
+            "Sysslan",
+            "Python Full-Stack Developer",
+        ]:
+            self.assertIn(text, html)
+        # No placeholder links.
+        self.assertNotIn('href="#"', html)
+
+    def test_health(self):
+        response = self.client.get("/health")
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.get_json()["status"], "ok")
+        self.assertEqual(response.get_json()["db"], "ok")
+
+    def test_contact_valid_json_is_stored(self):
+        before = self.message_count()
+        response = self.client.post("/contact", json=self.valid_payload())
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(response.get_json()["ok"])
+        self.assertEqual(self.message_count(), before + 1)
+
+    def test_contact_valid_form_no_js(self):
+        before = self.message_count()
+        response = self.client.post("/contact", data=self.valid_payload())
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("Thank you", response.get_data(as_text=True))
+        self.assertEqual(self.message_count(), before + 1)
+
+    def test_contact_invalid_email_rejected(self):
+        before = self.message_count()
+        response = self.client.post(
+            "/contact", json=self.valid_payload(email="not-an-email")
+        )
+        self.assertEqual(response.status_code, 400)
+        self.assertFalse(response.get_json()["ok"])
+        self.assertEqual(self.message_count(), before)
+
+    def test_contact_short_message_rejected(self):
+        response = self.client.post("/contact", json=self.valid_payload(message="hi"))
+        self.assertEqual(response.status_code, 400)
+
+    def test_contact_missing_csrf_rejected(self):
+        payload = self.valid_payload()
+        payload["csrf_token"] = "wrong"
+        response = self.client.post("/contact", json=payload)
+        self.assertEqual(response.status_code, 400)
+
+    def test_honeypot_silently_dropped(self):
+        before = self.message_count()
+        response = self.client.post(
+            "/contact",
+            json=self.valid_payload(website="https://spam.example"),
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(self.message_count(), before)
+
+    def test_404_page(self):
+        response = self.client.get("/this-page-does-not-exist")
+        self.assertEqual(response.status_code, 404)
+        self.assertIn("not found", response.get_data(as_text=True).lower())
+
+    def test_sitemap_and_robots(self):
+        sitemap = self.client.get("/sitemap.xml")
+        self.assertEqual(sitemap.status_code, 200)
+        self.assertIn("<urlset", sitemap.get_data(as_text=True))
+        robots = self.client.get("/robots.txt")
+        self.assertEqual(robots.status_code, 200)
+        self.assertIn("Sitemap:", robots.get_data(as_text=True))
+
+    def test_resume_download(self):
+        response = self.client.get("/static/resume/Udit-Bhardwaj-Resume.pdf")
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(response.get_data().startswith(b"%PDF"))
+        response.close()
+
+    def test_static_assets_exist(self):
+        for path in [
+            "/static/css/style.css",
+            "/static/js/script.js",
+            "/static/images/favicon.png",
+            "/static/images/og-image.png",
+            "/static/images/project-nexora-crm.png",
+        ]:
+            response = self.client.get(path)
+            self.assertEqual(response.status_code, 200, path)
+            response.close()
+
+
+class PortfolioV2TestCase(unittest.TestCase):
+    """V2: pages, blog, inquiry system, admin, security headers."""
+
+    def setUp(self):
+        portfolio.app.config["TESTING"] = True
+        portfolio._submissions.clear()
+        self.client = portfolio.app.test_client()
+        self._saved_admin = (
+            portfolio.app.config.get("ADMIN_USERNAME", ""),
+            portfolio.app.config.get("ADMIN_PASSWORD_HASH", ""),
+        )
+
+    def tearDown(self):
+        portfolio.app.config["ADMIN_USERNAME"] = self._saved_admin[0]
+        portfolio.app.config["ADMIN_PASSWORD_HASH"] = self._saved_admin[1]
+
+    def csrf_token(self, path="/"):
+        html = self.client.get(path).get_data(as_text=True)
+        match = re.search(r'name="csrf_token" value="([^"]+)"', html)
+        self.assertIsNotNone(match, path)
+        return match.group(1)
+
+    def enable_admin(self):
+        from werkzeug.security import generate_password_hash
+
+        portfolio.app.config["ADMIN_USERNAME"] = "udit-admin"
+        portfolio.app.config["ADMIN_PASSWORD_HASH"] = generate_password_hash("test-pass-123")
+
+    def login_admin(self):
+        self.enable_admin()
+        token = self.csrf_token("/admin/login")
+        response = self.client.post(
+            "/admin/login",
+            data={"username": "udit-admin", "password": "test-pass-123", "csrf_token": token},
+        )
+        self.assertEqual(response.status_code, 302)
+        return response
+
+    def inquiry_payload(self, **overrides):
+        payload = {
+            "name": "Priya Sharma",
+            "email": "priya@example.com",
+            "business": "Sharma Sweets",
+            "project_type": "Business Website",
+            "description": "I need a website for my sweet shop with menu, photos and an enquiry form.",
+            "budget": "₹10,000 – ₹25,000",
+            "features": "Contact form, Hindi + English",
+            "deadline": "within 3 weeks",
+            "reference_url": "https://example.com",
+            "website": "",
+            "csrf_token": self.csrf_token(),
+        }
+        payload.update(overrides)
+        return payload
+
+    def inquiry_count(self):
+        connection = sqlite3.connect(os.environ["DATABASE_PATH"])
+        try:
+            return connection.execute("SELECT COUNT(*) FROM inquiries").fetchone()[0]
+        finally:
+            connection.close()
+
+    def test_section_pages_have_unique_titles(self):
+        titles = {}
+        for path, needle in [
+            ("/projects", "Projects |"),
+            ("/services", "Freelance Services |"),
+            ("/blog", "Blog |"),
+            ("/contact", "Contact |"),
+        ]:
+            response = self.client.get(path)
+            self.assertEqual(response.status_code, 200, path)
+            html = response.get_data(as_text=True)
+            self.assertIn(needle, html)
+            title = re.search(r"<title>(.*?)</title>", html, re.S).group(1)
+            titles[path] = title
+        self.assertEqual(len(set(titles.values())), len(titles))
+
+    def test_blog_article_and_unknown_slug(self):
+        response = self.client.get("/blog/python-variables-input-trap")
+        self.assertEqual(response.status_code, 200)
+        html = response.get_data(as_text=True)
+        self.assertIn("input() Trap", html)
+        self.assertIn("Related articles", html)
+        self.assertIn("min read", html)
+        missing = self.client.get("/blog/no-such-article")
+        self.assertEqual(missing.status_code, 404)
+
+    def test_home_has_v2_interactive_markup(self):
+        html = self.client.get("/").get_data(as_text=True)
+        for marker in [
+            'id="estimatorForm"', 'id="inquiryForm"', 'id="terminalForm"',
+            'id="assistantPanel"', 'id="projectSearch"', 'id="projectTech"',
+            'id="homeBlogSearch"', "Building Real-World Software Products",
+            "Client feedback coming soon", "Portfolio Assistant",
+            "Bareilly, Uttar Pradesh, India",
+        ]:
+            self.assertIn(marker, html)
+        self.assertNotIn("lovable", html.lower())
+
+    def test_inquiry_valid_stored_with_reference(self):
+        before = self.inquiry_count()
+        response = self.client.post("/project-inquiry", json=self.inquiry_payload())
+        self.assertEqual(response.status_code, 200)
+        data = response.get_json()
+        self.assertTrue(data["ok"])
+        self.assertRegex(data["reference"], r"^UB-\d{4}-[0-9A-F]{6}$")
+        self.assertEqual(self.inquiry_count(), before + 1)
+
+    def test_inquiry_invalid_rejected(self):
+        before = self.inquiry_count()
+        response = self.client.post(
+            "/project-inquiry", json=self.inquiry_payload(email="bad", description="short")
+        )
+        self.assertEqual(response.status_code, 400)
+        self.assertEqual(self.inquiry_count(), before)
+
+    def test_inquiry_honeypot_dropped(self):
+        before = self.inquiry_count()
+        response = self.client.post(
+            "/project-inquiry", json=self.inquiry_payload(website="https://spam.example")
+        )
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(self.inquiry_count(), before)
+
+    def test_admin_disabled_without_env(self):
+        portfolio.app.config["ADMIN_USERNAME"] = ""
+        portfolio.app.config["ADMIN_PASSWORD_HASH"] = ""
+        response = self.client.get("/admin/login")
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("not set up yet", response.get_data(as_text=True))
+        dashboard = self.client.get("/admin")
+        self.assertEqual(dashboard.status_code, 302)  # redirect to login
+
+    def test_admin_login_wrong_and_right(self):
+        self.enable_admin()
+        token = self.csrf_token("/admin/login")
+        wrong = self.client.post(
+            "/admin/login",
+            data={"username": "udit-admin", "password": "wrong", "csrf_token": token},
+        )
+        self.assertEqual(wrong.status_code, 401)
+        self.login_admin()
+        dashboard = self.client.get("/admin")
+        self.assertEqual(dashboard.status_code, 200)
+        self.assertIn("Owner Dashboard", dashboard.get_data(as_text=True))
+
+    def test_admin_requires_auth(self):
+        self.enable_admin()
+        response = self.client.get("/admin")
+        self.assertEqual(response.status_code, 302)
+        self.assertIn("/admin/login", response.headers["Location"])
+
+    def test_availability_toggle_reflected_in_hero(self):
+        self.login_admin()
+        token = self.csrf_token("/admin")
+        self.client.post(
+            "/admin/availability",
+            data={"availability": "Booking freelance projects for January", "csrf_token": token},
+        )
+        html = self.client.get("/").get_data(as_text=True)
+        self.assertIn("Booking freelance projects for January", html)
+        # Restore the default for other tests.
+        token = self.csrf_token("/admin")
+        self.client.post(
+            "/admin/availability",
+            data={
+                "availability": "Available for internships & freelance projects",
+                "csrf_token": token,
+            },
+        )
+
+    def test_admin_add_blog_post_appears(self):
+        self.login_admin()
+        token = self.csrf_token("/admin")
+        response = self.client.post(
+            "/admin/blog",
+            data={
+                "title": "My Admin Test Article",
+                "category": "Flask",
+                "tags": "Flask, Testing",
+                "body": "This article was added from the admin dashboard during tests. "
+                        "It proves database blog posts merge with built-in articles.",
+                "csrf_token": token,
+            },
+        )
+        self.assertEqual(response.status_code, 302)
+        article = self.client.get("/blog/my-admin-test-article")
+        self.assertEqual(article.status_code, 200)
+        self.assertIn("My Admin Test Article", article.get_data(as_text=True))
+        listing = self.client.get("/blog").get_data(as_text=True)
+        self.assertIn("My Admin Test Article", listing)
+
+    def test_security_headers_present(self):
+        response = self.client.get("/")
+        self.assertEqual(response.headers.get("X-Content-Type-Options"), "nosniff")
+        self.assertEqual(response.headers.get("X-Frame-Options"), "SAMEORIGIN")
+        self.assertIn("Content-Security-Policy", response.headers)
+        self.assertIn("Referrer-Policy", response.headers)
+
+    def test_sitemap_includes_blog_articles(self):
+        sitemap = self.client.get("/sitemap.xml").get_data(as_text=True)
+        self.assertIn("/blog/python-variables-input-trap", sitemap)
+        self.assertIn("/projects", sitemap)
+        self.assertIn("/services", sitemap)
+
+
+if __name__ == "__main__":
+    unittest.main()
