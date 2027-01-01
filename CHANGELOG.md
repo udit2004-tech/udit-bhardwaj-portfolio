@@ -1,1 +1,21 @@
-IyBDaGFuZ2Vsb2cKCiMjIFBoYXNlIDUg4oCUIEdpdEh1YiByZW1lZGlhdGlvbiAoMjAyNy0wMS0wMSwgbG9jYWwgcHJlcCkKCi0gQWRkZWQgTUlUIExpY2Vuc2UgKGBMSUNFTlNFYCkuCi0gQWRkZWQgR2l0SHViIEFjdGlvbnMgQ0kgKGAuZ2l0aHViL3dvcmtmbG93cy9jaS55bWxgKTogUHl0aG9uIDMuMTAsCiAgaW5zdGFsbHMgZGVwZW5kZW5jaWVzLCBydW5zIHRoZSBmdWxsIHRlc3Qgc3VpdGUgb24gcHVzaC9QUiB0byBgbWFpbmAuCi0gQWRkZWQgYENPTlRSSUJVVElORy5tZGAsIGBTRUNVUklUWS5tZGAgYW5kIGAuZG9ja2VyaWdub3JlYC4KLSBGaXhlZCBgLmVudi5leGFtcGxlYDogYFNNVFBfVE9gIHBsYWNlaG9sZGVyIGlzIG5vdyBgeW91QGV4YW1wbGUuY29tYAogICh3YXMgYSByZWFsIGVtYWlsIGFkZHJlc3MpLgotIFJFQURNRTogZmxhZ3NoaXAgdGVzdCB0b3RhbCBjb3JyZWN0ZWQgdG8gNDQyIChORVhPUkEgMTQ2ICsgRHVraCBIYXJ0YSA5NQogICsgQW5uYXB1cm5hIDIwMSk7IHBvcnRmb2xpbydzIG93biBzdWl0ZSBpcyA2MiB0ZXN0czsgdGVzdC1maWxlIHRyZWUgbGlzdHMKICBhbGwgZm91ciB0ZXN0IGZpbGVzLgoKIyMgUGhhc2UgMSDigJQgQ29ycmVjdGlvbnMgKDIwMjctMDEtMDEpCgotIDYyIHRlc3RzIGluIHRoZSBwb3J0Zm9saW8gc3VpdGUgKHZlcmlmaWVkIDIwMjctMDEtMDEpLgotIENvcnJlY3RlZCByZXBvIGNvdW50IHRvIDYgYW5kIFBvc3RncmVTUUwgdG8gIkN1cnJlbnRseSBMZWFybmluZyIuCi0gVmVyY2VsIGRlbW8gcmVkZXBsb3llZCB0byB0aGUgY29ycmVjdGVkIFBoYXNlIDEgYnVpbGQuCgpTZWUgYFBPUlRGT0xJT19DSEFOR0VMT0cubWRgIGZvciB0aGUgZnVsbCBQaGFzZSAxIGRldGFpbC4K
+# Changelog
+
+## Phase 5 — GitHub remediation (2027-01-01, local prep)
+
+- Added MIT License (`LICENSE`).
+- Added GitHub Actions CI (`.github/workflows/ci.yml`): Python 3.10,
+  installs dependencies, runs the full test suite on push/PR to `main`.
+- Added `CONTRIBUTING.md`, `SECURITY.md` and `.dockerignore`.
+- Fixed `.env.example`: `SMTP_TO` placeholder is now `you@example.com`
+  (was a real email address).
+- README: flagship test total corrected to 442 (NEXORA 146 + Dukh Harta 95
+  + Annapurna 201); portfolio's own suite is 62 tests; test-file tree lists
+  all four test files.
+
+## Phase 1 — Corrections (2027-01-01)
+
+- 62 tests in the portfolio suite (verified 2027-01-01).
+- Corrected repo count to 6 and PostgreSQL to "Currently Learning".
+- Vercel demo redeployed to the corrected Phase 1 build.
+
+See `PORTFOLIO_CHANGELOG.md` for the full Phase 1 detail.
