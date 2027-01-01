@@ -1,1 +1,76 @@
-aW1wb3J0IG9zLCByZSwgc3lzLCB0ZW1wZmlsZSwgdW5pdHRlc3QKc3lzLnBhdGguaW5zZXJ0KDAsIG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpKQpvcy5lbnZpcm9uLnNldGRlZmF1bHQoIkFQUF9FTlYiLCAiZGV2ZWxvcG1lbnQiKQppbXBvcnQgYXBwIGFzIHBvcnRmb2xpbwpmcm9tIHByb2plY3RzX2RhdGEgaW1wb3J0IFBST0pFQ1RTLCBTRVJWSUNFUywgZGVyaXZlZF9zdGF0cwoKY2xhc3MgUGhhc2UxVGVzdHModW5pdHRlc3QuVGVzdENhc2UpOgogICAgQGNsYXNzbWV0aG9kCiAgICBkZWYgc2V0VXBDbGFzcyhjbHMpOgogICAgICAgIHBvcnRmb2xpby5hcHAuY29uZmlnLnVwZGF0ZShURVNUSU5HPVRydWUpCiAgICAgICAgcG9ydGZvbGlvLmluaXRfZGIoKTsgY2xzLmNsaWVudCA9IHBvcnRmb2xpby5hcHAudGVzdF9jbGllbnQoKQogICAgZGVmIGdldChzZWxmLCBwYXRoKToKICAgICAgICByID0gc2VsZi5jbGllbnQuZ2V0KHBhdGgpOyBzZWxmLmFzc2VydEVxdWFsKHIuc3RhdHVzX2NvZGUsIDIwMCwgcGF0aCkKICAgICAgICByZXR1cm4gci5nZXRfZGF0YShhc190ZXh0PVRydWUpCiAgICBkZWYgdGVzdF9yZWdpc3RyeV9jb3VudHMoc2VsZik6CiAgICAgICAgcyA9IGRlcml2ZWRfc3RhdHMoKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoKHNbImxpdmVfd2Vic2l0ZXMiXSwgc1sibGl2ZV9kZW1vcyJdLCBzWyJzb2Z0d2FyZV9wcm9qZWN0cyJdLAogICAgICAgICAgICAgICAgICAgICAgICAgIHNbImdpdGh1Yl9yZXBvcyJdLCBzWyJmbGFnc2hpcF90ZXN0cyJdLCBzWyJjZXJ0aWZpY2F0aW9ucyJdKSwKICAgICAgICAgICAgICAgICAgICAgICAgICgzLCAxLCA2LCA2LCAzOTMsIDkpKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoW3BbInRlc3RzIl0gZm9yIHAgaW4gUFJPSkVDVFMgaWYgcFsiZmxhZ3NoaXAiXV0sIFsxMjYsIDcwLCAxOTddKQogICAgICAgIHNlbGYuYXNzZXJ0Tm90SW4oInNhbWFydGgiLCBzdHIoUFJPSkVDVFMpLmxvd2VyKCkpCiAgICAgICAgc2VsZi5hc3NlcnROb3RJbigibG9jYWwgd29ya2VyIiwgc3RyKFBST0pFQ1RTKS5sb3dlcigpKQogICAgZGVmIHRlc3RfY291bnRlcnNfc2VydmVyX3JlbmRlcmVkX25vX3plcm8oc2VsZik6CiAgICAgICAgaHRtbCA9IHNlbGYuZ2V0KCIvIikKICAgICAgICBmb3IgdiBpbiAoIjMiLCAiNiIsICIzOTMiLCAiOSIpOgogICAgICAgICAgICBzZWxmLmFzc2VydEluKGYnZGF0YS10YXJnZXQ9Int2fSI+e3Z9PCcsIGh0bWwpCiAgICAgICAgc2VsZi5hc3NlcnROb3RJbignZGF0YS10YXJnZXQ9IjM5MyI+MDwnLCBodG1sKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIlZlcmlmaWVkIDIwMjctMDEtMDEiLCBodG1sKQogICAgICAgIHNlbGYuYXNzZXJ0Tm90SW4oIjI2NiIsIGh0bWwpCiAgICBkZWYgdGVzdF9wb3NpdGlvbmluZ19hbmRfaG9uZXN0eShzZWxmKToKICAgICAgICBodG1sID0gc2VsZi5nZXQoIi8iKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIlB5dGhvbiBGdWxsLVN0YWNrIERldmVsb3BlciB8IERqYW5nbyIsIGh0bWwpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiTGl2ZSBEZW1vIiwgaHRtbCk7IHNlbGYuYXNzZXJ0SW4oIjM4IGd1aWRlcyIsIGh0bWwpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiaWxsdXN0cmF0aW9ucywgbm90IHNjcmVlbnNob3RzIiwgaHRtbCkKICAgICAgICBzZWxmLmFzc2VydEluKCJDbGllbnQgZmVlZGJhY2sgY29taW5nIHNvb24iLCBodG1sKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oInVidGFudTEyMzRAZ21haWwuY29tIiwgaHRtbCk7IHNlbGYuYXNzZXJ0SW4oIkJhcmVpbGx5LCBVdHRhciBQcmFkZXNoIiwgaHRtbCkKICAgIGRlZiB0ZXN0X2Nhc2Vfc3R1ZHlfcm91dGVzKHNlbGYpOgogICAgICAgIGZvciBwIGluIFBST0pFQ1RTOgogICAgICAgICAgICBodG1sID0gc2VsZi5nZXQoZiIvcHJvamVjdHMve3BbJ3NsdWcnXX0iKQogICAgICAgICAgICBmb3IgbmVlZGxlIGluIChwWyJuYW1lIl0sICJQcm9ibGVtIiwgIkFyY2hpdGVjdHVyZSIsICJLbm93biBsaW1pdGF0aW9ucyIsICJGdXR1cmUgaW1wcm92ZW1lbnRzIik6CiAgICAgICAgICAgICAgICBzZWxmLmFzc2VydEluKG5lZWRsZSwgaHRtbCkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYuY2xpZW50LmdldCgiL3Byb2plY3RzL25vcGUiKS5zdGF0dXNfY29kZSwgNDA0KQogICAgZGVmIHRlc3Rfc2VjdGlvbl9wYWdlc191bmlxdWUoc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRJbigidmVyaWZpZWQgc3RhdHVzIiwgc2VsZi5nZXQoIi9wcm9qZWN0cyIpKQogICAgICAgIHN2YyA9IHNlbGYuZ2V0KCIvc2VydmljZXMiKQogICAgICAgIGZvciBzIGluIFNFUlZJQ0VTOiBzZWxmLmFzc2VydEluKHNbIm5hbWUiXSwgc3ZjKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oInByZWxpbWluYXJ5Iiwgc3ZjLmxvd2VyKCkpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiU2VuZCBhIG1lc3NhZ2UiLCBzZWxmLmdldCgiL2NvbnRhY3QiKSkKICAgIGRlZiB0ZXN0X3Nlb19zaXRlbWFwKHNlbGYpOgogICAgICAgIGh0bWwgPSBzZWxmLmdldCgiLyIpCiAgICAgICAgZm9yIG5lZWRsZSBpbiAoJ3JlbD0iY2Fub25pY2FsIicsICdwcm9wZXJ0eT0ib2c6dGl0bGUiJywgJ25hbWU9InR3aXR0ZXI6Y2FyZCInLAogICAgICAgICAgICAgICAgICAgICAgICdhcHBsaWNhdGlvbi9sZCtqc29uJywgJyJqb2JUaXRsZSInKToKICAgICAgICAgICAgc2VsZi5hc3NlcnRJbihuZWVkbGUsIGh0bWwpCiAgICAgICAgc20gPSBzZWxmLmdldCgiL3NpdGVtYXAueG1sIikKICAgICAgICBmb3IgcCBpbiBQUk9KRUNUUzogc2VsZi5hc3NlcnRJbihmIi9wcm9qZWN0cy97cFsnc2x1ZyddfSIsIHNtKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIlNpdGVtYXA6Iiwgc2VsZi5nZXQoIi9yb2JvdHMudHh0IikpCiAgICAgICAgYXJ0ID0gc2VsZi5nZXQoIi9ibG9nL3B5dGhvbi12YXJpYWJsZXMtaW5wdXQtdHJhcCIpCiAgICAgICAgZm9yIG5lZWRsZSBpbiAoIkJsb2dQb3N0aW5nIiwgImRhdGVNb2RpZmllZCIsICJCeSBVZGl0IEJoYXJkd2FqIiwgIlVwZGF0ZWQiKToKICAgICAgICAgICAgc2VsZi5hc3NlcnRJbihuZWVkbGUsIGFydCkKICAgIGRlZiB0ZXN0X3Rlcm1pbmFsX2NoYXRib3RfcmVnaXN0cnkoc2VsZik6CiAgICAgICAgaHRtbCA9IHNlbGYuZ2V0KCIvIikKICAgICAgICBzZWxmLmFzc2VydEluKCdpZD0icmVnaXN0cnlEYXRhIicsIGh0bWwpOyBzZWxmLmFzc2VydEluKCciZmxhZ3NoaXBfdGVzdHMiOiAzOTMnLCBodG1sKQogICAgICAgIGpzID0gb3Blbihvcy5wYXRoLmpvaW4ob3MucGF0aC5kaXJuYW1lKF9fZmlsZV9fKSwgIi4uIiwgInN0YXRpYy9qcy9zY3JpcHQuanMiKSkucmVhZCgpCiAgICAgICAgZm9yIGNtZCBpbiAoImhlbHAiLCAiYWJvdXQiLCAicHJvamVjdHMiLCAic2tpbGxzIiwgInNlcnZpY2VzIiwgImNvbnRhY3QiLCAiZ2l0aHViIiwgImNsZWFyIik6CiAgICAgICAgICAgIHNlbGYuYXNzZXJ0SW4oY21kLCBqcykKICAgICAgICBzZWxmLmFzc2VydEluKCJ3aWxsIG5vdCBpbnZlbnQgYW4gYW5zd2VyIiwganMpCiAgICAgICAgc2VsZi5hc3NlcnROb3RJbigiMjY2IiwganMpCiAgICBkZWYgdGVzdF9jYWNoZV9hbmRfaHN0c19oZWFkZXJzKHNlbGYpOgogICAgICAgIHIgPSBzZWxmLmNsaWVudC5nZXQoIi9zdGF0aWMvY3NzL3N0eWxlLmNzcyIpCiAgICAgICAgc2VsZi5hc3NlcnRJbigibWF4LWFnZT04NjQwMCIsIHIuaGVhZGVycy5nZXQoIkNhY2hlLUNvbnRyb2wiLCAiIikpCiAgICBkZWYgdGVzdF9uYXZfZGVkdXBlZChzZWxmKToKICAgICAgICBodG1sID0gc2VsZi5nZXQoIi8iKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoaHRtbC5jb3VudCgnaHJlZj0iI2V4cGVyaWVuY2UiJyksIDEpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChodG1sLmNvdW50KCdocmVmPSIjYmxvZyInKSwgMSkKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHVuaXR0ZXN0Lm1haW4oKQo=
+import os, re, sys, tempfile, unittest
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+os.environ.setdefault("APP_ENV", "development")
+import app as portfolio
+from projects_data import PROJECTS, SERVICES, derived_stats
+
+class Phase1Tests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        portfolio.app.config.update(TESTING=True)
+        portfolio.init_db(); cls.client = portfolio.app.test_client()
+    def get(self, path):
+        r = self.client.get(path); self.assertEqual(r.status_code, 200, path)
+        return r.get_data(as_text=True)
+    def test_registry_counts(self):
+        s = derived_stats()
+        self.assertEqual((s["live_websites"], s["live_demos"], s["software_projects"],
+                          s["github_repos"], s["flagship_tests"], s["certifications"]),
+                         (3, 1, 6, 6, 393, 9))
+        self.assertEqual([p["tests"] for p in PROJECTS if p["flagship"]], [126, 70, 197])
+        self.assertNotIn("samarth", str(PROJECTS).lower())
+        self.assertNotIn("local worker", str(PROJECTS).lower())
+    def test_counters_server_rendered_no_zero(self):
+        html = self.get("/")
+        for v in ("3", "6", "393", "9"):
+            self.assertIn(f'data-target="{v}">{v}<', html)
+        self.assertNotIn('data-target="393">0<', html)
+        self.assertIn("Verified 2027-01-01", html)
+        self.assertNotIn("266", html)
+    def test_positioning_and_honesty(self):
+        html = self.get("/")
+        self.assertIn("Python Full-Stack Developer | Django", html)
+        self.assertIn("Live Demo", html); self.assertIn("38 guides", html)
+        self.assertIn("illustrations, not screenshots", html)
+        self.assertIn("Client feedback coming soon", html)
+        self.assertIn("ubtanu1234@gmail.com", html); self.assertIn("Bareilly, Uttar Pradesh", html)
+    def test_case_study_routes(self):
+        for p in PROJECTS:
+            html = self.get(f"/projects/{p['slug']}")
+            for needle in (p["name"], "Problem", "Architecture", "Known limitations", "Future improvements"):
+                self.assertIn(needle, html)
+        self.assertEqual(self.client.get("/projects/nope").status_code, 404)
+    def test_section_pages_unique(self):
+        self.assertIn("verified status", self.get("/projects"))
+        svc = self.get("/services")
+        for s in SERVICES: self.assertIn(s["name"], svc)
+        self.assertIn("preliminary", svc.lower())
+        self.assertIn("Send a message", self.get("/contact"))
+    def test_seo_sitemap(self):
+        html = self.get("/")
+        for needle in ('rel="canonical"', 'property="og:title"', 'name="twitter:card"',
+                       'application/ld+json', '"jobTitle"'):
+            self.assertIn(needle, html)
+        sm = self.get("/sitemap.xml")
+        for p in PROJECTS: self.assertIn(f"/projects/{p['slug']}", sm)
+        self.assertIn("Sitemap:", self.get("/robots.txt"))
+        art = self.get("/blog/python-variables-input-trap")
+        for needle in ("BlogPosting", "dateModified", "By Udit Bhardwaj", "Updated"):
+            self.assertIn(needle, art)
+    def test_terminal_chatbot_registry(self):
+        html = self.get("/")
+        self.assertIn('id="registryData"', html); self.assertIn('"flagship_tests": 393', html)
+        js = open(os.path.join(os.path.dirname(__file__), "..", "static/js/script.js")).read()
+        for cmd in ("help", "about", "projects", "skills", "services", "contact", "github", "clear"):
+            self.assertIn(cmd, js)
+        self.assertIn("will not invent an answer", js)
+        self.assertNotIn("266", js)
+    def test_cache_and_hsts_headers(self):
+        r = self.client.get("/static/css/style.css")
+        self.assertIn("max-age=86400", r.headers.get("Cache-Control", ""))
+    def test_nav_deduped(self):
+        html = self.get("/")
+        self.assertEqual(html.count('href="#experience"'), 1)
+        self.assertEqual(html.count('href="#blog"'), 1)
+if __name__ == "__main__":
+    unittest.main()
