@@ -1,1 +1,25 @@
-IyBDb250cmlidXRpbmcKCkNvbnRyaWJ1dGlvbnMgYXJlIHdlbGNvbWUuIFBsZWFzZSBrZWVwIHRoZW0gc21hbGwsIGhvbmVzdCBhbmQgdmVyaWZpYWJsZS4KCiMjIFJ1bm5pbmcgdGhlIHRlc3RzCgpgYGBiYXNoCnB5dGhvbiAtbSB1bml0dGVzdCBkaXNjb3ZlciAtcyB0ZXN0cyAtdgpgYGAKCkFsbCB0ZXN0cyBtdXN0IHBhc3MgYmVmb3JlIGEgY2hhbmdlIGlzIHB1c2hlZC4gVGhlIHN1aXRlIGN1cnJlbnRseSBoYXMKNjIgdGVzdHMgKHZlcmlmaWVkIDIwMjctMDEtMDEpLgoKIyMgUnVsZXMKCi0gKipObyBzZWNyZXRzIGluIGNvbW1pdHMuKiogTmV2ZXIgY29tbWl0IHJlYWwgcGFzc3dvcmRzLCBBUEkga2V5cywKICBgU0VDUkVUX0tFWWAgdmFsdWVzLCBgLmVudmAgZmlsZXMgb3IgZGF0YWJhc2UgZmlsZXMuIFVzZSBgLmVudi5leGFtcGxlYAogIHBsYWNlaG9sZGVycyBvbmx5LgotICoqVmVyaWZpZWQgc3RhdHMgb25seS4qKiBEbyBub3QgYWRkIGludmVudGVkIHN0YXRpc3RpY3MsIHRlc3RpbW9uaWFscywKICBwYXJ0bmVyc2hpcHMgb3IgZXhwZXJpZW5jZSBjbGFpbXMuIEV2ZXJ5IG51bWJlciBpbiB0aGUgc2l0ZSwgUkVBRE1FIG9yCiAgcmVzdW1lIG11c3QgY29tZSBmcm9tIGEgdmVyaWZpZWQgc291cmNlICh0ZXN0IHJ1biwgbGl2ZSBjaGVjayBvciByZWdpc3RyeSkuCi0gKipFdmVyeSBidXR0b24gbXVzdCB3b3JrLioqIE5vIGZha2UgYnV0dG9ucywgZGVjb3JhdGl2ZSBjb250cm9scywgZHVtbXkKICBsaW5rcyBvciBtaXNsZWFkaW5nIHN1Y2Nlc3MgbWVzc2FnZXMuCi0gKipLZWVwIGl0IHNpbXBsZS4qKiBNYXRjaCB0aGUgZXhpc3Rpbmcgc3R5bGU7IHByZWZlciBzbWFsbCwgZm9jdXNlZCBjaGFuZ2VzCiAgb3ZlciByZXdyaXRlcy4K
+# Contributing
+
+Contributions are welcome. Please keep them small, honest and verifiable.
+
+## Running the tests
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+All tests must pass before a change is pushed. The suite currently has
+62 tests (verified 2027-01-01).
+
+## Rules
+
+- **No secrets in commits.** Never commit real passwords, API keys,
+  `SECRET_KEY` values, `.env` files or database files. Use `.env.example`
+  placeholders only.
+- **Verified stats only.** Do not add invented statistics, testimonials,
+  partnerships or experience claims. Every number in the site, README or
+  resume must come from a verified source (test run, live check or registry).
+- **Every button must work.** No fake buttons, decorative controls, dummy
+  links or misleading success messages.
+- **Keep it simple.** Match the existing style; prefer small, focused changes
+  over rewrites.
