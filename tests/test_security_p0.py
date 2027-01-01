@@ -1,1 +1,200 @@
-IiIiUEYtMDMvUEYtMDQgcmVncmVzc2lvbiB0ZXN0cyAoUGhhc2UgMCBhdWRpdCwgUDAgc2VjdXJpdHkgcGFjaykuCgpSdW4gd2l0aDogcHl0aG9uIC1tIHVuaXR0ZXN0IGRpc2NvdmVyIC1zIHRlc3RzIC12CiIiIgoKaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmltcG9ydCB0ZW1wZmlsZQppbXBvcnQgdW5pdHRlc3QKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpfdG1wID0gdGVtcGZpbGUubWtkdGVtcCgpCm9zLmVudmlyb24uc2V0ZGVmYXVsdCgiREFUQUJBU0VfUEFUSCIsIHN0cihQYXRoKF90bXApIC8gInRlc3QuZGIiKSkKb3MuZW52aXJvbi5zZXRkZWZhdWx0KCJTRUNSRVRfS0VZIiwgInRlc3Qtc2VjcmV0IikKCnN5cy5wYXRoLmluc2VydCgwLCBzdHIoUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudC5wYXJlbnQpKQppbXBvcnQgYXBwIGFzIHBvcnRmb2xpbyAgIyBub3FhOiBFNDAyCmltcG9ydCBjb25maWcgYXMgcG9ydGZvbGlvX2NvbmZpZyAgIyBub3FhOiBFNDAyCgpTVFJPTkcgPSAieCIgKiA0OAoKCmNsYXNzIFNlY3JldEtleVJlc29sdXRpb25UZXN0Q2FzZSh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9wcm9kdWN0aW9uX21pc3Npbmdfc2VjcmV0X2ZhaWxzX2Nsb3NlZChzZWxmKToKICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKFJ1bnRpbWVFcnJvcik6CiAgICAgICAgICAgIHBvcnRmb2xpb19jb25maWcucmVzb2x2ZV9zZWNyZXRfa2V5KHsiQVBQX0VOViI6ICJwcm9kdWN0aW9uIn0pCgogICAgZGVmIHRlc3RfcHJvZHVjdGlvbl9wbGFjZWhvbGRlcl9zZWNyZXRfZmFpbHNfY2xvc2VkKHNlbGYpOgogICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoUnVudGltZUVycm9yKToKICAgICAgICAgICAgcG9ydGZvbGlvX2NvbmZpZy5yZXNvbHZlX3NlY3JldF9rZXkoCiAgICAgICAgICAgICAgICB7IkFQUF9FTlYiOiAicHJvZHVjdGlvbiIsICJTRUNSRVRfS0VZIjogImxvY2FsLWRldmVsb3BtZW50LW9ubHktY2hhbmdlLW1lIn0KICAgICAgICAgICAgKQoKICAgIGRlZiB0ZXN0X3Byb2R1Y3Rpb25fc2hvcnRfc2VjcmV0X2ZhaWxzX2Nsb3NlZChzZWxmKToKICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKFJ1bnRpbWVFcnJvcik6CiAgICAgICAgICAgIHBvcnRmb2xpb19jb25maWcucmVzb2x2ZV9zZWNyZXRfa2V5KAogICAgICAgICAgICAgICAgeyJBUFBfRU5WIjogInByb2R1Y3Rpb24iLCAiU0VDUkVUX0tFWSI6ICJzaG9ydCJ9CiAgICAgICAgICAgICkKCiAgICBkZWYgdGVzdF9odHRwc19zaXRlX3VybF9pc19wcm9kdWN0aW9uX2FuZF9mYWlsc19jbG9zZWQoc2VsZik6CiAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhSdW50aW1lRXJyb3IpOgogICAgICAgICAgICBwb3J0Zm9saW9fY29uZmlnLnJlc29sdmVfc2VjcmV0X2tleSgKICAgICAgICAgICAgICAgIHsiU0lURV9VUkwiOiAiaHR0cHM6Ly91ZGl0YmhhcmR3YWoucHl0aG9uYW55d2hlcmUuY29tIn0KICAgICAgICAgICAgKQoKICAgIGRlZiB0ZXN0X2hvc3RlZF9lbnZfaXNfcHJvZHVjdGlvbl9hbmRfZmFpbHNfY2xvc2VkKHNlbGYpOgogICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXMoUnVudGltZUVycm9yKToKICAgICAgICAgICAgcG9ydGZvbGlvX2NvbmZpZy5yZXNvbHZlX3NlY3JldF9rZXkoeyJWRVJDRUwiOiAiMSJ9KQoKICAgIGRlZiB0ZXN0X3Byb2R1Y3Rpb25fc3Ryb25nX3NlY3JldF9hY2NlcHRlZChzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKAogICAgICAgICAgICBwb3J0Zm9saW9fY29uZmlnLnJlc29sdmVfc2VjcmV0X2tleSgKICAgICAgICAgICAgICAgIHsiQVBQX0VOViI6ICJwcm9kdWN0aW9uIiwgIlNFQ1JFVF9LRVkiOiBTVFJPTkd9CiAgICAgICAgICAgICksCiAgICAgICAgICAgIFNUUk9ORywKICAgICAgICApCgogICAgZGVmIHRlc3RfZXhwbGljaXRfZGV2ZWxvcG1lbnRfZmFsbGJhY2tfYWxsb3dlZChzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKAogICAgICAgICAgICBwb3J0Zm9saW9fY29uZmlnLnJlc29sdmVfc2VjcmV0X2tleSh7IkFQUF9FTlYiOiAiZGV2ZWxvcG1lbnQifSksCiAgICAgICAgICAgICJsb2NhbC1kZXZlbG9wbWVudC1vbmx5LWNoYW5nZS1tZSIsCiAgICAgICAgKQoKICAgIGRlZiB0ZXN0X25vX2Vudl9hbmRfbm9fc2VjcmV0X2ZhaWxzX2Nsb3NlZChzZWxmKToKICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKFJ1bnRpbWVFcnJvcik6CiAgICAgICAgICAgIHBvcnRmb2xpb19jb25maWcucmVzb2x2ZV9zZWNyZXRfa2V5KHt9KQoKICAgIGRlZiB0ZXN0X2ltcG9ydF9mYWlsc19jbG9zZWRfaW5fcHJvZHVjdGlvbl93aXRob3V0X3NlY3JldChzZWxmKToKICAgICAgICBlbnYgPSBkaWN0KG9zLmVudmlyb24pCiAgICAgICAgZW52LnVwZGF0ZSh7IkFQUF9FTlYiOiAicHJvZHVjdGlvbiIsICJTRUNSRVRfS0VZIjogIiIsICJTSVRFX1VSTCI6ICIifSkKICAgICAgICByZXN1bHQgPSBzdWJwcm9jZXNzLnJ1bigKICAgICAgICAgICAgW3N5cy5leGVjdXRhYmxlLCAiLWMiLCAiaW1wb3J0IGNvbmZpZyJdLAogICAgICAgICAgICBjd2Q9c3RyKFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQucGFyZW50KSwKICAgICAgICAgICAgZW52PWVudiwKICAgICAgICAgICAgY2FwdHVyZV9vdXRwdXQ9VHJ1ZSwKICAgICAgICAgICAgdGV4dD1UcnVlLAogICAgICAgICAgICB0aW1lb3V0PTMwLAogICAgICAgICkKICAgICAgICBzZWxmLmFzc2VydE5vdEVxdWFsKHJlc3VsdC5yZXR1cm5jb2RlLCAwKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oIlNFQ1JFVF9LRVkiLCByZXN1bHQuc3RkZXJyKQoKCmNsYXNzIENvb2tpZVNlY3VyZVJlc29sdXRpb25UZXN0Q2FzZSh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9wcm9kdWN0aW9uX2Nvb2tpZV9zZWN1cmVfY2Fubm90X2JlX2Rpc2FibGVkKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZSgKICAgICAgICAgICAgcG9ydGZvbGlvX2NvbmZpZy5yZXNvbHZlX2Nvb2tpZV9zZWN1cmUoCiAgICAgICAgICAgICAgICB7IkFQUF9FTlYiOiAicHJvZHVjdGlvbiIsICJDT09LSUVfU0VDVVJFIjogIjAifQogICAgICAgICAgICApCiAgICAgICAgKQoKICAgIGRlZiB0ZXN0X2h0dHBzX2Nvb2tpZV9zZWN1cmVfZGVmYXVsdF9vbihzZWxmKToKICAgICAgICBzZWxmLmFzc2VydFRydWUoCiAgICAgICAgICAgIHBvcnRmb2xpb19jb25maWcucmVzb2x2ZV9jb29raWVfc2VjdXJlKAogICAgICAgICAgICAgICAgeyJTSVRFX1VSTCI6ICJodHRwczovL3VkaXRiaGFyZHdhai5weXRob25hbnl3aGVyZS5jb20ifQogICAgICAgICAgICApCiAgICAgICAgKQoKICAgIGRlZiB0ZXN0X2xvY2FsX2h0dHBfY29va2llX3NlY3VyZV9kZWZhdWx0X29mZihzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKAogICAgICAgICAgICBwb3J0Zm9saW9fY29uZmlnLnJlc29sdmVfY29va2llX3NlY3VyZSh7IkFQUF9FTlYiOiAiZGV2ZWxvcG1lbnQifSkKICAgICAgICApCgogICAgZGVmIHRlc3RfbG9jYWxfY29va2llX3NlY3VyZV9jYW5fYmVfZm9yY2VkX29uKHNlbGYpOgogICAgICAgIHNlbGYuYXNzZXJ0VHJ1ZSgKICAgICAgICAgICAgcG9ydGZvbGlvX2NvbmZpZy5yZXNvbHZlX2Nvb2tpZV9zZWN1cmUoeyJDT09LSUVfU0VDVVJFIjogIjEifSkKICAgICAgICApCgogICAgZGVmIHRlc3Rfc2Vzc2lvbl9jb29raWVfZmxhZ3NfY29uZmlndXJlZChzZWxmKToKICAgICAgICBzZWxmLmFzc2VydFRydWUocG9ydGZvbGlvLmFwcC5jb25maWdbIlNFU1NJT05fQ09PS0lFX0hUVFBPTkxZIl0pCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChwb3J0Zm9saW8uYXBwLmNvbmZpZ1siU0VTU0lPTl9DT09LSUVfU0FNRVNJVEUiXSwgIkxheCIpCiAgICAgICAgc2VsZi5hc3NlcnRJbigiU0VTU0lPTl9DT09LSUVfU0VDVVJFIiwgcG9ydGZvbGlvLmFwcC5jb25maWcpCgoKY2xhc3MgQWRtaW5Mb2dpbkhhcmRlbmluZ1Rlc3RDYXNlKHVuaXR0ZXN0LlRlc3RDYXNlKToKICAgIGRlZiBzZXRVcChzZWxmKToKICAgICAgICBwb3J0Zm9saW8uYXBwLmNvbmZpZ1siVEVTVElORyJdID0gVHJ1ZQogICAgICAgIHBvcnRmb2xpby5fc3VibWlzc2lvbnMuY2xlYXIoKQogICAgICAgIHBvcnRmb2xpby5fYWRtaW5fbG9naW5fZmFpbHVyZXMuY2xlYXIoKQogICAgICAgIHNlbGYuY2xpZW50ID0gcG9ydGZvbGlvLmFwcC50ZXN0X2NsaWVudCgpCiAgICAgICAgc2VsZi5fc2F2ZWRfYWRtaW4gPSAoCiAgICAgICAgICAgIHBvcnRmb2xpby5hcHAuY29uZmlnLmdldCgiQURNSU5fVVNFUk5BTUUiLCAiIiksCiAgICAgICAgICAgIHBvcnRmb2xpby5hcHAuY29uZmlnLmdldCgiQURNSU5fUEFTU1dPUkRfSEFTSCIsICIiKSwKICAgICAgICApCgogICAgZGVmIHRlYXJEb3duKHNlbGYpOgogICAgICAgIHBvcnRmb2xpby5hcHAuY29uZmlnWyJBRE1JTl9VU0VSTkFNRSJdID0gc2VsZi5fc2F2ZWRfYWRtaW5bMF0KICAgICAgICBwb3J0Zm9saW8uYXBwLmNvbmZpZ1siQURNSU5fUEFTU1dPUkRfSEFTSCJdID0gc2VsZi5fc2F2ZWRfYWRtaW5bMV0KICAgICAgICBwb3J0Zm9saW8uX2FkbWluX2xvZ2luX2ZhaWx1cmVzLmNsZWFyKCkKCiAgICBkZWYgY3NyZl90b2tlbihzZWxmLCBwYXRoPSIvYWRtaW4vbG9naW4iKToKICAgICAgICBodG1sID0gc2VsZi5jbGllbnQuZ2V0KHBhdGgpLmdldF9kYXRhKGFzX3RleHQ9VHJ1ZSkKICAgICAgICBtYXRjaCA9IHJlLnNlYXJjaChyJ25hbWU9ImNzcmZfdG9rZW4iIHZhbHVlPSIoW14iXSspIicsIGh0bWwpCiAgICAgICAgc2VsZi5hc3NlcnRJc05vdE5vbmUobWF0Y2gsIHBhdGgpCiAgICAgICAgcmV0dXJuIG1hdGNoLmdyb3VwKDEpCgogICAgZGVmIGVuYWJsZV9hZG1pbihzZWxmKToKICAgICAgICBmcm9tIHdlcmt6ZXVnLnNlY3VyaXR5IGltcG9ydCBnZW5lcmF0ZV9wYXNzd29yZF9oYXNoCgogICAgICAgIHBvcnRmb2xpby5hcHAuY29uZmlnWyJBRE1JTl9VU0VSTkFNRSJdID0gInVkaXQtYWRtaW4iCiAgICAgICAgcG9ydGZvbGlvLmFwcC5jb25maWdbIkFETUlOX1BBU1NXT1JEX0hBU0giXSA9IGdlbmVyYXRlX3Bhc3N3b3JkX2hhc2goInRlc3QtcGFzcy0xMjMiKQoKICAgIGRlZiBhdHRlbXB0X2xvZ2luKHNlbGYsIHBhc3N3b3JkKToKICAgICAgICByZXR1cm4gc2VsZi5jbGllbnQucG9zdCgKICAgICAgICAgICAgIi9hZG1pbi9sb2dpbiIsCiAgICAgICAgICAgIGRhdGE9ewogICAgICAgICAgICAgICAgInVzZXJuYW1lIjogInVkaXQtYWRtaW4iLAogICAgICAgICAgICAgICAgInBhc3N3b3JkIjogcGFzc3dvcmQsCiAgICAgICAgICAgICAgICAiY3NyZl90b2tlbiI6IHNlbGYuY3NyZl90b2tlbigpLAogICAgICAgICAgICB9LAogICAgICAgICkKCiAgICBkZWYgdGVzdF9hZG1pbl9kaXNhYmxlZF93aXRob3V0X2Vudl9oYXNoKHNlbGYpOgogICAgICAgIHBvcnRmb2xpby5hcHAuY29uZmlnWyJBRE1JTl9VU0VSTkFNRSJdID0gIiIKICAgICAgICBwb3J0Zm9saW8uYXBwLmNvbmZpZ1siQURNSU5fUEFTU1dPUkRfSEFTSCJdID0gIiIKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LnBvc3QoCiAgICAgICAgICAgICIvYWRtaW4vbG9naW4iLAogICAgICAgICAgICBkYXRhPXsidXNlcm5hbWUiOiAidWRpdC1hZG1pbiIsICJwYXNzd29yZCI6ICJ4IiwgImNzcmZfdG9rZW4iOiBzZWxmLmNzcmZfdG9rZW4oIi8iKX0sCiAgICAgICAgKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVzcG9uc2Uuc3RhdHVzX2NvZGUsIDUwMykKCiAgICBkZWYgdGVzdF9hZG1pbl9sb2dpbl9yYXRlX2xpbWl0ZWRfYWZ0ZXJfZml2ZV9mYWlsdXJlcyhzZWxmKToKICAgICAgICBzZWxmLmVuYWJsZV9hZG1pbigpCiAgICAgICAgZm9yIF8gaW4gcmFuZ2UoNSk6CiAgICAgICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi5hdHRlbXB0X2xvZ2luKCJ3cm9uZy1wYXNzd29yZCIpLnN0YXR1c19jb2RlLCA0MDEpCiAgICAgICAgIyBFdmVuIHRoZSBjb3JyZWN0IHBhc3N3b3JkIGlzIHJlZnVzZWQgd2hpbGUgbGltaXRlZC4KICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYuYXR0ZW1wdF9sb2dpbigidGVzdC1wYXNzLTEyMyIpLnN0YXR1c19jb2RlLCA0MjkpCgogICAgZGVmIHRlc3Rfc3VjY2Vzc2Z1bF9sb2dpbl9jbGVhcnNfZmFpbHVyZV9idWNrZXQoc2VsZik6CiAgICAgICAgc2VsZi5lbmFibGVfYWRtaW4oKQogICAgICAgIGZvciBfIGluIHJhbmdlKDQpOgogICAgICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYuYXR0ZW1wdF9sb2dpbigid3JvbmctcGFzc3dvcmQiKS5zdGF0dXNfY29kZSwgNDAxKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi5hdHRlbXB0X2xvZ2luKCJ0ZXN0LXBhc3MtMTIzIikuc3RhdHVzX2NvZGUsIDMwMikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKGRpY3QocG9ydGZvbGlvLl9hZG1pbl9sb2dpbl9mYWlsdXJlcyksIHt9KQoKICAgIGRlZiB0ZXN0X2dldF9sb2dvdXRfbm90X2FsbG93ZWQoc2VsZik6CiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZWxmLmNsaWVudC5nZXQoIi9hZG1pbi9sb2dvdXQiKS5zdGF0dXNfY29kZSwgNDA1KQoKICAgIGRlZiB0ZXN0X3Bvc3RfbG9nb3V0X3JlcXVpcmVzX2NzcmYoc2VsZik6CiAgICAgICAgc2VsZi5lbmFibGVfYWRtaW4oKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi5hdHRlbXB0X2xvZ2luKCJ0ZXN0LXBhc3MtMTIzIikuc3RhdHVzX2NvZGUsIDMwMikKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKAogICAgICAgICAgICBzZWxmLmNsaWVudC5wb3N0KCIvYWRtaW4vbG9nb3V0IiwgZGF0YT17ImNzcmZfdG9rZW4iOiAid3JvbmcifSkuc3RhdHVzX2NvZGUsCiAgICAgICAgICAgIDQwMCwKICAgICAgICApCiAgICAgICAgIyBTdGlsbCBsb2dnZWQgaW4gYWZ0ZXIgdGhlIHJlamVjdGVkIGxvZ291dC4KICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHNlbGYuY2xpZW50LmdldCgiL2FkbWluIikuc3RhdHVzX2NvZGUsIDIwMCkKCiAgICBkZWYgdGVzdF9wb3N0X2xvZ291dF93aXRoX2NzcmZfbG9nc19vdXQoc2VsZik6CiAgICAgICAgc2VsZi5lbmFibGVfYWRtaW4oKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc2VsZi5hdHRlbXB0X2xvZ2luKCJ0ZXN0LXBhc3MtMTIzIikuc3RhdHVzX2NvZGUsIDMwMikKICAgICAgICB0b2tlbiA9IHNlbGYuY3NyZl90b2tlbigiL2FkbWluIikKICAgICAgICByZXNwb25zZSA9IHNlbGYuY2xpZW50LnBvc3QoIi9hZG1pbi9sb2dvdXQiLCBkYXRhPXsiY3NyZl90b2tlbiI6IHRva2VufSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlc3BvbnNlLnN0YXR1c19jb2RlLCAzMDIpCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChzZWxmLmNsaWVudC5nZXQoIi9hZG1pbiIpLnN0YXR1c19jb2RlLCAzMDIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHVuaXR0ZXN0Lm1haW4oKQo=
+"""PF-03/PF-04 regression tests (Phase 0 audit, P0 security pack).
+
+Run with: python -m unittest discover -s tests -v
+"""
+
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+_tmp = tempfile.mkdtemp()
+os.environ.setdefault("DATABASE_PATH", str(Path(_tmp) / "test.db"))
+os.environ.setdefault("SECRET_KEY", "test-secret")
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import app as portfolio  # noqa: E402
+import config as portfolio_config  # noqa: E402
+
+STRONG = "x" * 48
+
+
+class SecretKeyResolutionTestCase(unittest.TestCase):
+    def test_production_missing_secret_fails_closed(self):
+        with self.assertRaises(RuntimeError):
+            portfolio_config.resolve_secret_key({"APP_ENV": "production"})
+
+    def test_production_placeholder_secret_fails_closed(self):
+        with self.assertRaises(RuntimeError):
+            portfolio_config.resolve_secret_key(
+                {"APP_ENV": "production", "SECRET_KEY": "local-development-only-change-me"}
+            )
+
+    def test_production_short_secret_fails_closed(self):
+        with self.assertRaises(RuntimeError):
+            portfolio_config.resolve_secret_key(
+                {"APP_ENV": "production", "SECRET_KEY": "short"}
+            )
+
+    def test_https_site_url_is_production_and_fails_closed(self):
+        with self.assertRaises(RuntimeError):
+            portfolio_config.resolve_secret_key(
+                {"SITE_URL": "https://uditbhardwaj.pythonanywhere.com"}
+            )
+
+    def test_hosted_env_is_production_and_fails_closed(self):
+        with self.assertRaises(RuntimeError):
+            portfolio_config.resolve_secret_key({"VERCEL": "1"})
+
+    def test_production_strong_secret_accepted(self):
+        self.assertEqual(
+            portfolio_config.resolve_secret_key(
+                {"APP_ENV": "production", "SECRET_KEY": STRONG}
+            ),
+            STRONG,
+        )
+
+    def test_explicit_development_fallback_allowed(self):
+        self.assertEqual(
+            portfolio_config.resolve_secret_key({"APP_ENV": "development"}),
+            "local-development-only-change-me",
+        )
+
+    def test_no_env_and_no_secret_fails_closed(self):
+        with self.assertRaises(RuntimeError):
+            portfolio_config.resolve_secret_key({})
+
+    def test_import_fails_closed_in_production_without_secret(self):
+        env = dict(os.environ)
+        env.update({"APP_ENV": "production", "SECRET_KEY": "", "SITE_URL": ""})
+        result = subprocess.run(
+            [sys.executable, "-c", "import config"],
+            cwd=str(Path(__file__).resolve().parent.parent),
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=30,
+        )
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("SECRET_KEY", result.stderr)
+
+
+class CookieSecureResolutionTestCase(unittest.TestCase):
+    def test_production_cookie_secure_cannot_be_disabled(self):
+        self.assertTrue(
+            portfolio_config.resolve_cookie_secure(
+                {"APP_ENV": "production", "COOKIE_SECURE": "0"}
+            )
+        )
+
+    def test_https_cookie_secure_default_on(self):
+        self.assertTrue(
+            portfolio_config.resolve_cookie_secure(
+                {"SITE_URL": "https://uditbhardwaj.pythonanywhere.com"}
+            )
+        )
+
+    def test_local_http_cookie_secure_default_off(self):
+        self.assertFalse(
+            portfolio_config.resolve_cookie_secure({"APP_ENV": "development"})
+        )
+
+    def test_local_cookie_secure_can_be_forced_on(self):
+        self.assertTrue(
+            portfolio_config.resolve_cookie_secure({"COOKIE_SECURE": "1"})
+        )
+
+    def test_session_cookie_flags_configured(self):
+        self.assertTrue(portfolio.app.config["SESSION_COOKIE_HTTPONLY"])
+        self.assertEqual(portfolio.app.config["SESSION_COOKIE_SAMESITE"], "Lax")
+        self.assertIn("SESSION_COOKIE_SECURE", portfolio.app.config)
+
+
+class AdminLoginHardeningTestCase(unittest.TestCase):
+    def setUp(self):
+        portfolio.app.config["TESTING"] = True
+        portfolio._submissions.clear()
+        portfolio._admin_login_failures.clear()
+        self.client = portfolio.app.test_client()
+        self._saved_admin = (
+            portfolio.app.config.get("ADMIN_USERNAME", ""),
+            portfolio.app.config.get("ADMIN_PASSWORD_HASH", ""),
+        )
+
+    def tearDown(self):
+        portfolio.app.config["ADMIN_USERNAME"] = self._saved_admin[0]
+        portfolio.app.config["ADMIN_PASSWORD_HASH"] = self._saved_admin[1]
+        portfolio._admin_login_failures.clear()
+
+    def csrf_token(self, path="/admin/login"):
+        html = self.client.get(path).get_data(as_text=True)
+        match = re.search(r'name="csrf_token" value="([^"]+)"', html)
+        self.assertIsNotNone(match, path)
+        return match.group(1)
+
+    def enable_admin(self):
+        from werkzeug.security import generate_password_hash
+
+        portfolio.app.config["ADMIN_USERNAME"] = "udit-admin"
+        portfolio.app.config["ADMIN_PASSWORD_HASH"] = generate_password_hash("test-pass-123")
+
+    def attempt_login(self, password):
+        return self.client.post(
+            "/admin/login",
+            data={
+                "username": "udit-admin",
+                "password": password,
+                "csrf_token": self.csrf_token(),
+            },
+        )
+
+    def test_admin_disabled_without_env_hash(self):
+        portfolio.app.config["ADMIN_USERNAME"] = ""
+        portfolio.app.config["ADMIN_PASSWORD_HASH"] = ""
+        response = self.client.post(
+            "/admin/login",
+            data={"username": "udit-admin", "password": "x", "csrf_token": self.csrf_token("/")},
+        )
+        self.assertEqual(response.status_code, 503)
+
+    def test_admin_login_rate_limited_after_five_failures(self):
+        self.enable_admin()
+        for _ in range(5):
+            self.assertEqual(self.attempt_login("wrong-password").status_code, 401)
+        # Even the correct password is refused while limited.
+        self.assertEqual(self.attempt_login("test-pass-123").status_code, 429)
+
+    def test_successful_login_clears_failure_bucket(self):
+        self.enable_admin()
+        for _ in range(4):
+            self.assertEqual(self.attempt_login("wrong-password").status_code, 401)
+        self.assertEqual(self.attempt_login("test-pass-123").status_code, 302)
+        self.assertEqual(dict(portfolio._admin_login_failures), {})
+
+    def test_get_logout_not_allowed(self):
+        self.assertEqual(self.client.get("/admin/logout").status_code, 405)
+
+    def test_post_logout_requires_csrf(self):
+        self.enable_admin()
+        self.assertEqual(self.attempt_login("test-pass-123").status_code, 302)
+        self.assertEqual(
+            self.client.post("/admin/logout", data={"csrf_token": "wrong"}).status_code,
+            400,
+        )
+        # Still logged in after the rejected logout.
+        self.assertEqual(self.client.get("/admin").status_code, 200)
+
+    def test_post_logout_with_csrf_logs_out(self):
+        self.enable_admin()
+        self.assertEqual(self.attempt_login("test-pass-123").status_code, 302)
+        token = self.csrf_token("/admin")
+        response = self.client.post("/admin/logout", data={"csrf_token": token})
+        self.assertEqual(response.status_code, 302)
+        self.assertEqual(self.client.get("/admin").status_code, 302)
+
+
+if __name__ == "__main__":
+    unittest.main()
