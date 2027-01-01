@@ -7,6 +7,7 @@
   <meta name="description" content="{{ page_description or 'Portfolio of Udit Bhardwaj, BCA student and full-stack developer from Bareilly, Uttar Pradesh, India.' }}">
   <meta name="author" content="Udit Bhardwaj">
   {% if canonical_path %}<link rel="canonical" href="{{ (site_url or request.url_root.rstrip('/')) + canonical_path }}">{% endif %}
+  <meta property="og:url" content="{{ (site_url or request.url_root.rstrip('/')) + (canonical_path or request.path) }}">
   <meta property="og:type" content="{% block og_type %}website{% endblock %}">
   <meta property="og:title" content="{{ page_title or 'Udit Bhardwaj | Portfolio' }}">
   <meta property="og:description" content="{{ page_description or '' }}">
@@ -55,7 +56,7 @@
   </main>
   <footer class="site-footer">
     <div class="container footer-bottom">
-      <p>© <span id="year">2026</span> Udit Bhardwaj · Bareilly, Uttar Pradesh, India · <a href="mailto:ubtanu1234@gmail.com">ubtanu1234@gmail.com</a></p>
+      <p>© <span id="year">2026</span> Udit Bhardwaj · {{ positioning }} · Bareilly, Uttar Pradesh, India · <a href="mailto:ubtanu1234@gmail.com">ubtanu1234@gmail.com</a></p>
       <a href="#main">Back to top ↑</a>
     </div>
   </footer>

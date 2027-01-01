@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section" aria-labelledby="projects-heading">
+  <p class="section-kicker">Projects</p>
+  <h1 class="section-title" id="projects-heading">Real projects, <span class="gradient-text">verified status</span></h1>
+  <p class="section-lead">{{ stats.software_projects }} software projects plus teaching content. {{ stats.live_websites }} live websites, {{ stats.live_demos }} live demo, {{ stats.github_repos }} public GitHub repositories and {{ stats.flagship_tests }} automated tests across the three flagship projects, verified {{ stats.last_verified }}. Visuals are illustrations, not screenshots.</p>
+  <div class="projects-grid">
+  {% for project in projects %}
+    <article class="glass project-card">
+      <img src="{{ url_for('static', filename=project.image) }}" alt="{{ project.image_alt }}" width="1200" height="675" loading="lazy">
+      <div class="project-body">
+        <p class="project-meta"><span class="badge {% if project.status == 'Live' %}badge-live{% endif %}">{{ project.status }}</span>{% if project.tests %}<span>{{ project.tests }} tests passed</span>{% endif %}</p>
+        <h2>{{ project.name }}</h2><p class="project-sub">{{ project.subtitle }}</p><p>{{ project.summary }}</p>
+        <ul class="chip-list small">{% for t in project.stack %}<li>{{ t }}</li>{% endfor %}</ul>
+        <div class="project-actions">
+          <a class="btn btn-primary btn-small" href="{{ url_for('project_case_study', slug=project.slug) }}">Case Study</a>
+          {% if project.live_url %}<a class="btn btn-ghost btn-small" href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer">Live{% if project.status == 'Live Demo' %} Demo{% endif %}</a>{% endif %}
+          {% if project.github_url %}<a class="btn btn-ghost btn-small" href="{{ project.github_url }}" target="_blank" rel="noopener noreferrer">GitHub</a>{% endif %}
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+</section>
+{% endblock %}

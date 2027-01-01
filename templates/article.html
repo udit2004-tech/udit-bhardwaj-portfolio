@@ -2,15 +2,16 @@
 {% block og_type %}article{% endblock %}
 {% block head_extra %}
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ article.title|tojson }},"description":{{ article.excerpt|tojson }},"datePublished":{{ article.date|string|tojson }},"author":{"@type":"Person","name":"Udit Bhardwaj","email":"mailto:ubtanu1234@gmail.com"},"mainEntityOfPage":{{ article_url|tojson }}}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ article.title|tojson }},"description":{{ article.excerpt|tojson }},"datePublished":{{ article.date|string|tojson }},"dateModified":{{ article.updated|string|tojson }},"author":{"@type":"Person","name":"Udit Bhardwaj","email":"mailto:ubtanu1234@gmail.com"},"mainEntityOfPage":{{ article_url|tojson }}}
 </script>
 {% endblock %}
 {% block content %}
 <article class="section article-page" aria-labelledby="article-heading">
   <p class="section-kicker">{{ article.category }}</p>
   <h1 class="section-title" id="article-heading">{{ article.title }}</h1>
-  <p class="muted">By Udit Bhardwaj · {{ article.date }} · {{ article.reading_time }} min read{% if article.tags %} · {{ article.tags|join(' · ') }}{% endif %}</p>
+  <p class="muted">By {{ article.author }} · Published {{ article.date }} · Updated {{ article.updated }} · {{ article.reading_time }} min read{% if article.tags %} · {{ article.tags|join(' · ') }}{% endif %}</p>
   <div class="glass card article-body">
+    <p>Related portfolio work: <a href="{{ url_for('projects_page') }}">verified projects</a> · <a href="{{ url_for('services_page') }}">services</a> · <a href="{{ url_for('contact_page') }}">contact</a></p>
     {% for block in blocks %}
       {% if block.type == 'code' %}<pre><code>{{ block.text }}</code></pre>
       {% else %}<p>{{ block.text }}</p>{% endif %}

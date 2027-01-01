@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block head_extra %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CreativeWork","name":{{ project.name|tojson }},"description":{{ project.summary|tojson }},"url":{{ project_url|tojson }},"author":{"@type":"Person","name":"Udit Bhardwaj"},"keywords":{{ (project.stack|join(', '))|tojson }}}
+</script>
+{% endblock %}
+{% block content %}
+<article class="section case-study" aria-labelledby="case-heading">
+  <p class="section-kicker">Project Case Study · {{ project.status }}</p>
+  <h1 class="section-title" id="case-heading">{{ project.name }}</h1>
+  <p class="section-lead">{{ project.summary }}</p>
+  <p class="project-meta"><span class="badge {% if project.status == 'Live' %}badge-live{% endif %}">{{ project.status }}</span>
+  {% if project.tests %}<span>{{ project.tests }} automated tests passed (verified {{ stats.last_verified }})</span>{% endif %}</p>
+  <img class="case-image" src="{{ url_for('static', filename=project.image) }}" alt="{{ project.image_alt }}" width="1200" height="675" loading="lazy">
+  <p class="muted small">Visual is an original illustration, not an application screenshot. Real screenshots are a recorded limitation until captured from the running apps.</p>
+  <div class="project-actions">
+    {% if project.live_url %}<a class="btn btn-primary btn-small" href="{{ project.live_url }}" target="_blank" rel="noopener noreferrer">{% if project.status == 'Live Demo' %}Open Live Demo{% elif project.status == 'Teaching' %}Watch Channel{% else %}Open Live Site{% endif %}</a>{% endif %}
+    {% if project.demo_url %}<a class="btn btn-ghost btn-small" href="{{ project.demo_url }}" target="_blank" rel="noopener noreferrer">Vercel Demo</a>{% endif %}
+    {% if project.github_url %}<a class="btn btn-ghost btn-small" href="{{ project.github_url }}" target="_blank" rel="noopener noreferrer">GitHub Repository</a>{% endif %}
+    {% if project.linkedin_url %}<a class="btn btn-ghost btn-small" href="{{ project.linkedin_url }}" target="_blank" rel="noopener noreferrer">LinkedIn Post</a>{% endif %}
+    <a class="btn btn-ghost btn-small" href="{{ url_for('projects_page') }}">All Projects</a>
+  </div>
+  <div class="about-grid case-grid">
+    <section class="glass card"><h2>Problem</h2><p>{{ project.problem }}</p><h2>Objectives</h2><p>{{ project.objectives }}</p><h2>Target users</h2><p>{{ project.target_users }}</p></section>
+    <section class="glass card"><h2>Solution</h2><p>{{ project.solution }}</p><h2>Status</h2><p>{{ project.status_detail }}</p></section>
+    <section class="glass card"><h2>Technology stack</h2><ul class="chip-list">{% for t in project.stack %}<li>{{ t }}</li>{% endfor %}</ul>
+    <h2>Testing</h2><p>{% if project.tests %}{{ project.tests }} automated tests passed, verified {{ stats.last_verified }}.{% else %}No automated test count is claimed for this entry.{% endif %}</p></section>
+  </div>
+  <section class="glass card case-block"><h2>Main features</h2><ul class="check-list">{% for f in project.features %}<li>{{ f }}</li>{% endfor %}</ul></section>
+  <div class="about-grid case-grid">
+    <section class="glass card"><h2>Architecture</h2><p>{{ project.architecture }}</p><h2>Database design</h2><p>{{ project.database }}</p></section>
+    <section class="glass card"><h2>API design</h2><p>{{ project.api }}</p><h2>Security</h2><p>{{ project.security }}</p></section>
+    <section class="glass card"><h2>Deployment</h2><p>{{ project.deployment }}</p><h2>Challenges</h2><p>{{ project.challenges }}</p></section>
+  </div>
+  <section class="glass card case-block"><h2>Known limitations</h2><ul class="check-list">{% for f in project.limitations %}<li>{{ f }}</li>{% endfor %}</ul>
+  <h2>Future improvements</h2><ul class="check-list">{% for f in project.future %}<li>{{ f }}</li>{% endfor %}</ul></section>
+  <p><a href="{{ url_for('projects_page') }}">← Back to all projects</a> · <a href="{{ url_for('contact_page') }}">Contact Udit</a></p>
+</article>
+{% endblock %}

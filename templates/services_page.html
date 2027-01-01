@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="section" aria-labelledby="services-heading">
+  <p class="section-kicker">Services</p>
+  <h1 class="section-title" id="services-heading">Freelance services for <span class="gradient-text">real businesses</span></h1>
+  <p class="section-lead">{{ availability }}. Four clear service groups. Price estimates are preliminary only and depend on exact scope; final quote is confirmed after discussion.</p>
+  <div class="services-grid">
+  {% for service in services %}
+    <article class="glass card service-card"><h2>{{ service.name }}</h2><p>{{ service.description }}</p>
+      <h3>Deliverables</h3><ul class="check-list">{% for d in service.deliverables %}<li>{{ d }}</li>{% endfor %}</ul>
+      <p><strong>Scope:</strong> {{ service.scope }}</p><p><strong>Technologies:</strong> {{ service.tech }}</p>
+      <a class="btn btn-primary btn-small" href="{{ url_for('index') }}#inquiry">Request a Quote</a></article>
+  {% endfor %}
+  </div>
+  <article class="glass card case-block"><h2>Preliminary price estimator</h2>
+  <p>The estimator on the home page gives an indicative INR range only. It is not a binding quotation, takes no payment, and delivery time is agreed personally.</p>
+  <a class="btn btn-primary btn-small" href="{{ url_for('index') }}#estimator">Open Price Estimator</a>
+  <a class="btn btn-ghost btn-small" href="{{ url_for('contact_page') }}">Contact Udit</a></article>
+</section>
+{% endblock %}
