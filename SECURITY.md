@@ -1,1 +1,19 @@
-IyBTZWN1cml0eSBQb2xpY3kKCiMjIFJlcG9ydGluZyBhIHZ1bG5lcmFiaWxpdHkKClBsZWFzZSByZXBvcnQgc2VjdXJpdHkgdnVsbmVyYWJpbGl0aWVzICoqcHJpdmF0ZWx5Kiog4oCUIGRvIG5vdCBvcGVuIGEgcHVibGljCmlzc3VlLiBFbWFpbCB0aGUgbWFpbnRhaW5lciBhdCB0aGUgYWRkcmVzcyBsaXN0ZWQgb24gdGhlIHBvcnRmb2xpbyBjb250YWN0CnBhZ2UsIGRlc2NyaWJpbmcgdGhlIGlzc3VlIGFuZCBob3cgdG8gcmVwcm9kdWNlIGl0LiBZb3Ugd2lsbCByZWNlaXZlIGEKcmVwbHkgYW5kIGEgZml4IHdpbGwgYmUgd29ya2VkIG9uIGJlZm9yZSBhbnkgcHVibGljIGRpc2Nsb3N1cmUuCgpEbyBub3QgaW5jbHVkZSBhbnkgcmVhbCBwYXNzd29yZHMsIGtleXMgb3Igb3RoZXIgc2VjcmV0cyBpbiB5b3VyIHJlcG9ydC4KCiMjIE5vdGVzCgotIFRoZSBhZG1pbiBsb2dpbiBpcyBkaXNhYmxlZCB1bmxlc3MgYWRtaW4gY3JlZGVudGlhbHMgYXJlIHNldCB0aHJvdWdoCiAgZW52aXJvbm1lbnQgdmFyaWFibGVzOyB0aGVyZSBhcmUgbm8gZGVmYXVsdCBvciBkZW1vIGFkbWluIGNyZWRlbnRpYWxzLgotIE5vIHNlY3JldHMgYXJlIHN0b3JlZCBpbiB0aGlzIHJlcG9zaXRvcnkuIENvbmZpZ3VyYXRpb24gdXNlcyBlbnZpcm9ubWVudAogIHZhcmlhYmxlczsgc2VlIGAuZW52LmV4YW1wbGVgIGZvciBwbGFjZWhvbGRlcnMgb25seS4KLSBTZXNzaW9uL0NTUkYgc2lnbmluZyByZXF1aXJlcyBhIGBTRUNSRVRfS0VZYCBvZiBhdCBsZWFzdCAzMiBjaGFyYWN0ZXJzIGluCiAgcHJvZHVjdGlvbjsgdGhlIGFwcCByZWZ1c2VzIHRvIHN0YXJ0IHdpdGhvdXQgb25lLgo=
+# Security Policy
+
+## Reporting a vulnerability
+
+Please report security vulnerabilities **privately** — do not open a public
+issue. Email the maintainer at the address listed on the portfolio contact
+page, describing the issue and how to reproduce it. You will receive a
+reply and a fix will be worked on before any public disclosure.
+
+Do not include any real passwords, keys or other secrets in your report.
+
+## Notes
+
+- The admin login is disabled unless admin credentials are set through
+  environment variables; there are no default or demo admin credentials.
+- No secrets are stored in this repository. Configuration uses environment
+  variables; see `.env.example` for placeholders only.
+- Session/CSRF signing requires a `SECRET_KEY` of at least 32 characters in
+  production; the app refuses to start without one.
