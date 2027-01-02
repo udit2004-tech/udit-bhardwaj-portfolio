@@ -1,4 +1,7 @@
-# Portfolio Changelog — Phase 1 (2027-01-01, local only)
+# Portfolio Changelog
+
+## Counter correction (2027-01-02, local only, not deployed)
+- Test counts updated from verified evidence: NEXORA 162 + Dukh Harta 95 + Annapurna 220 + Portfolio Website 62 = 539 automated tests across 4 projects (was 393 across 3 flagship projects; owner chose the four-project total and label on 2027-01-02). Resume rebuilt with corrected counts.
 Not deployed. P0 security fixes preserved. Positioning: Python Full-Stack Developer | Django & Flask | SQL | Software Development | AI Integration.
 - Added `projects_data.py` single registry (7 entries: 6 software + YouTube teaching) driving cards, counters, case studies, terminal/chatbot JSON and structured data.
 - Verified stats: 3 live websites, 1 Live Demo (Annapurna, data resets), 6 software projects, 6 registry GitHub repos, 393 flagship tests (NEXORA 126 + Dukh Harta 70 + Annapurna 197), 9 certifications, last verified 2027-01-01. Counters server-render real values; JS no longer creates false zeros; reduced motion respected.
