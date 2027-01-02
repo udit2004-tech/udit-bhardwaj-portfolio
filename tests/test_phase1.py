@@ -16,16 +16,16 @@ class Phase1Tests(unittest.TestCase):
         s = derived_stats()
         self.assertEqual((s["live_websites"], s["live_demos"], s["software_projects"],
                           s["github_repos"], s["flagship_tests"], s["certifications"]),
-                         (3, 1, 6, 6, 393, 9))
-        self.assertEqual([p["tests"] for p in PROJECTS if p["flagship"]], [126, 70, 197])
+                         (3, 1, 6, 6, 539, 9))
+        self.assertEqual([p["tests"] for p in PROJECTS if p["flagship"]], [162, 95, 220, 62])
         self.assertNotIn("samarth", str(PROJECTS).lower())
         self.assertNotIn("local worker", str(PROJECTS).lower())
     def test_counters_server_rendered_no_zero(self):
         html = self.get("/")
-        for v in ("3", "6", "393", "9"):
+        for v in ("3", "6", "539", "9"):
             self.assertIn(f'data-target="{v}">{v}<', html)
-        self.assertNotIn('data-target="393">0<', html)
-        self.assertIn("Verified 2027-01-01", html)
+        self.assertNotIn('data-target="539">0<', html)
+        self.assertIn("Verified 2027-01-02", html)
         self.assertNotIn("266", html)
     def test_positioning_and_honesty(self):
         html = self.get("/")
@@ -59,7 +59,7 @@ class Phase1Tests(unittest.TestCase):
             self.assertIn(needle, art)
     def test_terminal_chatbot_registry(self):
         html = self.get("/")
-        self.assertIn('id="registryData"', html); self.assertIn('"flagship_tests": 393', html)
+        self.assertIn('id="registryData"', html); self.assertIn('"flagship_tests": 539', html)
         js = open(os.path.join(os.path.dirname(__file__), "..", "static/js/script.js")).read()
         for cmd in ("help", "about", "projects", "skills", "services", "contact", "github", "clear"):
             self.assertIn(cmd, js)
