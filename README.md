@@ -271,7 +271,7 @@ To update later: `cd ~/udit-bhardwaj-portfolio && git pull`, then Reload in the 
 - [ ] Desktop, tablet and mobile layouts look correct; no horizontal scrolling
 - [ ] Mobile menu opens/closes; every nav link jumps to the right section
 - [ ] Dark/light toggle works and the choice survives a page refresh
-- [ ] Typing roles animate; counters server-render 3 live / 6 software / 6 repos / 442 flagship tests (NEXORA 146 + Dukh Harta 95 + Annapurna 201; verified 2027-01-01)
+- [ ] Typing roles animate; counters server-render 3 live / 6 software / 6 repos / 539 automated tests across 4 projects (NEXORA 162 + Dukh Harta 95 + Annapurna 220 + Portfolio Website 62; verified 2027-01-02)
 - [ ] Each project filter shows the right cards and updates the count text
 - [ ] Every Live Demo / GitHub / LinkedIn / YouTube link opens the real page
 - [ ] Resume downloads as a PDF; “Open in Browser” also works
@@ -346,7 +346,7 @@ that file. Do not use a stock photo of another person.
   answering from this site's information; no external AI API is used, so no
   API key is needed and it works offline of any AI provider.
 - **Animated genuine statistics:** 6 software projects, 3 live websites plus 1 live demo,
-  9 certifications, 442 automated tests across 3 flagship projects (NEXORA 146, Dukh Harta 95, Annapurna 201; verified 2027-01-01),
+  9 certifications, 539 automated tests across 4 projects (NEXORA 162, Dukh Harta 95, Annapurna 220, Portfolio Website 62; verified 2027-01-02),
   6 public GitHub repos in the registry.
 - **Scroll progress bar, back-to-top button, reveal animations, hover tilt.**
 
@@ -551,8 +551,9 @@ back up MySQL with your host's tools or `mysqldump`.
 `projects_data.py` is the single registry driving project cards, counters,
 case-study pages (`/projects/<slug>`), terminal/chatbot data and structured
 data. Verified counts: 3 live websites, 1 live demo (Annapurna, data resets),
-6 software projects, 6 public GitHub repos in the registry, 442 flagship
-tests (NEXORA 146 + Dukh Harta 95 + Annapurna 201), 9 certifications. SAMARTH-Road is omitted while paused; Local Worker
+6 software projects, 6 public GitHub repos in the registry, 539 automated
+tests across 4 projects (NEXORA 162 + Dukh Harta 95 + Annapurna 220 +
+Portfolio Website 62), 9 certifications. SAMARTH-Road is omitted while paused; Local Worker
 Finder is excluded (Deepa Pandey's project). Project visuals are illustrations,
 not screenshots. Estimator ranges are preliminary and unconfirmed. Admin/SMTP
 are unset live; Vercel demo form data may not persist. See
