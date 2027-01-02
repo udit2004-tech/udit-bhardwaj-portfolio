@@ -41,7 +41,7 @@ PROJECTS = [
   limitations=["Email verification code is present, but SMTP is deferred and not configured in production yet, so email is not delivered and verification is not enforced until a mail provider is set up","React/Flutter clients are starter shells, not complete apps","Free-tier hosting limits scale and background jobs"],
   future=["Follow-up reminders","Real TOTP MFA as separately approved work","Coverage reporting"]),
  dict(slug="dukh-harta-sukh-karta", name="Dukh Harta, Sukh Karta", subtitle="Hindi-English Everyday Help Platform (Flask)", status="Live",
-  status_detail="Live on PythonAnywhere (P0 security release); the Phase 4 update is tested locally and its deployment is deferred pending owner review. Vercel demo also available.",
+  status_detail="Live on PythonAnywhere; the Phase 4 update was deployed live on 2 January 2027 (95 automated tests). Vercel demo also available.",
   live_url="https://dukharta.pythonanywhere.com/", demo_url="https://dukh-harta-sukh-karta.vercel.app/",
   github_url="https://github.com/udit2004-tech/dukh-harta-sukh-karta", linkedin_url="",
   image="images/project-dukh-harta.png", image_alt="Illustrated help-centre cards visual for Dukh Harta, Sukh Karta (illustration, not a screenshot)",
