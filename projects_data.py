@@ -1,10 +1,10 @@
 """Single explicit registry driving portfolio cards, counters, case studies,
-terminal/chatbot data and structured data. Verified 2027-01-01 (post-P0).
+terminal/chatbot data and structured data. Verified 2027-01-02 (test suites across 4 projects: NEXORA 162, Dukh Harta 95, Annapurna 220, portfolio 62 = 539).
 SAMARTH-Road omitted (paused, decision pending); Local Worker Finder excluded
 (Deepa Pandey's project). Test counts are verified results, not claims.
 """
 POSITIONING = "Python Full-Stack Developer | Django & Flask | SQL | Software Development | AI Integration"
-LAST_VERIFIED = "2027-01-01"
+LAST_VERIFIED = "2027-01-02"
 CERTIFICATIONS_COUNT = 9
 PROFILE = {
     "name": "Udit Bhardwaj", "positioning": POSITIONING,
@@ -31,7 +31,7 @@ PROJECTS = [
   stack=["Django","Python","Django REST Framework","SQLite","JavaScript"],
   categories="web-development database-projects", tech="django python sqlite javascript",
   search="nexora crm enterprise sales customers invoices whatsapp excel tenant",
-  tests=126, flagship=True, software=True,
+  tests=162, flagship=True, software=True,
   architecture="Django monolith, organisation-scoped querysets, central permission matrix, REST API with explicit serializers, SQLite (free-tier deployment).",
   database="Relational schema with organisation foreign keys, migrations, constraints and audit log.",
   api="REST endpoints with tenant-scoped serializers and role checks; share token never exposed via API.",
@@ -54,7 +54,7 @@ PROJECTS = [
   stack=["Flask","Python","SQLite","JavaScript","Hindi + English UI"],
   categories="web-development database-projects academic-projects", tech="flask python sqlite javascript",
   search="dukh harta sukh karta help guides hindi scam checker calculators action plan",
-  tests=70, flagship=True, software=True,
+  tests=95, flagship=True, software=True,
   architecture="Flask application, JSON guide content, SQLite for accounts/plans/feedback, vanilla JS frontend.",
   database="SQLite with parameterized queries; demo accounts never seeded in production (P0).",
   api="JSON endpoints for guides, calculators, plans and health check.",
@@ -78,7 +78,7 @@ PROJECTS = [
   stack=["Flask","Python","SQLite","JavaScript","PWA"],
   categories="web-development ai-ml database-projects academic-projects", tech="flask python sqlite data javascript",
   search="annapurna food surplus ngo donors rescue expiry forecast qr otp",
-  tests=197, flagship=True, software=True,
+  tests=220, flagship=True, software=True,
   architecture="Flask modular application, role-based modules, REST API, PWA assets, ephemeral demo database on Vercel.",
   database="SQLite demo storage (resets on Vercel); persistent production database not yet deployed.",
   api="REST endpoints with CSRF protection and object-level scoping for exports, GPS and timelines (P0).",
@@ -101,7 +101,7 @@ PROJECTS = [
   stack=["Flask","Python","SQLite","JavaScript","SEO"],
   categories="web-development database-projects", tech="flask python sqlite javascript",
   search="portfolio website blog estimator inquiry admin registry",
-  tests=None, flagship=False, software=True,
+  tests=62, flagship=True, software=True,
   architecture="Flask routes, registry module, SQLite inquiries/messages, vanilla JS enhancements.",
   database="SQLite; Vercel demo database is ephemeral. MySQL path exists but is untested.",
   api="Form/JSON contact and inquiry endpoints with CSRF, honeypot and rate limiting.",
