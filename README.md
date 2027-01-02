@@ -148,7 +148,7 @@ For auto-reload while editing, set `FLASK_DEBUG=1` in `.env` (local only, never 
 python -m unittest discover -s tests -v
 ```
 
-The suite currently has 62 tests (verified 2027-01-01). The tests cover the home page, `/health`, a valid contact message being stored,
+The suite currently has 62 tests (verified 2027-01-02). The tests cover the home page, `/health`, a valid contact message being stored,
 invalid input being rejected, CSRF and honeypot protection, the 404 page,
 sitemap/robots and the resume download.
 
@@ -546,7 +546,7 @@ back up MySQL with your host's tools or `mysqldump`.
 - [ ] Resume preview loads (or fallback link works) and PDF downloads
 
 
-## Phase 1 registry (2027-01-01, local only, not deployed)
+## Phase 1 registry (deployed live 2027-01-01; counters updated 2027-01-02)
 
 `projects_data.py` is the single registry driving project cards, counters,
 case-study pages (`/projects/<slug>`), terminal/chatbot data and structured
