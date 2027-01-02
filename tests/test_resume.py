@@ -27,7 +27,7 @@ class ResumePdfTests(unittest.TestCase):
         self.assertIn("linkedin.com/in/udit-bhardwaj-91a560351", self.text)
 
     def test_verified_counts_and_status(self):
-        for token in ("393", "126", "70", "197", "Live Demo",
+        for token in ("539", "162", "95", "220", "62", "Live Demo",
                       "38 guides", "14 roles", "Bareilly"):
             self.assertIn(token, self.text)
 
