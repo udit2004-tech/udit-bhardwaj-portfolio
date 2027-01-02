@@ -44,7 +44,7 @@ LinkedIn: <a href="https://www.linkedin.com/in/udit-bhardwaj-91a560351/">linkedi
 Portfolio: <a href="https://uditbhardwaj.pythonanywhere.com/">uditbhardwaj.pythonanywhere.com</a></p>
 
 <h2>Professional Summary</h2>
-<p>BCA student at Future University, Bareilly, building complete, tested web applications with Python, Django, Flask, JavaScript and SQL. Developer of three flagship products - an enterprise CRM, a Hindi-English everyday help platform and a food-surplus platform - with 393 automated tests verified on 1 January 2027 (NEXORA CRM 126, Dukh Harta, Sukh Karta 70, Annapurna 197). Focused on honest status labels, tenant and role security, accessible responsive interfaces and documentation that matches the code.</p>
+<p>BCA student at Future University, Bareilly, building complete, tested web applications with Python, Django, Flask, JavaScript and SQL. Developer of four tested products - an enterprise CRM, a Hindi-English everyday help platform, a food-surplus platform and this portfolio website - with 539 automated tests across 4 projects verified on 2 January 2027 (NEXORA CRM 162, Dukh Harta, Sukh Karta 95, Annapurna 220, Portfolio Website 62). Focused on honest status labels, tenant and role security, accessible responsive interfaces and documentation that matches the code.</p>
 
 <h2>Technical Skills</h2>
 <ul>
@@ -60,20 +60,20 @@ Portfolio: <a href="https://uditbhardwaj.pythonanywhere.com/">uditbhardwaj.pytho
 
 <h2>Projects</h2>
 <h3>NEXORA CRM - Enterprise CRM (Django) - Live</h3>
-<p class="meta">Django, Python, Django REST Framework, SQLite, JavaScript | 126 automated tests | <a href="https://nexoracrm.pythonanywhere.com/">nexoracrm.pythonanywhere.com</a> | <a href="https://github.com/udit2004-tech/nexora-crm">github.com/udit2004-tech/nexora-crm</a></p>
+<p class="meta">Django, Python, Django REST Framework, SQLite, JavaScript | 162 automated tests | <a href="https://nexoracrm.pythonanywhere.com/">nexoracrm.pythonanywhere.com</a> | <a href="https://github.com/udit2004-tech/nexora-crm">github.com/udit2004-tech/nexora-crm</a></p>
 <ul>
 <li>Multi-tenant CRM for leads, contacts, companies, deals, tasks, invoices, payments and a customer portal, with organisation-scoped data and a backend role-permission matrix.</li>
 <li>WhatsApp click-to-chat (opens a chat; not automated messaging), Excel/CSV lead import with validation reporting, and per-invoice share links.</li>
 <li>AI assistant clearly labelled live versus local fallback; security hardening verified locally in January 2027.</li>
 </ul>
 <h3>Dukh Harta, Sukh Karta - Hindi-English Everyday Help Platform (Flask) - Live</h3>
-<p class="meta">Flask, Python, SQLite, JavaScript | 70 automated tests | <a href="https://dukharta.pythonanywhere.com/">dukharta.pythonanywhere.com</a> | <a href="https://github.com/udit2004-tech/dukh-harta-sukh-karta">github.com/udit2004-tech/dukh-harta-sukh-karta</a></p>
+<p class="meta">Flask, Python, SQLite, JavaScript | 95 automated tests | <a href="https://dukharta.pythonanywhere.com/">dukharta.pythonanywhere.com</a> | <a href="https://github.com/udit2004-tech/dukh-harta-sukh-karta">github.com/udit2004-tech/dukh-harta-sukh-karta</a></p>
 <ul>
 <li>38 guides, 14 templates and 10 helplines, with scam checker, EMI and budget calculators, My Action Plan tracker and Guide Suniye read-aloud.</li>
 <li>Hindi interface with English guide bodies, stated honestly on the site; scam results are explainable assessments, never safety guarantees.</li>
 </ul>
 <h3>Annapurna - Food Surplus and Rescue Platform (Flask) - Live Demo</h3>
-<p class="meta">Flask, Python, SQLite, JavaScript, PWA | 197 automated tests | <a href="https://annapurna-ai-gamma.vercel.app/">annapurna-ai-gamma.vercel.app</a> (Live Demo, not production) | <a href="https://github.com/udit2004-tech/annapurna-ai">github.com/udit2004-tech/annapurna-ai</a></p>
+<p class="meta">Flask, Python, SQLite, JavaScript, PWA | 220 automated tests | <a href="https://annapurna-ai-gamma.vercel.app/">annapurna-ai-gamma.vercel.app</a> (Live Demo, not production) | <a href="https://github.com/udit2004-tech/annapurna-ai">github.com/udit2004-tech/annapurna-ai</a></p>
 <ul>
 <li>Donation-to-delivery workflow across 14 roles: donor submission, food-safety screening, NGO matching, volunteer assignment and QR/OTP pickup verification.</li>
 <li>Rescue-before-expiry alerts; demand forecasting trained on clearly labelled synthetic data; AI never presented as guaranteeing food safety.</li>
